@@ -1,0 +1,56 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw and intermediate datasets
+data/raw/*
+data/interim/*
+data/processed/*
+
+# Preserve directory structure
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Model artifacts
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.onnx
+
+# Experiment tracking
+mlruns/
+logs/
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter and Anaconda generated files
+notebooks/.virtual_documents/
+notebooks/anaconda_projects/
+
+# Jupyter temporary folders
+notebooks/.virtual_documents/
+notebooks/anaconda_projects/
