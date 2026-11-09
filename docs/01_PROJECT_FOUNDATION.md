@@ -278,6 +278,17 @@ Four datasets were researched and inspected for their suitability in different S
 
 **Assigned Role:** Supply Chain Network Optimization Research Benchmark
 
+**Source and Licensing:**
+
+- Repository: Mendeley Data
+- Dataset DOI: 10.17632/pr3sdy5vp3.1
+- Contributors: Andre Moetz, Mathias Quetschlich, Boris Otto
+- Publication Date: 9 May 2020
+- License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+- Usage: Research, educational and analytical purposes, subject to license terms.
+- Attribution: Original dataset contributors and source must be acknowledged.
+- Source: https://data.mendeley.com/datasets/pr3sdy5vp3/1
+
 **Dataset Overview:**
 - File format: XLSB
 - Worksheets: 12
@@ -790,34 +801,51 @@ The SCIO project currently follows an initial directory structure designed to or
 SCIO/
 │
 ├── .vscode/
-│   └── settings.json
-│
+├── configs/
 ├── data/
-│   └── raw/
-│       ├── automotive/
-│       ├── inventory/
-│       ├── store_item_demand/
-│       └── Olist CSV files
+│   ├── raw/
+│   │   ├── automotive/
+│   │   ├── inventory/
+│   │   ├── store_item_demand/
+│   │   └── Olist CSV files
+│   ├── interim/
+│   └── processed/
 │
 ├── docs/
 │   └── 01_PROJECT_FOUNDATION.md
 │
-└── notebooks/
-    ├── 00_environment_test.ipynb
-    ├── 01_olist_dataset_inspection.ipynb
-    ├── 02_store_item_demand_inspection.ipynb
-    ├── 03_inventory_dataset_inspection.ipynb
-    └── 04_automotive_dataset_inspection.ipynb
+├── models/
+├── notebooks/
+│   ├── 00_environment_test.ipynb
+│   ├── 01_olist_dataset_inspection.ipynb
+│   ├── 02_store_item_demand_inspection.ipynb
+│   ├── 03_inventory_dataset_inspection.ipynb
+│   └── 04_automotive_dataset_inspection.ipynb
+│
+├── reports/
+├── src/
+├── tests/
+├── .gitignore
+└── README.md 
 ```
 
 ### 17.2 Directory Responsibilities
 
 | Directory | Responsibility |
 |---|---|
-| `.vscode/` | Visual Studio Code workspace configuration |
-| `data/raw/` | Original datasets collected for SCIO |
-| `docs/` | Project documentation and technical decisions |
-| `notebooks/` | Data inspection, experimentation, and analysis |
+| `.vscode/` | VS Code workspace configuration |
+| `configs/` | Application, data and model configurations |
+| `data/raw/` | Original source datasets |
+| `data/interim/` | Intermediate processing outputs |
+| `data/processed/` | Cleaned and processed datasets |
+| `docs/` | Project and technical documentation |
+| `models/` | Trained model artifacts |
+| `notebooks/` | Data inspection, experimentation and analysis |
+| `reports/` | Analytical reports and evaluation results |
+| `src/` | Reusable application and data processing code |
+| `tests/` | Unit, integration and validation tests |
+
+`README.md` provides project overview and usage documentation. `.gitignore` defines files and directories excluded from Git tracking.
 
 ### 17.3 Dataset Organization
 
@@ -840,11 +868,9 @@ Notebooks are numbered to maintain a logical development sequence.
 - `03_inventory_dataset_inspection.ipynb`: Inventory dataset inspection.
 - `04_automotive_dataset_inspection.ipynb`: Automotive dataset inspection.
 
-### 17.5 Future Directory Expansion
+### 17.5 Current and Future Directory Status
 
-Additional directories will be introduced as development progresses.
-
-Potential directories include:
+The following directories have already been created in the SCIO project:
 
 - `src/`: Reusable application and data processing modules.
 - `models/`: Trained model artifacts.
@@ -852,7 +878,11 @@ Potential directories include:
 - `tests/`: Automated testing.
 - `configs/`: Configuration management.
 
-These directories are planned additions and are not yet considered implemented components.
+These directories currently provide the structural foundation for future implementation.
+
+Their internal modules, configuration files, automated tests and production components will be developed incrementally during the relevant project phases.
+
+Additional directories may be introduced when justified by implementation requirements.
 
 ### 17.6 Organization Principles
 
