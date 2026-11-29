@@ -54,3 +54,8 @@ notebooks/anaconda_projects/
 # Jupyter temporary folders
 notebooks/.virtual_documents/
 notebooks/anaconda_projects/
+
+!.env.example
+
+# Empty or obsolete report
+reports/final_data_quality_report.csv

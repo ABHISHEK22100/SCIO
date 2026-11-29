@@ -1,0 +1,6 @@
+validation_check,violation_count
+approval_before_purchase,0
+carrier_before_approval,1359
+delivery_before_carrier,23
+delivery_before_purchase,0
+delivery_after_estimated_date,7827

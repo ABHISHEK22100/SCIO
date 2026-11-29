@@ -1,0 +1,48 @@
+table_name,column_name,parquet_dtype,postgres_dtype,compatibility,details,status
+customers,customer_id,str,VARCHAR(32),String compatible,Maximum string length: 32,PASS
+customers,customer_unique_id,str,VARCHAR(32),String compatible,Maximum string length: 32,PASS
+customers,customer_zip_code_prefix,int64,INTEGER,Integer compatible,"Min: 1003, Max: 99990",PASS
+customers,customer_city,str,VARCHAR(100),String compatible,Maximum string length: 32,PASS
+customers,customer_state,str,CHAR(2),String compatible,Maximum string length: 2,PASS
+orders,order_id,str,VARCHAR(32),String compatible,Maximum string length: 32,PASS
+orders,customer_id,str,VARCHAR(32),String compatible,Maximum string length: 32,PASS
+orders,order_status,str,VARCHAR(20),String compatible,Maximum string length: 11,PASS
+orders,order_purchase_timestamp,datetime64[us],TIMESTAMP,Datetime compatible,Parquet datetime dtype,PASS
+orders,order_approved_at,datetime64[us],TIMESTAMP,Datetime compatible,Parquet datetime dtype,PASS
+orders,order_delivered_carrier_date,datetime64[us],TIMESTAMP,Datetime compatible,Parquet datetime dtype,PASS
+orders,order_delivered_customer_date,datetime64[us],TIMESTAMP,Datetime compatible,Parquet datetime dtype,PASS
+orders,order_estimated_delivery_date,datetime64[us],TIMESTAMP,Datetime compatible,Parquet datetime dtype,PASS
+products,product_id,str,VARCHAR(32),String compatible,Maximum string length: 32,PASS
+products,product_category_name,str,VARCHAR(100),String compatible,Maximum string length: 46,PASS
+products,product_name_lenght,Int64,INTEGER,Integer compatible,"Min: 5, Max: 76",PASS
+products,product_description_lenght,Int64,INTEGER,Integer compatible,"Min: 4, Max: 3992",PASS
+products,product_photos_qty,Int64,INTEGER,Integer compatible,"Min: 1, Max: 20",PASS
+products,product_weight_g,Int64,INTEGER,Integer compatible,"Min: 0, Max: 40425",PASS
+products,product_length_cm,Int64,INTEGER,Integer compatible,"Min: 7, Max: 105",PASS
+products,product_height_cm,Int64,INTEGER,Integer compatible,"Min: 2, Max: 105",PASS
+products,product_width_cm,Int64,INTEGER,Integer compatible,"Min: 6, Max: 118",PASS
+sellers,seller_id,str,VARCHAR(32),String compatible,Maximum string length: 32,PASS
+sellers,seller_zip_code_prefix,int64,INTEGER,Integer compatible,"Min: 1001, Max: 99730",PASS
+sellers,seller_city,str,VARCHAR(100),String compatible,Maximum string length: 40,PASS
+sellers,seller_state,str,CHAR(2),String compatible,Maximum string length: 2,PASS
+category_translation,product_category_name,str,VARCHAR(100),String compatible,Maximum string length: 46,PASS
+category_translation,product_category_name_english,str,VARCHAR(100),String compatible,Maximum string length: 39,PASS
+order_items,order_id,str,VARCHAR(32),String compatible,Maximum string length: 32,PASS
+order_items,order_item_id,int64,INTEGER,Integer compatible,"Min: 1, Max: 21",PASS
+order_items,product_id,str,VARCHAR(32),String compatible,Maximum string length: 32,PASS
+order_items,seller_id,str,VARCHAR(32),String compatible,Maximum string length: 32,PASS
+order_items,shipping_limit_date,str,TIMESTAMP,String-to-timestamp compatible,Invalid dates: 0,PASS
+order_items,price,float64,"NUMERIC(12, 2)",Numeric compatible,Invalid numeric values: 0; Maximum absolute value: 6735.0,PASS
+order_items,freight_value,float64,"NUMERIC(12, 2)",Numeric compatible,Invalid numeric values: 0; Maximum absolute value: 409.68,PASS
+payments,order_id,str,VARCHAR(32),String compatible,Maximum string length: 32,PASS
+payments,payment_sequential,int64,INTEGER,Integer compatible,"Min: 1, Max: 29",PASS
+payments,payment_type,str,VARCHAR(30),String compatible,Maximum string length: 11,PASS
+payments,payment_installments,int64,INTEGER,Integer compatible,"Min: 0, Max: 24",PASS
+payments,payment_value,float64,"NUMERIC(12, 2)",Numeric compatible,Invalid numeric values: 0; Maximum absolute value: 13664.08,PASS
+reviews,review_id,str,VARCHAR(32),String compatible,Maximum string length: 32,PASS
+reviews,order_id,str,VARCHAR(32),String compatible,Maximum string length: 32,PASS
+reviews,review_score,int64,INTEGER,Integer compatible,"Min: 1, Max: 5",PASS
+reviews,review_comment_title,str,TEXT,String compatible,Maximum string length: 26,PASS
+reviews,review_comment_message,str,TEXT,String compatible,Maximum string length: 208,PASS
+reviews,review_creation_date,str,TIMESTAMP,String-to-timestamp compatible,Invalid dates: 0,PASS
+reviews,review_answer_timestamp,str,TIMESTAMP,String-to-timestamp compatible,Invalid dates: 0,PASS

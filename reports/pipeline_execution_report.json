@@ -1,0 +1,20 @@
+{
+    "pipeline": "Olist Order Item Transformation",
+    "status": "SUCCESS",
+    "start_time": "2026-11-22T22:26:57.983401+00:00",
+    "pipeline_name": "olist_order_item_transformation",
+    "pipeline_version": 1.0,
+    "input_file": "data/processed/olist/order_item_base.parquet",
+    "output_file": "data/processed/olist/pipeline/order_item_configured_output.parquet",
+    "input_rows": 112650,
+    "output_rows": 112650,
+    "input_columns": 38,
+    "output_columns": 41,
+    "validated_features": [
+        "delivery_time_days",
+        "delivery_delay_days",
+        "is_late_delivery"
+    ],
+    "end_time": "2026-11-22T22:26:59.531265+00:00",
+    "execution_time_seconds": 1.55
+}

@@ -1,0 +1,39 @@
+# ==================================================
+# SCIO - SUPPLY CHAIN INTELLIGENCE & OPTIMIZATION
+# Pipeline Configuration
+# ==================================================
+
+pipeline:
+  name: olist_order_item_transformation
+  description: Olist order item data transformation pipeline
+  version: 1.0
+
+# --------------------------------------------------
+# FILE PATHS
+# --------------------------------------------------
+
+paths:
+  input: data/processed/olist/order_item_base.parquet
+
+  output: data/processed/olist/pipeline/order_item_configured_output.parquet
+
+  report: reports/pipeline_execution_report.json
+
+  log: reports/pipeline.log
+
+# --------------------------------------------------
+# EXECUTION SETTINGS
+# --------------------------------------------------
+
+execution:
+  overwrite: false
+  validate_row_count: true
+  validate_output_columns: true
+
+# --------------------------------------------------
+# LOGGING SETTINGS
+# --------------------------------------------------
+
+logging:
+  level: INFO
+  format: "%(asctime)s | %(levelname)s | %(message)s"

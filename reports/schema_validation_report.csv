@@ -1,0 +1,9 @@
+table_name,source_file,source_file_exists,postgres_table_exists,source_column_count,destination_column_count,duplicate_source_columns,missing_in_parquet,extra_in_parquet,status,error
+category_translation,category_translation.parquet,True,True,2,2,,,,PASS,
+customers,customers.parquet,True,True,5,5,,,,PASS,
+products,products.parquet,True,True,9,9,,,,PASS,
+sellers,sellers.parquet,True,True,4,4,,,,PASS,
+orders,orders.parquet,True,True,8,8,,,,PASS,
+order_items,order_items.parquet,True,True,7,7,,,,PASS,
+payments,payments.parquet,True,True,5,5,,,,PASS,
+reviews,reviews.parquet,True,True,7,7,,,,PASS,

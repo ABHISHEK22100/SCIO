@@ -1,0 +1,10 @@
+dataset,ingestion_status,persistence_status,rows,columns,memory_mb,parquet_path
+customers,SUCCESS,SUCCESS,99441,5,11.03,data\interim\olist\customers.parquet
+geolocation,SUCCESS,SUCCESS,1000163,5,50.12,data\interim\olist\geolocation.parquet
+order_items,SUCCESS,SUCCESS,112650,7,18.37,data\interim\olist\order_items.parquet
+payments,SUCCESS,SUCCESS,103886,5,8.11,data\interim\olist\payments.parquet
+reviews,SUCCESS,SUCCESS,99224,7,17.84,data\interim\olist\reviews.parquet
+orders,SUCCESS,SUCCESS,99441,8,21.95,data\interim\olist\orders.parquet
+products,SUCCESS,SUCCESS,32951,9,3.73,data\interim\olist\products.parquet
+sellers,SUCCESS,SUCCESS,3095,4,0.22,data\interim\olist\sellers.parquet
+category_translation,SUCCESS,SUCCESS,71,2,0.0,data\interim\olist\category_translation.parquet
