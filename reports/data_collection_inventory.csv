@@ -1,0 +1,15 @@
+dataset,file_name,file_path,extension,size_bytes,size_kb,is_empty
+olist,olist_customers_dataset.csv,olist_customers_dataset.csv,.csv,9033957,8822.22,False
+olist,olist_geolocation_dataset.csv,olist_geolocation_dataset.csv,.csv,61273883,59837.78,False
+olist,olist_order_items_dataset.csv,olist_order_items_dataset.csv,.csv,15438671,15076.83,False
+olist,olist_order_payments_dataset.csv,olist_order_payments_dataset.csv,.csv,5777138,5641.74,False
+olist,olist_order_reviews_dataset.csv,olist_order_reviews_dataset.csv,.csv,14451670,14112.96,False
+olist,olist_orders_dataset.csv,olist_orders_dataset.csv,.csv,17654914,17241.13,False
+olist,olist_products_dataset.csv,olist_products_dataset.csv,.csv,2379446,2323.68,False
+olist,olist_sellers_dataset.csv,olist_sellers_dataset.csv,.csv,174703,170.61,False
+olist,product_category_name_translation.csv,product_category_name_translation.csv,.csv,2613,2.55,False
+store_item_demand,sample_submission.csv,store_item_demand\sample_submission.csv,.csv,393899,384.67,False
+store_item_demand,test.csv,store_item_demand\test.csv,.csv,975309,952.45,False
+store_item_demand,train.csv,store_item_demand\train.csv,.csv,17333449,16927.2,False
+inventory,supply_chain_dataset1.csv,inventory\supply_chain_dataset1.csv,.csv,6552486,6398.91,False
+automotive,2020_dataset_OfAutomotiveProductionNetwork.xlsb,automotive\2020_dataset_OfAutomotiveProductionNetwork.xlsb,.xlsb,1055138,1030.41,False

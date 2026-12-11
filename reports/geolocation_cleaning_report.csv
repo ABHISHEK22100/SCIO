@@ -1,0 +1,2 @@
+dataset,table,original_rows,duplicates_removed,cleaned_rows,duplicate_percentage,remaining_duplicates,missing_values_before,missing_values_after,columns_preserved
+Olist,geolocation,1000163,261831,738332,26.18,0,0,0,True

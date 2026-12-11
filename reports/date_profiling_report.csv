@@ -1,0 +1,11 @@
+dataset,table,column,total_rows,original_missing_values,valid_dates,invalid_dates,invalid_percentage,minimum_date,maximum_date
+inventory,inventory,Date,91250,0,91250,0,0.0,2024-01-01 00:00:00,2024-12-30 00:00:00
+olist,order_items,shipping_limit_date,112650,0,112650,0,0.0,2016-09-19 00:15:34,2020-04-09 22:35:08
+olist,orders,order_purchase_timestamp,99441,0,99441,0,0.0,2016-09-04 21:15:19,2018-10-17 17:30:18
+olist,orders,order_delivered_carrier_date,99441,1783,97658,0,0.0,2016-10-08 10:34:01,2018-09-11 19:48:28
+olist,orders,order_delivered_customer_date,99441,2965,96476,0,0.0,2016-10-11 13:46:32,2018-10-17 13:22:46
+olist,orders,order_estimated_delivery_date,99441,0,99441,0,0.0,2016-09-30 00:00:00,2018-11-12 00:00:00
+olist,reviews,review_creation_date,99224,0,99224,0,0.0,2016-10-02 00:00:00,2018-08-31 00:00:00
+olist,reviews,review_answer_timestamp,99224,0,99224,0,0.0,2016-10-07 18:32:28,2018-10-29 12:27:35
+store_item_demand,test,date,45000,0,45000,0,0.0,2018-01-01 00:00:00,2018-03-31 00:00:00
+store_item_demand,train,date,913000,0,913000,0,0.0,2013-01-01 00:00:00,2017-12-31 00:00:00
