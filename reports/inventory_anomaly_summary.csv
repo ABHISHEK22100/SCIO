@@ -1,0 +1,4 @@
+column,total_rows,missing_values,unique_values,zero_count,zero_percentage,constant_column
+Stockout_Flag,91250,0,1,91250,100.0,True
+Order_Quantity,91250,0,301,86223,94.49,False
+Promotion_Flag,91250,0,2,81980,89.84,False

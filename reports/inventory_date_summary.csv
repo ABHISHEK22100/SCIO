@@ -1,0 +1,2 @@
+minimum_date,maximum_date,unique_dates,invalid_dates,missing_dates
+2024-01-01 00:00:00,2024-12-30 00:00:00,365,0,0

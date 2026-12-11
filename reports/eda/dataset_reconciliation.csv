@@ -1,0 +1,6 @@
+Expected,Available,File Count,Business Purpose,Status
+True,True,9,"Order, Sales and Delivery Analytics",Available
+True,True,3,Demand Forecasting,Available
+True,True,1,Inventory Intelligence,Available
+True,True,1,Network Optimization,Available
+True,False,0,Delivery Analytics,Not Found

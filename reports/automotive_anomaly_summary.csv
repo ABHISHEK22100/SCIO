@@ -1,0 +1,10 @@
+table,column,total_rows,missing_count,unique_count,zero_count,minimum,maximum,constant
+products,transportation_size_s,28049,0,1,28049.0,0.0,0.0,True
+initial_inventories,safety_stock,82,0,1,82.0,0.0,0.0,True
+initial_inventories,max_inventory,82,0,1,0.0,99999.0,99999.0,True
+initial_inventories,period_t,82,0,1,0.0,60.0,60.0,True
+max_flow_group_per_arc,planned_flow,20,0,1,0.0,2000.0,2000.0,True
+operations,output_quantity_out_nxy,15,0,1,0.0,1.0,1.0,True
+operations,alpha_nxy,15,0,1,15.0,0.0,0.0,True
+demands,node_n,28000,0,1,,,,True
+demands,demand_d_npt,28000,0,1,0.0,1.0,1.0,True

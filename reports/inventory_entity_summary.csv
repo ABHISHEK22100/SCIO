@@ -1,0 +1,5 @@
+column,total_rows,unique_values,missing_values
+SKU_ID,91250,50,0
+Warehouse_ID,91250,5,0
+Supplier_ID,91250,10,0
+Region,91250,4,0

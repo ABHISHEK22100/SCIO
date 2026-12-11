@@ -59,3 +59,6 @@ notebooks/anaconda_projects/
 
 # Empty or obsolete report
 reports/final_data_quality_report.csv
+
+# Pytest cache
+.pytest_cache/

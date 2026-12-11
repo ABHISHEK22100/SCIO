@@ -1,0 +1,10 @@
+table,column,value,count,percentage
+products,transportation_size_s,0,28049,100.0
+initial_inventories,safety_stock,0,82,100.0
+initial_inventories,max_inventory,99999,82,100.0
+initial_inventories,period_t,60,82,100.0
+max_flow_group_per_arc,planned_flow,2000,20,100.0
+operations,output_quantity_out_nxy,1,15,100.0
+operations,alpha_nxy,0,15,100.0
+demands,node_n,zp8,28000,100.0
+demands,demand_d_npt,1,28000,100.0
