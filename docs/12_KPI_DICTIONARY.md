@@ -50,20 +50,22 @@ data source, aggregation grain, assumptions and limitations.
 - **Observed Result:** 6.77%
 
 ### 2.5 Delivery Lead Time
-- **Definition:** Elapsed time between order purchase and customer delivery.
+- **Definition:** Calendar days between order purchase and actual customer delivery.
 - **Formula:** Actual delivery date − Purchase date
 - **Dataset:** Olist Orders
-- **Unit:** Days
+- **Unit:** Calendar days
 - **Grain:** Order
+- **Filters:** Delivered orders with valid purchase and delivery dates only.
 - **Limitation:** Exclude records with invalid dates.
 
 ### 2.6 Cancellation Rate
-- **Definition:** Share of orders that were cancelled.
-- **Formula:** (Cancelled orders / eligible total orders) × 100
+- **Definition:** Percentage of distinct orders that were cancelled.
+- **Formula:** (Distinct cancelled orders / All distinct eligible orders) × 100
 - **Dataset:** Olist Orders
 - **Unit:** Percentage
 - **Grain:** Order / period
-- **Limitation:** Define the eligible order population before calculation.
+- **Filters:** Use all distinct orders in the selected period as denominator.
+- **Limitation:** Clearly document the selected observation period.
 
 ---
 
@@ -77,11 +79,12 @@ data source, aggregation grain, assumptions and limitations.
 - **Grain:** Store / item / period
 
 ### 3.2 Demand Volatility (CV)
-- **Definition:** Relative variability of demand.
-- **Formula:** Standard Deviation of Demand / Mean Demand
+- **Definition:** Relative variability of demand for each store-item combination.
+- **Formula:** Sample Standard Deviation of Demand / Mean Demand
 - **Dataset:** Store Item Demand
 - **Unit:** Ratio
 - **Grain:** Store-item combination
+- **Method:** Use sample standard deviation (ddof=1).
 - **Limitation:** CV is undefined when mean demand is zero.
 
 ### 3.3 Zero-Demand Frequency
@@ -117,13 +120,13 @@ data source, aggregation grain, assumptions and limitations.
 ## 5. Automotive Supply Chain KPIs
 
 ### 5.1 Planned Flow Capacity Utilization
-- **Definition:** Ratio of planned flow to available capacity on a route.
+- **Definition:** Ratio of planned flow to available capacity on a route during a specific period.
 - **Formula:** (Planned Flow / Route Capacity) × 100
 - **Dataset:** Automotive Supply Chain
 - **Unit:** Percentage
 - **Grain:** Route / period
-- **Limitation:** Interpret only for routes with matching flow and capacity records.
-
+- **Filters:** Match planned flow and capacity using the same route and period.
+- **Limitation:** Current observed results cover only two routes with planned-flow records; they do not represent full-network utilization.
 ---
 
 ## 6. KPI Governance
