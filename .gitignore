@@ -62,3 +62,7 @@ reports/final_data_quality_report.csv
 
 # Pytest cache
 .pytest_cache/
+
+# Root-level generated files
+/.virtual_documents/
+/anaconda_projects/
