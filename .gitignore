@@ -1,68 +1,52 @@
-# Python cache
-__pycache__/
-*.py[cod]
-*.pyo
-
-# Virtual environments
+# Python
 .venv/
 venv/
 env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
 
-# Environment variables and secrets
+# Node / Next.js
+node_modules/
+.next/
+frontend/.next/
+frontend/out/
+frontend/coverage/
+out/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Secrets and local environment
 .env
 .env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
 
-# Jupyter
-.ipynb_checkpoints/
-
-# Raw and intermediate datasets
+# Raw Olist downloads and local caches (artifacts needed to run the desk stay tracked)
 data/raw/*
-data/interim/*
-data/processed/*
-
-# Preserve directory structure
 !data/raw/.gitkeep
-!data/interim/.gitkeep
-!data/processed/.gitkeep
-
-# Model artifacts
-*.pkl
-*.joblib
-*.h5
-*.keras
-*.onnx
-
-# Experiment tracking
-mlruns/
-logs/
-
-# Temporary files
+data/interim/
+data/processed/
 *.log
-*.tmp
 
-# IDE and OS files
-.vscode/
-.idea/
+# OS / editor
 .DS_Store
 Thumbs.db
-desktop.ini
-
-# Jupyter and Anaconda generated files
-notebooks/.virtual_documents/
-notebooks/anaconda_projects/
-
-# Jupyter temporary folders
-notebooks/.virtual_documents/
-notebooks/anaconda_projects/
-
-!.env.example
-
-# Empty or obsolete report
-reports/final_data_quality_report.csv
-
-# Pytest cache
-.pytest_cache/
-
-# Root-level generated files
-/.virtual_documents/
-/anaconda_projects/
+.idea/
+.vscode/
+*.swp

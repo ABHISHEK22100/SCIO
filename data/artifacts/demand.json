@@ -1,0 +1,9087 @@
+{
+  "as_of": "2018-08-20",
+  "categories": [
+    "Bed Bath Table",
+    "Health Beauty",
+    "Sports Leisure",
+    "Furniture Decor",
+    "Computers Accessories",
+    "Housewares",
+    "Watches Gifts",
+    "Telephony",
+    "Garden Tools",
+    "Auto",
+    "Toys",
+    "Cool Stuff",
+    "Other"
+  ],
+  "metrics": {
+    "holdout_start": "2018-07-02",
+    "holdout_end": "2018-08-20",
+    "holdout_weeks": 8,
+    "series": 13,
+    "xgboost": {
+      "wape": 0.28352904923201316,
+      "mae": 37.592135190963745,
+      "rmse": 54.20878319497068
+    },
+    "holt": {
+      "wape": 0.25676306476852173,
+      "mae": 34.043325962434096,
+      "rmse": 52.109226693928115
+    },
+    "seasonal_naive": {
+      "wape": 0.47965769816520415,
+      "mae": 63.59615384615385,
+      "rmse": 101.2237620324398
+    },
+    "moving_average_4": {
+      "wape": 0.2599898469794764,
+      "mae": 34.47115384615385,
+      "rmse": 51.687392451753055
+    },
+    "moving_average_8": {
+      "wape": 0.25727028791065343,
+      "mae": 34.11057692307692,
+      "rmse": 50.80722190867085
+    },
+    "selected": "holt",
+    "selection_rule": "Lowest WAPE on the 8-week holdout. The holdout is not used for fitting."
+  },
+  "history": [
+    {
+      "week": "2017-01-02",
+      "category": "Auto",
+      "units": 2.0,
+      "revenue": 21.8
+    },
+    {
+      "week": "2017-01-09",
+      "category": "Auto",
+      "units": 0.0,
+      "revenue": 0.0
+    },
+    {
+      "week": "2017-01-16",
+      "category": "Auto",
+      "units": 11.0,
+      "revenue": 1827.99
+    },
+    {
+      "week": "2017-01-23",
+      "category": "Auto",
+      "units": 12.0,
+      "revenue": 2274.06
+    },
+    {
+      "week": "2017-01-30",
+      "category": "Auto",
+      "units": 16.0,
+      "revenue": 2139.1
+    },
+    {
+      "week": "2017-02-06",
+      "category": "Auto",
+      "units": 33.0,
+      "revenue": 4980.29
+    },
+    {
+      "week": "2017-02-13",
+      "category": "Auto",
+      "units": 21.0,
+      "revenue": 3183.21
+    },
+    {
+      "week": "2017-02-20",
+      "category": "Auto",
+      "units": 18.0,
+      "revenue": 2612.37
+    },
+    {
+      "week": "2017-02-27",
+      "category": "Auto",
+      "units": 10.0,
+      "revenue": 1200.76
+    },
+    {
+      "week": "2017-03-06",
+      "category": "Auto",
+      "units": 20.0,
+      "revenue": 3567.94
+    },
+    {
+      "week": "2017-03-13",
+      "category": "Auto",
+      "units": 13.0,
+      "revenue": 2346.6
+    },
+    {
+      "week": "2017-03-20",
+      "category": "Auto",
+      "units": 19.0,
+      "revenue": 3460.14
+    },
+    {
+      "week": "2017-03-27",
+      "category": "Auto",
+      "units": 24.0,
+      "revenue": 4985.47
+    },
+    {
+      "week": "2017-04-03",
+      "category": "Auto",
+      "units": 18.0,
+      "revenue": 2942.58
+    },
+    {
+      "week": "2017-04-10",
+      "category": "Auto",
+      "units": 25.0,
+      "revenue": 3875.85
+    },
+    {
+      "week": "2017-04-17",
+      "category": "Auto",
+      "units": 16.0,
+      "revenue": 2200.95
+    },
+    {
+      "week": "2017-04-24",
+      "category": "Auto",
+      "units": 18.0,
+      "revenue": 3981.95
+    },
+    {
+      "week": "2017-05-01",
+      "category": "Auto",
+      "units": 21.0,
+      "revenue": 2376.65
+    },
+    {
+      "week": "2017-05-08",
+      "category": "Auto",
+      "units": 21.0,
+      "revenue": 3338.14
+    },
+    {
+      "week": "2017-05-15",
+      "category": "Auto",
+      "units": 28.0,
+      "revenue": 5057.1
+    },
+    {
+      "week": "2017-05-22",
+      "category": "Auto",
+      "units": 27.0,
+      "revenue": 3708.1
+    },
+    {
+      "week": "2017-05-29",
+      "category": "Auto",
+      "units": 23.0,
+      "revenue": 3890.05
+    },
+    {
+      "week": "2017-06-05",
+      "category": "Auto",
+      "units": 32.0,
+      "revenue": 4760.23
+    },
+    {
+      "week": "2017-06-12",
+      "category": "Auto",
+      "units": 27.0,
+      "revenue": 15702.82
+    },
+    {
+      "week": "2017-06-19",
+      "category": "Auto",
+      "units": 23.0,
+      "revenue": 5346.91
+    },
+    {
+      "week": "2017-06-26",
+      "category": "Auto",
+      "units": 25.0,
+      "revenue": 3641.86
+    },
+    {
+      "week": "2017-07-03",
+      "category": "Auto",
+      "units": 19.0,
+      "revenue": 1848.5
+    },
+    {
+      "week": "2017-07-10",
+      "category": "Auto",
+      "units": 34.0,
+      "revenue": 2648.02
+    },
+    {
+      "week": "2017-07-17",
+      "category": "Auto",
+      "units": 27.0,
+      "revenue": 6172.21
+    },
+    {
+      "week": "2017-07-24",
+      "category": "Auto",
+      "units": 28.0,
+      "revenue": 1985.12
+    },
+    {
+      "week": "2017-07-31",
+      "category": "Auto",
+      "units": 42.0,
+      "revenue": 5641.99
+    },
+    {
+      "week": "2017-08-07",
+      "category": "Auto",
+      "units": 22.0,
+      "revenue": 4089.7
+    },
+    {
+      "week": "2017-08-14",
+      "category": "Auto",
+      "units": 38.0,
+      "revenue": 3436.81
+    },
+    {
+      "week": "2017-08-21",
+      "category": "Auto",
+      "units": 44.0,
+      "revenue": 4140.23
+    },
+    {
+      "week": "2017-08-28",
+      "category": "Auto",
+      "units": 23.0,
+      "revenue": 2335.67
+    },
+    {
+      "week": "2017-09-04",
+      "category": "Auto",
+      "units": 18.0,
+      "revenue": 2885.79
+    },
+    {
+      "week": "2017-09-11",
+      "category": "Auto",
+      "units": 22.0,
+      "revenue": 1941.55
+    },
+    {
+      "week": "2017-09-18",
+      "category": "Auto",
+      "units": 28.0,
+      "revenue": 2764.41
+    },
+    {
+      "week": "2017-09-25",
+      "category": "Auto",
+      "units": 37.0,
+      "revenue": 6932.53
+    },
+    {
+      "week": "2017-10-02",
+      "category": "Auto",
+      "units": 33.0,
+      "revenue": 5797.09
+    },
+    {
+      "week": "2017-10-09",
+      "category": "Auto",
+      "units": 41.0,
+      "revenue": 5412.45
+    },
+    {
+      "week": "2017-10-16",
+      "category": "Auto",
+      "units": 38.0,
+      "revenue": 5999.51
+    },
+    {
+      "week": "2017-10-23",
+      "category": "Auto",
+      "units": 27.0,
+      "revenue": 2841.95
+    },
+    {
+      "week": "2017-10-30",
+      "category": "Auto",
+      "units": 22.0,
+      "revenue": 4360.07
+    },
+    {
+      "week": "2017-11-06",
+      "category": "Auto",
+      "units": 46.0,
+      "revenue": 4494.69
+    },
+    {
+      "week": "2017-11-13",
+      "category": "Auto",
+      "units": 41.0,
+      "revenue": 4775.68
+    },
+    {
+      "week": "2017-11-20",
+      "category": "Auto",
+      "units": 103.0,
+      "revenue": 13557.26
+    },
+    {
+      "week": "2017-11-27",
+      "category": "Auto",
+      "units": 80.0,
+      "revenue": 12186.44
+    },
+    {
+      "week": "2017-12-04",
+      "category": "Auto",
+      "units": 85.0,
+      "revenue": 12101.54
+    },
+    {
+      "week": "2017-12-11",
+      "category": "Auto",
+      "units": 85.0,
+      "revenue": 11489.29
+    },
+    {
+      "week": "2017-12-18",
+      "category": "Auto",
+      "units": 46.0,
+      "revenue": 8772.33
+    },
+    {
+      "week": "2017-12-25",
+      "category": "Auto",
+      "units": 20.0,
+      "revenue": 2516.34
+    },
+    {
+      "week": "2018-01-01",
+      "category": "Auto",
+      "units": 54.0,
+      "revenue": 7488.97
+    },
+    {
+      "week": "2018-01-08",
+      "category": "Auto",
+      "units": 49.0,
+      "revenue": 7332.3
+    },
+    {
+      "week": "2018-01-15",
+      "category": "Auto",
+      "units": 81.0,
+      "revenue": 10677.28
+    },
+    {
+      "week": "2018-01-22",
+      "category": "Auto",
+      "units": 53.0,
+      "revenue": 6312.45
+    },
+    {
+      "week": "2018-01-29",
+      "category": "Auto",
+      "units": 73.0,
+      "revenue": 9462.14
+    },
+    {
+      "week": "2018-02-05",
+      "category": "Auto",
+      "units": 52.0,
+      "revenue": 10436.67
+    },
+    {
+      "week": "2018-02-12",
+      "category": "Auto",
+      "units": 95.0,
+      "revenue": 9557.29
+    },
+    {
+      "week": "2018-02-19",
+      "category": "Auto",
+      "units": 87.0,
+      "revenue": 11221.6
+    },
+    {
+      "week": "2018-02-26",
+      "category": "Auto",
+      "units": 75.0,
+      "revenue": 8575.95
+    },
+    {
+      "week": "2018-03-05",
+      "category": "Auto",
+      "units": 65.0,
+      "revenue": 9461.36
+    },
+    {
+      "week": "2018-03-12",
+      "category": "Auto",
+      "units": 80.0,
+      "revenue": 12526.3
+    },
+    {
+      "week": "2018-03-19",
+      "category": "Auto",
+      "units": 93.0,
+      "revenue": 10019.92
+    },
+    {
+      "week": "2018-03-26",
+      "category": "Auto",
+      "units": 72.0,
+      "revenue": 9852.0
+    },
+    {
+      "week": "2018-04-02",
+      "category": "Auto",
+      "units": 87.0,
+      "revenue": 12369.41
+    },
+    {
+      "week": "2018-04-09",
+      "category": "Auto",
+      "units": 87.0,
+      "revenue": 12893.92
+    },
+    {
+      "week": "2018-04-16",
+      "category": "Auto",
+      "units": 80.0,
+      "revenue": 10694.93
+    },
+    {
+      "week": "2018-04-23",
+      "category": "Auto",
+      "units": 73.0,
+      "revenue": 9209.14
+    },
+    {
+      "week": "2018-04-30",
+      "category": "Auto",
+      "units": 78.0,
+      "revenue": 10778.72
+    },
+    {
+      "week": "2018-05-07",
+      "category": "Auto",
+      "units": 90.0,
+      "revenue": 11753.82
+    },
+    {
+      "week": "2018-05-14",
+      "category": "Auto",
+      "units": 96.0,
+      "revenue": 12135.76
+    },
+    {
+      "week": "2018-05-21",
+      "category": "Auto",
+      "units": 37.0,
+      "revenue": 4259.51
+    },
+    {
+      "week": "2018-05-28",
+      "category": "Auto",
+      "units": 41.0,
+      "revenue": 9364.03
+    },
+    {
+      "week": "2018-06-04",
+      "category": "Auto",
+      "units": 79.0,
+      "revenue": 9277.16
+    },
+    {
+      "week": "2018-06-11",
+      "category": "Auto",
+      "units": 55.0,
+      "revenue": 8098.56
+    },
+    {
+      "week": "2018-06-18",
+      "category": "Auto",
+      "units": 73.0,
+      "revenue": 10762.75
+    },
+    {
+      "week": "2018-06-25",
+      "category": "Auto",
+      "units": 69.0,
+      "revenue": 10532.28
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Auto",
+      "units": 59.0,
+      "revenue": 6195.19
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Auto",
+      "units": 55.0,
+      "revenue": 7212.3
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Auto",
+      "units": 93.0,
+      "revenue": 14012.92
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Auto",
+      "units": 97.0,
+      "revenue": 10896.69
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Auto",
+      "units": 99.0,
+      "revenue": 10280.77
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Auto",
+      "units": 135.0,
+      "revenue": 15954.96
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Auto",
+      "units": 103.0,
+      "revenue": 18142.93
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Auto",
+      "units": 59.0,
+      "revenue": 5070.94
+    },
+    {
+      "week": "2017-01-02",
+      "category": "Bed Bath Table",
+      "units": 1.0,
+      "revenue": 68.9
+    },
+    {
+      "week": "2017-01-09",
+      "category": "Bed Bath Table",
+      "units": 4.0,
+      "revenue": 233.6
+    },
+    {
+      "week": "2017-01-16",
+      "category": "Bed Bath Table",
+      "units": 11.0,
+      "revenue": 1101.1
+    },
+    {
+      "week": "2017-01-23",
+      "category": "Bed Bath Table",
+      "units": 17.0,
+      "revenue": 1245.38
+    },
+    {
+      "week": "2017-01-30",
+      "category": "Bed Bath Table",
+      "units": 33.0,
+      "revenue": 3144.54
+    },
+    {
+      "week": "2017-02-06",
+      "category": "Bed Bath Table",
+      "units": 45.0,
+      "revenue": 4216.69
+    },
+    {
+      "week": "2017-02-13",
+      "category": "Bed Bath Table",
+      "units": 47.0,
+      "revenue": 4821.63
+    },
+    {
+      "week": "2017-02-20",
+      "category": "Bed Bath Table",
+      "units": 33.0,
+      "revenue": 3142.98
+    },
+    {
+      "week": "2017-02-27",
+      "category": "Bed Bath Table",
+      "units": 54.0,
+      "revenue": 5374.46
+    },
+    {
+      "week": "2017-03-06",
+      "category": "Bed Bath Table",
+      "units": 65.0,
+      "revenue": 6559.05
+    },
+    {
+      "week": "2017-03-13",
+      "category": "Bed Bath Table",
+      "units": 57.0,
+      "revenue": 4873.31
+    },
+    {
+      "week": "2017-03-20",
+      "category": "Bed Bath Table",
+      "units": 72.0,
+      "revenue": 6357.48
+    },
+    {
+      "week": "2017-03-27",
+      "category": "Bed Bath Table",
+      "units": 74.0,
+      "revenue": 6027.21
+    },
+    {
+      "week": "2017-04-03",
+      "category": "Bed Bath Table",
+      "units": 74.0,
+      "revenue": 5668.5
+    },
+    {
+      "week": "2017-04-10",
+      "category": "Bed Bath Table",
+      "units": 33.0,
+      "revenue": 2667.38
+    },
+    {
+      "week": "2017-04-17",
+      "category": "Bed Bath Table",
+      "units": 76.0,
+      "revenue": 6387.09
+    },
+    {
+      "week": "2017-04-24",
+      "category": "Bed Bath Table",
+      "units": 57.0,
+      "revenue": 6700.1
+    },
+    {
+      "week": "2017-05-01",
+      "category": "Bed Bath Table",
+      "units": 66.0,
+      "revenue": 5503.6
+    },
+    {
+      "week": "2017-05-08",
+      "category": "Bed Bath Table",
+      "units": 77.0,
+      "revenue": 7417.98
+    },
+    {
+      "week": "2017-05-15",
+      "category": "Bed Bath Table",
+      "units": 81.0,
+      "revenue": 6806.74
+    },
+    {
+      "week": "2017-05-22",
+      "category": "Bed Bath Table",
+      "units": 101.0,
+      "revenue": 9909.87
+    },
+    {
+      "week": "2017-05-29",
+      "category": "Bed Bath Table",
+      "units": 75.0,
+      "revenue": 6485.49
+    },
+    {
+      "week": "2017-06-05",
+      "category": "Bed Bath Table",
+      "units": 99.0,
+      "revenue": 8522.14
+    },
+    {
+      "week": "2017-06-12",
+      "category": "Bed Bath Table",
+      "units": 93.0,
+      "revenue": 8250.07
+    },
+    {
+      "week": "2017-06-19",
+      "category": "Bed Bath Table",
+      "units": 73.0,
+      "revenue": 6318.94
+    },
+    {
+      "week": "2017-06-26",
+      "category": "Bed Bath Table",
+      "units": 90.0,
+      "revenue": 9820.02
+    },
+    {
+      "week": "2017-07-03",
+      "category": "Bed Bath Table",
+      "units": 127.0,
+      "revenue": 12885.45
+    },
+    {
+      "week": "2017-07-10",
+      "category": "Bed Bath Table",
+      "units": 137.0,
+      "revenue": 15984.29
+    },
+    {
+      "week": "2017-07-17",
+      "category": "Bed Bath Table",
+      "units": 151.0,
+      "revenue": 18291.54
+    },
+    {
+      "week": "2017-07-24",
+      "category": "Bed Bath Table",
+      "units": 117.0,
+      "revenue": 11999.43
+    },
+    {
+      "week": "2017-07-31",
+      "category": "Bed Bath Table",
+      "units": 93.0,
+      "revenue": 10641.1
+    },
+    {
+      "week": "2017-08-07",
+      "category": "Bed Bath Table",
+      "units": 135.0,
+      "revenue": 15394.64
+    },
+    {
+      "week": "2017-08-14",
+      "category": "Bed Bath Table",
+      "units": 140.0,
+      "revenue": 15139.11
+    },
+    {
+      "week": "2017-08-21",
+      "category": "Bed Bath Table",
+      "units": 97.0,
+      "revenue": 10203.26
+    },
+    {
+      "week": "2017-08-28",
+      "category": "Bed Bath Table",
+      "units": 90.0,
+      "revenue": 10623.13
+    },
+    {
+      "week": "2017-09-04",
+      "category": "Bed Bath Table",
+      "units": 95.0,
+      "revenue": 9734.72
+    },
+    {
+      "week": "2017-09-11",
+      "category": "Bed Bath Table",
+      "units": 164.0,
+      "revenue": 15434.14
+    },
+    {
+      "week": "2017-09-18",
+      "category": "Bed Bath Table",
+      "units": 154.0,
+      "revenue": 14559.78
+    },
+    {
+      "week": "2017-09-25",
+      "category": "Bed Bath Table",
+      "units": 97.0,
+      "revenue": 10189.54
+    },
+    {
+      "week": "2017-10-02",
+      "category": "Bed Bath Table",
+      "units": 97.0,
+      "revenue": 7773.14
+    },
+    {
+      "week": "2017-10-09",
+      "category": "Bed Bath Table",
+      "units": 120.0,
+      "revenue": 9912.28
+    },
+    {
+      "week": "2017-10-16",
+      "category": "Bed Bath Table",
+      "units": 140.0,
+      "revenue": 11500.46
+    },
+    {
+      "week": "2017-10-23",
+      "category": "Bed Bath Table",
+      "units": 132.0,
+      "revenue": 11441.1
+    },
+    {
+      "week": "2017-10-30",
+      "category": "Bed Bath Table",
+      "units": 126.0,
+      "revenue": 11561.39
+    },
+    {
+      "week": "2017-11-06",
+      "category": "Bed Bath Table",
+      "units": 150.0,
+      "revenue": 13427.83
+    },
+    {
+      "week": "2017-11-13",
+      "category": "Bed Bath Table",
+      "units": 136.0,
+      "revenue": 13745.34
+    },
+    {
+      "week": "2017-11-20",
+      "category": "Bed Bath Table",
+      "units": 430.0,
+      "revenue": 38807.76
+    },
+    {
+      "week": "2017-11-27",
+      "category": "Bed Bath Table",
+      "units": 236.0,
+      "revenue": 21787.03
+    },
+    {
+      "week": "2017-12-04",
+      "category": "Bed Bath Table",
+      "units": 137.0,
+      "revenue": 12859.95
+    },
+    {
+      "week": "2017-12-11",
+      "category": "Bed Bath Table",
+      "units": 122.0,
+      "revenue": 10596.78
+    },
+    {
+      "week": "2017-12-18",
+      "category": "Bed Bath Table",
+      "units": 105.0,
+      "revenue": 9756.62
+    },
+    {
+      "week": "2017-12-25",
+      "category": "Bed Bath Table",
+      "units": 99.0,
+      "revenue": 8722.86
+    },
+    {
+      "week": "2018-01-01",
+      "category": "Bed Bath Table",
+      "units": 158.0,
+      "revenue": 15003.49
+    },
+    {
+      "week": "2018-01-08",
+      "category": "Bed Bath Table",
+      "units": 189.0,
+      "revenue": 19037.72
+    },
+    {
+      "week": "2018-01-15",
+      "category": "Bed Bath Table",
+      "units": 179.0,
+      "revenue": 14187.59
+    },
+    {
+      "week": "2018-01-22",
+      "category": "Bed Bath Table",
+      "units": 199.0,
+      "revenue": 17224.17
+    },
+    {
+      "week": "2018-01-29",
+      "category": "Bed Bath Table",
+      "units": 205.0,
+      "revenue": 17322.65
+    },
+    {
+      "week": "2018-02-05",
+      "category": "Bed Bath Table",
+      "units": 200.0,
+      "revenue": 16477.06
+    },
+    {
+      "week": "2018-02-12",
+      "category": "Bed Bath Table",
+      "units": 181.0,
+      "revenue": 15431.91
+    },
+    {
+      "week": "2018-02-19",
+      "category": "Bed Bath Table",
+      "units": 143.0,
+      "revenue": 14623.4
+    },
+    {
+      "week": "2018-02-26",
+      "category": "Bed Bath Table",
+      "units": 164.0,
+      "revenue": 15169.23
+    },
+    {
+      "week": "2018-03-05",
+      "category": "Bed Bath Table",
+      "units": 155.0,
+      "revenue": 13381.66
+    },
+    {
+      "week": "2018-03-12",
+      "category": "Bed Bath Table",
+      "units": 172.0,
+      "revenue": 16266.02
+    },
+    {
+      "week": "2018-03-19",
+      "category": "Bed Bath Table",
+      "units": 210.0,
+      "revenue": 16763.49
+    },
+    {
+      "week": "2018-03-26",
+      "category": "Bed Bath Table",
+      "units": 162.0,
+      "revenue": 14516.33
+    },
+    {
+      "week": "2018-04-02",
+      "category": "Bed Bath Table",
+      "units": 170.0,
+      "revenue": 17195.48
+    },
+    {
+      "week": "2018-04-09",
+      "category": "Bed Bath Table",
+      "units": 179.0,
+      "revenue": 17441.48
+    },
+    {
+      "week": "2018-04-16",
+      "category": "Bed Bath Table",
+      "units": 180.0,
+      "revenue": 15982.34
+    },
+    {
+      "week": "2018-04-23",
+      "category": "Bed Bath Table",
+      "units": 161.0,
+      "revenue": 16027.24
+    },
+    {
+      "week": "2018-04-30",
+      "category": "Bed Bath Table",
+      "units": 184.0,
+      "revenue": 17953.29
+    },
+    {
+      "week": "2018-05-07",
+      "category": "Bed Bath Table",
+      "units": 163.0,
+      "revenue": 13911.27
+    },
+    {
+      "week": "2018-05-14",
+      "category": "Bed Bath Table",
+      "units": 215.0,
+      "revenue": 21842.13
+    },
+    {
+      "week": "2018-05-21",
+      "category": "Bed Bath Table",
+      "units": 132.0,
+      "revenue": 12782.2
+    },
+    {
+      "week": "2018-05-28",
+      "category": "Bed Bath Table",
+      "units": 129.0,
+      "revenue": 13374.12
+    },
+    {
+      "week": "2018-06-04",
+      "category": "Bed Bath Table",
+      "units": 198.0,
+      "revenue": 16937.45
+    },
+    {
+      "week": "2018-06-11",
+      "category": "Bed Bath Table",
+      "units": 182.0,
+      "revenue": 15842.34
+    },
+    {
+      "week": "2018-06-18",
+      "category": "Bed Bath Table",
+      "units": 193.0,
+      "revenue": 19646.57
+    },
+    {
+      "week": "2018-06-25",
+      "category": "Bed Bath Table",
+      "units": 154.0,
+      "revenue": 13973.64
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Bed Bath Table",
+      "units": 125.0,
+      "revenue": 11462.02
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Bed Bath Table",
+      "units": 79.0,
+      "revenue": 7618.3
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Bed Bath Table",
+      "units": 182.0,
+      "revenue": 16059.98
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Bed Bath Table",
+      "units": 150.0,
+      "revenue": 12528.54
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Bed Bath Table",
+      "units": 197.0,
+      "revenue": 19906.85
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Bed Bath Table",
+      "units": 193.0,
+      "revenue": 16958.82
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Bed Bath Table",
+      "units": 211.0,
+      "revenue": 18661.07
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Bed Bath Table",
+      "units": 104.0,
+      "revenue": 9782.71
+    },
+    {
+      "week": "2017-01-02",
+      "category": "Computers Accessories",
+      "units": 0.0,
+      "revenue": 0.0
+    },
+    {
+      "week": "2017-01-09",
+      "category": "Computers Accessories",
+      "units": 4.0,
+      "revenue": 402.9
+    },
+    {
+      "week": "2017-01-16",
+      "category": "Computers Accessories",
+      "units": 5.0,
+      "revenue": 345.5
+    },
+    {
+      "week": "2017-01-23",
+      "category": "Computers Accessories",
+      "units": 17.0,
+      "revenue": 2515.24
+    },
+    {
+      "week": "2017-01-30",
+      "category": "Computers Accessories",
+      "units": 18.0,
+      "revenue": 1592.53
+    },
+    {
+      "week": "2017-02-06",
+      "category": "Computers Accessories",
+      "units": 26.0,
+      "revenue": 5866.27
+    },
+    {
+      "week": "2017-02-13",
+      "category": "Computers Accessories",
+      "units": 29.0,
+      "revenue": 2580.31
+    },
+    {
+      "week": "2017-02-20",
+      "category": "Computers Accessories",
+      "units": 29.0,
+      "revenue": 1804.78
+    },
+    {
+      "week": "2017-02-27",
+      "category": "Computers Accessories",
+      "units": 23.0,
+      "revenue": 2758.82
+    },
+    {
+      "week": "2017-03-06",
+      "category": "Computers Accessories",
+      "units": 50.0,
+      "revenue": 7466.57
+    },
+    {
+      "week": "2017-03-13",
+      "category": "Computers Accessories",
+      "units": 28.0,
+      "revenue": 2614.04
+    },
+    {
+      "week": "2017-03-20",
+      "category": "Computers Accessories",
+      "units": 39.0,
+      "revenue": 8939.03
+    },
+    {
+      "week": "2017-03-27",
+      "category": "Computers Accessories",
+      "units": 37.0,
+      "revenue": 6774.92
+    },
+    {
+      "week": "2017-04-03",
+      "category": "Computers Accessories",
+      "units": 21.0,
+      "revenue": 6037.1
+    },
+    {
+      "week": "2017-04-10",
+      "category": "Computers Accessories",
+      "units": 25.0,
+      "revenue": 2645.23
+    },
+    {
+      "week": "2017-04-17",
+      "category": "Computers Accessories",
+      "units": 36.0,
+      "revenue": 5640.3
+    },
+    {
+      "week": "2017-04-24",
+      "category": "Computers Accessories",
+      "units": 47.0,
+      "revenue": 3691.95
+    },
+    {
+      "week": "2017-05-01",
+      "category": "Computers Accessories",
+      "units": 42.0,
+      "revenue": 5059.75
+    },
+    {
+      "week": "2017-05-08",
+      "category": "Computers Accessories",
+      "units": 90.0,
+      "revenue": 18096.38
+    },
+    {
+      "week": "2017-05-15",
+      "category": "Computers Accessories",
+      "units": 86.0,
+      "revenue": 9814.31
+    },
+    {
+      "week": "2017-05-22",
+      "category": "Computers Accessories",
+      "units": 57.0,
+      "revenue": 8178.55
+    },
+    {
+      "week": "2017-05-29",
+      "category": "Computers Accessories",
+      "units": 68.0,
+      "revenue": 8319.95
+    },
+    {
+      "week": "2017-06-05",
+      "category": "Computers Accessories",
+      "units": 69.0,
+      "revenue": 10769.63
+    },
+    {
+      "week": "2017-06-12",
+      "category": "Computers Accessories",
+      "units": 73.0,
+      "revenue": 7836.11
+    },
+    {
+      "week": "2017-06-19",
+      "category": "Computers Accessories",
+      "units": 52.0,
+      "revenue": 5910.45
+    },
+    {
+      "week": "2017-06-26",
+      "category": "Computers Accessories",
+      "units": 34.0,
+      "revenue": 7904.05
+    },
+    {
+      "week": "2017-07-03",
+      "category": "Computers Accessories",
+      "units": 61.0,
+      "revenue": 10009.97
+    },
+    {
+      "week": "2017-07-10",
+      "category": "Computers Accessories",
+      "units": 73.0,
+      "revenue": 8277.87
+    },
+    {
+      "week": "2017-07-17",
+      "category": "Computers Accessories",
+      "units": 82.0,
+      "revenue": 10258.08
+    },
+    {
+      "week": "2017-07-24",
+      "category": "Computers Accessories",
+      "units": 81.0,
+      "revenue": 7466.87
+    },
+    {
+      "week": "2017-07-31",
+      "category": "Computers Accessories",
+      "units": 84.0,
+      "revenue": 8309.95
+    },
+    {
+      "week": "2017-08-07",
+      "category": "Computers Accessories",
+      "units": 75.0,
+      "revenue": 8972.23
+    },
+    {
+      "week": "2017-08-14",
+      "category": "Computers Accessories",
+      "units": 85.0,
+      "revenue": 6451.18
+    },
+    {
+      "week": "2017-08-21",
+      "category": "Computers Accessories",
+      "units": 73.0,
+      "revenue": 8281.9
+    },
+    {
+      "week": "2017-08-28",
+      "category": "Computers Accessories",
+      "units": 57.0,
+      "revenue": 4774.12
+    },
+    {
+      "week": "2017-09-04",
+      "category": "Computers Accessories",
+      "units": 56.0,
+      "revenue": 5930.51
+    },
+    {
+      "week": "2017-09-11",
+      "category": "Computers Accessories",
+      "units": 72.0,
+      "revenue": 7018.34
+    },
+    {
+      "week": "2017-09-18",
+      "category": "Computers Accessories",
+      "units": 50.0,
+      "revenue": 8004.06
+    },
+    {
+      "week": "2017-09-25",
+      "category": "Computers Accessories",
+      "units": 55.0,
+      "revenue": 5501.07
+    },
+    {
+      "week": "2017-10-02",
+      "category": "Computers Accessories",
+      "units": 62.0,
+      "revenue": 8236.46
+    },
+    {
+      "week": "2017-10-09",
+      "category": "Computers Accessories",
+      "units": 71.0,
+      "revenue": 10259.48
+    },
+    {
+      "week": "2017-10-16",
+      "category": "Computers Accessories",
+      "units": 70.0,
+      "revenue": 8123.89
+    },
+    {
+      "week": "2017-10-23",
+      "category": "Computers Accessories",
+      "units": 72.0,
+      "revenue": 10476.21
+    },
+    {
+      "week": "2017-10-30",
+      "category": "Computers Accessories",
+      "units": 67.0,
+      "revenue": 8635.31
+    },
+    {
+      "week": "2017-11-06",
+      "category": "Computers Accessories",
+      "units": 81.0,
+      "revenue": 9818.44
+    },
+    {
+      "week": "2017-11-13",
+      "category": "Computers Accessories",
+      "units": 94.0,
+      "revenue": 11981.79
+    },
+    {
+      "week": "2017-11-20",
+      "category": "Computers Accessories",
+      "units": 198.0,
+      "revenue": 30606.61
+    },
+    {
+      "week": "2017-11-27",
+      "category": "Computers Accessories",
+      "units": 138.0,
+      "revenue": 17186.02
+    },
+    {
+      "week": "2017-12-04",
+      "category": "Computers Accessories",
+      "units": 88.0,
+      "revenue": 9264.37
+    },
+    {
+      "week": "2017-12-11",
+      "category": "Computers Accessories",
+      "units": 56.0,
+      "revenue": 10264.64
+    },
+    {
+      "week": "2017-12-18",
+      "category": "Computers Accessories",
+      "units": 66.0,
+      "revenue": 9863.87
+    },
+    {
+      "week": "2017-12-25",
+      "category": "Computers Accessories",
+      "units": 38.0,
+      "revenue": 4248.38
+    },
+    {
+      "week": "2018-01-01",
+      "category": "Computers Accessories",
+      "units": 82.0,
+      "revenue": 12145.0
+    },
+    {
+      "week": "2018-01-08",
+      "category": "Computers Accessories",
+      "units": 174.0,
+      "revenue": 22416.19
+    },
+    {
+      "week": "2018-01-15",
+      "category": "Computers Accessories",
+      "units": 147.0,
+      "revenue": 17331.42
+    },
+    {
+      "week": "2018-01-22",
+      "category": "Computers Accessories",
+      "units": 170.0,
+      "revenue": 17126.36
+    },
+    {
+      "week": "2018-01-29",
+      "category": "Computers Accessories",
+      "units": 214.0,
+      "revenue": 22620.57
+    },
+    {
+      "week": "2018-02-05",
+      "category": "Computers Accessories",
+      "units": 209.0,
+      "revenue": 21291.14
+    },
+    {
+      "week": "2018-02-12",
+      "category": "Computers Accessories",
+      "units": 205.0,
+      "revenue": 22225.12
+    },
+    {
+      "week": "2018-02-19",
+      "category": "Computers Accessories",
+      "units": 296.0,
+      "revenue": 30047.56
+    },
+    {
+      "week": "2018-02-26",
+      "category": "Computers Accessories",
+      "units": 284.0,
+      "revenue": 27344.13
+    },
+    {
+      "week": "2018-03-05",
+      "category": "Computers Accessories",
+      "units": 175.0,
+      "revenue": 20621.22
+    },
+    {
+      "week": "2018-03-12",
+      "category": "Computers Accessories",
+      "units": 134.0,
+      "revenue": 17306.4
+    },
+    {
+      "week": "2018-03-19",
+      "category": "Computers Accessories",
+      "units": 181.0,
+      "revenue": 20288.78
+    },
+    {
+      "week": "2018-03-26",
+      "category": "Computers Accessories",
+      "units": 154.0,
+      "revenue": 16234.12
+    },
+    {
+      "week": "2018-04-02",
+      "category": "Computers Accessories",
+      "units": 152.0,
+      "revenue": 19650.75
+    },
+    {
+      "week": "2018-04-09",
+      "category": "Computers Accessories",
+      "units": 104.0,
+      "revenue": 10624.38
+    },
+    {
+      "week": "2018-04-16",
+      "category": "Computers Accessories",
+      "units": 141.0,
+      "revenue": 13701.79
+    },
+    {
+      "week": "2018-04-23",
+      "category": "Computers Accessories",
+      "units": 99.0,
+      "revenue": 9390.61
+    },
+    {
+      "week": "2018-04-30",
+      "category": "Computers Accessories",
+      "units": 105.0,
+      "revenue": 11077.38
+    },
+    {
+      "week": "2018-05-07",
+      "category": "Computers Accessories",
+      "units": 132.0,
+      "revenue": 16119.45
+    },
+    {
+      "week": "2018-05-14",
+      "category": "Computers Accessories",
+      "units": 124.0,
+      "revenue": 12679.73
+    },
+    {
+      "week": "2018-05-21",
+      "category": "Computers Accessories",
+      "units": 73.0,
+      "revenue": 9118.44
+    },
+    {
+      "week": "2018-05-28",
+      "category": "Computers Accessories",
+      "units": 49.0,
+      "revenue": 6310.01
+    },
+    {
+      "week": "2018-06-04",
+      "category": "Computers Accessories",
+      "units": 111.0,
+      "revenue": 12711.78
+    },
+    {
+      "week": "2018-06-11",
+      "category": "Computers Accessories",
+      "units": 79.0,
+      "revenue": 7549.43
+    },
+    {
+      "week": "2018-06-18",
+      "category": "Computers Accessories",
+      "units": 104.0,
+      "revenue": 9455.66
+    },
+    {
+      "week": "2018-06-25",
+      "category": "Computers Accessories",
+      "units": 103.0,
+      "revenue": 10457.5
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Computers Accessories",
+      "units": 78.0,
+      "revenue": 8807.57
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Computers Accessories",
+      "units": 65.0,
+      "revenue": 6407.58
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Computers Accessories",
+      "units": 103.0,
+      "revenue": 9742.83
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Computers Accessories",
+      "units": 113.0,
+      "revenue": 10829.81
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Computers Accessories",
+      "units": 147.0,
+      "revenue": 14214.14
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Computers Accessories",
+      "units": 128.0,
+      "revenue": 14815.27
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Computers Accessories",
+      "units": 123.0,
+      "revenue": 11329.34
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Computers Accessories",
+      "units": 58.0,
+      "revenue": 3871.09
+    },
+    {
+      "week": "2017-01-02",
+      "category": "Cool Stuff",
+      "units": 2.0,
+      "revenue": 798.0
+    },
+    {
+      "week": "2017-01-09",
+      "category": "Cool Stuff",
+      "units": 3.0,
+      "revenue": 564.89
+    },
+    {
+      "week": "2017-01-16",
+      "category": "Cool Stuff",
+      "units": 6.0,
+      "revenue": 1447.6
+    },
+    {
+      "week": "2017-01-23",
+      "category": "Cool Stuff",
+      "units": 21.0,
+      "revenue": 3355.3
+    },
+    {
+      "week": "2017-01-30",
+      "category": "Cool Stuff",
+      "units": 22.0,
+      "revenue": 3907.41
+    },
+    {
+      "week": "2017-02-06",
+      "category": "Cool Stuff",
+      "units": 18.0,
+      "revenue": 3610.85
+    },
+    {
+      "week": "2017-02-13",
+      "category": "Cool Stuff",
+      "units": 17.0,
+      "revenue": 2080.72
+    },
+    {
+      "week": "2017-02-20",
+      "category": "Cool Stuff",
+      "units": 12.0,
+      "revenue": 1937.92
+    },
+    {
+      "week": "2017-02-27",
+      "category": "Cool Stuff",
+      "units": 23.0,
+      "revenue": 5133.64
+    },
+    {
+      "week": "2017-03-06",
+      "category": "Cool Stuff",
+      "units": 27.0,
+      "revenue": 4402.98
+    },
+    {
+      "week": "2017-03-13",
+      "category": "Cool Stuff",
+      "units": 29.0,
+      "revenue": 4943.17
+    },
+    {
+      "week": "2017-03-20",
+      "category": "Cool Stuff",
+      "units": 28.0,
+      "revenue": 4923.85
+    },
+    {
+      "week": "2017-03-27",
+      "category": "Cool Stuff",
+      "units": 20.0,
+      "revenue": 5142.36
+    },
+    {
+      "week": "2017-04-03",
+      "category": "Cool Stuff",
+      "units": 28.0,
+      "revenue": 4290.29
+    },
+    {
+      "week": "2017-04-10",
+      "category": "Cool Stuff",
+      "units": 29.0,
+      "revenue": 4774.82
+    },
+    {
+      "week": "2017-04-17",
+      "category": "Cool Stuff",
+      "units": 23.0,
+      "revenue": 4693.78
+    },
+    {
+      "week": "2017-04-24",
+      "category": "Cool Stuff",
+      "units": 30.0,
+      "revenue": 4789.61
+    },
+    {
+      "week": "2017-05-01",
+      "category": "Cool Stuff",
+      "units": 45.0,
+      "revenue": 6577.53
+    },
+    {
+      "week": "2017-05-08",
+      "category": "Cool Stuff",
+      "units": 54.0,
+      "revenue": 6833.01
+    },
+    {
+      "week": "2017-05-15",
+      "category": "Cool Stuff",
+      "units": 68.0,
+      "revenue": 8584.61
+    },
+    {
+      "week": "2017-05-22",
+      "category": "Cool Stuff",
+      "units": 47.0,
+      "revenue": 7543.41
+    },
+    {
+      "week": "2017-05-29",
+      "category": "Cool Stuff",
+      "units": 57.0,
+      "revenue": 10756.34
+    },
+    {
+      "week": "2017-06-05",
+      "category": "Cool Stuff",
+      "units": 42.0,
+      "revenue": 8688.41
+    },
+    {
+      "week": "2017-06-12",
+      "category": "Cool Stuff",
+      "units": 51.0,
+      "revenue": 6513.47
+    },
+    {
+      "week": "2017-06-19",
+      "category": "Cool Stuff",
+      "units": 40.0,
+      "revenue": 9380.63
+    },
+    {
+      "week": "2017-06-26",
+      "category": "Cool Stuff",
+      "units": 57.0,
+      "revenue": 8375.52
+    },
+    {
+      "week": "2017-07-03",
+      "category": "Cool Stuff",
+      "units": 55.0,
+      "revenue": 10627.8
+    },
+    {
+      "week": "2017-07-10",
+      "category": "Cool Stuff",
+      "units": 63.0,
+      "revenue": 9192.55
+    },
+    {
+      "week": "2017-07-17",
+      "category": "Cool Stuff",
+      "units": 50.0,
+      "revenue": 7692.4
+    },
+    {
+      "week": "2017-07-24",
+      "category": "Cool Stuff",
+      "units": 34.0,
+      "revenue": 5998.21
+    },
+    {
+      "week": "2017-07-31",
+      "category": "Cool Stuff",
+      "units": 65.0,
+      "revenue": 7451.68
+    },
+    {
+      "week": "2017-08-07",
+      "category": "Cool Stuff",
+      "units": 67.0,
+      "revenue": 12797.93
+    },
+    {
+      "week": "2017-08-14",
+      "category": "Cool Stuff",
+      "units": 52.0,
+      "revenue": 7265.14
+    },
+    {
+      "week": "2017-08-21",
+      "category": "Cool Stuff",
+      "units": 50.0,
+      "revenue": 7743.95
+    },
+    {
+      "week": "2017-08-28",
+      "category": "Cool Stuff",
+      "units": 45.0,
+      "revenue": 8210.03
+    },
+    {
+      "week": "2017-09-04",
+      "category": "Cool Stuff",
+      "units": 42.0,
+      "revenue": 6698.28
+    },
+    {
+      "week": "2017-09-11",
+      "category": "Cool Stuff",
+      "units": 49.0,
+      "revenue": 8405.62
+    },
+    {
+      "week": "2017-09-18",
+      "category": "Cool Stuff",
+      "units": 46.0,
+      "revenue": 9910.25
+    },
+    {
+      "week": "2017-09-25",
+      "category": "Cool Stuff",
+      "units": 55.0,
+      "revenue": 8285.27
+    },
+    {
+      "week": "2017-10-02",
+      "category": "Cool Stuff",
+      "units": 50.0,
+      "revenue": 8503.95
+    },
+    {
+      "week": "2017-10-09",
+      "category": "Cool Stuff",
+      "units": 61.0,
+      "revenue": 10228.86
+    },
+    {
+      "week": "2017-10-16",
+      "category": "Cool Stuff",
+      "units": 62.0,
+      "revenue": 11424.32
+    },
+    {
+      "week": "2017-10-23",
+      "category": "Cool Stuff",
+      "units": 57.0,
+      "revenue": 10702.61
+    },
+    {
+      "week": "2017-10-30",
+      "category": "Cool Stuff",
+      "units": 58.0,
+      "revenue": 11544.82
+    },
+    {
+      "week": "2017-11-06",
+      "category": "Cool Stuff",
+      "units": 63.0,
+      "revenue": 12237.81
+    },
+    {
+      "week": "2017-11-13",
+      "category": "Cool Stuff",
+      "units": 57.0,
+      "revenue": 10555.05
+    },
+    {
+      "week": "2017-11-20",
+      "category": "Cool Stuff",
+      "units": 91.0,
+      "revenue": 19107.22
+    },
+    {
+      "week": "2017-11-27",
+      "category": "Cool Stuff",
+      "units": 72.0,
+      "revenue": 9074.0
+    },
+    {
+      "week": "2017-12-04",
+      "category": "Cool Stuff",
+      "units": 88.0,
+      "revenue": 14964.47
+    },
+    {
+      "week": "2017-12-11",
+      "category": "Cool Stuff",
+      "units": 64.0,
+      "revenue": 8507.63
+    },
+    {
+      "week": "2017-12-18",
+      "category": "Cool Stuff",
+      "units": 31.0,
+      "revenue": 4805.46
+    },
+    {
+      "week": "2017-12-25",
+      "category": "Cool Stuff",
+      "units": 38.0,
+      "revenue": 5428.87
+    },
+    {
+      "week": "2018-01-01",
+      "category": "Cool Stuff",
+      "units": 63.0,
+      "revenue": 8940.7
+    },
+    {
+      "week": "2018-01-08",
+      "category": "Cool Stuff",
+      "units": 76.0,
+      "revenue": 8627.96
+    },
+    {
+      "week": "2018-01-15",
+      "category": "Cool Stuff",
+      "units": 82.0,
+      "revenue": 9635.76
+    },
+    {
+      "week": "2018-01-22",
+      "category": "Cool Stuff",
+      "units": 55.0,
+      "revenue": 8846.81
+    },
+    {
+      "week": "2018-01-29",
+      "category": "Cool Stuff",
+      "units": 40.0,
+      "revenue": 5900.75
+    },
+    {
+      "week": "2018-02-05",
+      "category": "Cool Stuff",
+      "units": 33.0,
+      "revenue": 5763.25
+    },
+    {
+      "week": "2018-02-12",
+      "category": "Cool Stuff",
+      "units": 51.0,
+      "revenue": 9361.05
+    },
+    {
+      "week": "2018-02-19",
+      "category": "Cool Stuff",
+      "units": 59.0,
+      "revenue": 8585.9
+    },
+    {
+      "week": "2018-02-26",
+      "category": "Cool Stuff",
+      "units": 51.0,
+      "revenue": 7464.36
+    },
+    {
+      "week": "2018-03-05",
+      "category": "Cool Stuff",
+      "units": 59.0,
+      "revenue": 9062.5
+    },
+    {
+      "week": "2018-03-12",
+      "category": "Cool Stuff",
+      "units": 46.0,
+      "revenue": 6617.77
+    },
+    {
+      "week": "2018-03-19",
+      "category": "Cool Stuff",
+      "units": 66.0,
+      "revenue": 10324.25
+    },
+    {
+      "week": "2018-03-26",
+      "category": "Cool Stuff",
+      "units": 49.0,
+      "revenue": 7506.83
+    },
+    {
+      "week": "2018-04-02",
+      "category": "Cool Stuff",
+      "units": 50.0,
+      "revenue": 8399.07
+    },
+    {
+      "week": "2018-04-09",
+      "category": "Cool Stuff",
+      "units": 54.0,
+      "revenue": 7981.59
+    },
+    {
+      "week": "2018-04-16",
+      "category": "Cool Stuff",
+      "units": 44.0,
+      "revenue": 9506.36
+    },
+    {
+      "week": "2018-04-23",
+      "category": "Cool Stuff",
+      "units": 48.0,
+      "revenue": 7375.55
+    },
+    {
+      "week": "2018-04-30",
+      "category": "Cool Stuff",
+      "units": 62.0,
+      "revenue": 10518.94
+    },
+    {
+      "week": "2018-05-07",
+      "category": "Cool Stuff",
+      "units": 48.0,
+      "revenue": 7635.1
+    },
+    {
+      "week": "2018-05-14",
+      "category": "Cool Stuff",
+      "units": 49.0,
+      "revenue": 8548.49
+    },
+    {
+      "week": "2018-05-21",
+      "category": "Cool Stuff",
+      "units": 17.0,
+      "revenue": 3504.11
+    },
+    {
+      "week": "2018-05-28",
+      "category": "Cool Stuff",
+      "units": 17.0,
+      "revenue": 2861.19
+    },
+    {
+      "week": "2018-06-04",
+      "category": "Cool Stuff",
+      "units": 21.0,
+      "revenue": 2871.7
+    },
+    {
+      "week": "2018-06-11",
+      "category": "Cool Stuff",
+      "units": 20.0,
+      "revenue": 6625.38
+    },
+    {
+      "week": "2018-06-18",
+      "category": "Cool Stuff",
+      "units": 24.0,
+      "revenue": 4442.36
+    },
+    {
+      "week": "2018-06-25",
+      "category": "Cool Stuff",
+      "units": 34.0,
+      "revenue": 4500.49
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Cool Stuff",
+      "units": 20.0,
+      "revenue": 2467.39
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Cool Stuff",
+      "units": 26.0,
+      "revenue": 4122.36
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Cool Stuff",
+      "units": 27.0,
+      "revenue": 3889.9
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Cool Stuff",
+      "units": 26.0,
+      "revenue": 8187.81
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Cool Stuff",
+      "units": 40.0,
+      "revenue": 5522.86
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Cool Stuff",
+      "units": 39.0,
+      "revenue": 5215.3
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Cool Stuff",
+      "units": 29.0,
+      "revenue": 4284.04
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Cool Stuff",
+      "units": 19.0,
+      "revenue": 2403.55
+    },
+    {
+      "week": "2017-01-02",
+      "category": "Furniture Decor",
+      "units": 1.0,
+      "revenue": 34.9
+    },
+    {
+      "week": "2017-01-09",
+      "category": "Furniture Decor",
+      "units": 31.0,
+      "revenue": 1939.2
+    },
+    {
+      "week": "2017-01-16",
+      "category": "Furniture Decor",
+      "units": 68.0,
+      "revenue": 4709.22
+    },
+    {
+      "week": "2017-01-23",
+      "category": "Furniture Decor",
+      "units": 56.0,
+      "revenue": 4534.84
+    },
+    {
+      "week": "2017-01-30",
+      "category": "Furniture Decor",
+      "units": 69.0,
+      "revenue": 6438.43
+    },
+    {
+      "week": "2017-02-06",
+      "category": "Furniture Decor",
+      "units": 58.0,
+      "revenue": 4879.87
+    },
+    {
+      "week": "2017-02-13",
+      "category": "Furniture Decor",
+      "units": 63.0,
+      "revenue": 4797.32
+    },
+    {
+      "week": "2017-02-20",
+      "category": "Furniture Decor",
+      "units": 68.0,
+      "revenue": 4727.25
+    },
+    {
+      "week": "2017-02-27",
+      "category": "Furniture Decor",
+      "units": 103.0,
+      "revenue": 6154.73
+    },
+    {
+      "week": "2017-03-06",
+      "category": "Furniture Decor",
+      "units": 69.0,
+      "revenue": 4668.57
+    },
+    {
+      "week": "2017-03-13",
+      "category": "Furniture Decor",
+      "units": 69.0,
+      "revenue": 4844.56
+    },
+    {
+      "week": "2017-03-20",
+      "category": "Furniture Decor",
+      "units": 61.0,
+      "revenue": 4706.81
+    },
+    {
+      "week": "2017-03-27",
+      "category": "Furniture Decor",
+      "units": 42.0,
+      "revenue": 3395.81
+    },
+    {
+      "week": "2017-04-03",
+      "category": "Furniture Decor",
+      "units": 45.0,
+      "revenue": 2958.85
+    },
+    {
+      "week": "2017-04-10",
+      "category": "Furniture Decor",
+      "units": 29.0,
+      "revenue": 3850.45
+    },
+    {
+      "week": "2017-04-17",
+      "category": "Furniture Decor",
+      "units": 54.0,
+      "revenue": 5291.71
+    },
+    {
+      "week": "2017-04-24",
+      "category": "Furniture Decor",
+      "units": 54.0,
+      "revenue": 6375.22
+    },
+    {
+      "week": "2017-05-01",
+      "category": "Furniture Decor",
+      "units": 60.0,
+      "revenue": 4389.21
+    },
+    {
+      "week": "2017-05-08",
+      "category": "Furniture Decor",
+      "units": 58.0,
+      "revenue": 4333.03
+    },
+    {
+      "week": "2017-05-15",
+      "category": "Furniture Decor",
+      "units": 75.0,
+      "revenue": 6601.44
+    },
+    {
+      "week": "2017-05-22",
+      "category": "Furniture Decor",
+      "units": 49.0,
+      "revenue": 4719.96
+    },
+    {
+      "week": "2017-05-29",
+      "category": "Furniture Decor",
+      "units": 56.0,
+      "revenue": 4228.17
+    },
+    {
+      "week": "2017-06-05",
+      "category": "Furniture Decor",
+      "units": 63.0,
+      "revenue": 3083.37
+    },
+    {
+      "week": "2017-06-12",
+      "category": "Furniture Decor",
+      "units": 42.0,
+      "revenue": 2418.53
+    },
+    {
+      "week": "2017-06-19",
+      "category": "Furniture Decor",
+      "units": 56.0,
+      "revenue": 4727.15
+    },
+    {
+      "week": "2017-06-26",
+      "category": "Furniture Decor",
+      "units": 64.0,
+      "revenue": 6702.0
+    },
+    {
+      "week": "2017-07-03",
+      "category": "Furniture Decor",
+      "units": 75.0,
+      "revenue": 6243.62
+    },
+    {
+      "week": "2017-07-10",
+      "category": "Furniture Decor",
+      "units": 66.0,
+      "revenue": 4315.38
+    },
+    {
+      "week": "2017-07-17",
+      "category": "Furniture Decor",
+      "units": 58.0,
+      "revenue": 4450.64
+    },
+    {
+      "week": "2017-07-24",
+      "category": "Furniture Decor",
+      "units": 81.0,
+      "revenue": 6083.36
+    },
+    {
+      "week": "2017-07-31",
+      "category": "Furniture Decor",
+      "units": 101.0,
+      "revenue": 7171.22
+    },
+    {
+      "week": "2017-08-07",
+      "category": "Furniture Decor",
+      "units": 77.0,
+      "revenue": 6361.67
+    },
+    {
+      "week": "2017-08-14",
+      "category": "Furniture Decor",
+      "units": 98.0,
+      "revenue": 8632.52
+    },
+    {
+      "week": "2017-08-21",
+      "category": "Furniture Decor",
+      "units": 105.0,
+      "revenue": 7456.7
+    },
+    {
+      "week": "2017-08-28",
+      "category": "Furniture Decor",
+      "units": 96.0,
+      "revenue": 7178.76
+    },
+    {
+      "week": "2017-09-04",
+      "category": "Furniture Decor",
+      "units": 85.0,
+      "revenue": 7624.89
+    },
+    {
+      "week": "2017-09-11",
+      "category": "Furniture Decor",
+      "units": 76.0,
+      "revenue": 9200.59
+    },
+    {
+      "week": "2017-09-18",
+      "category": "Furniture Decor",
+      "units": 88.0,
+      "revenue": 7131.9
+    },
+    {
+      "week": "2017-09-25",
+      "category": "Furniture Decor",
+      "units": 63.0,
+      "revenue": 4655.85
+    },
+    {
+      "week": "2017-10-02",
+      "category": "Furniture Decor",
+      "units": 67.0,
+      "revenue": 5750.75
+    },
+    {
+      "week": "2017-10-09",
+      "category": "Furniture Decor",
+      "units": 76.0,
+      "revenue": 6825.02
+    },
+    {
+      "week": "2017-10-16",
+      "category": "Furniture Decor",
+      "units": 100.0,
+      "revenue": 8422.56
+    },
+    {
+      "week": "2017-10-23",
+      "category": "Furniture Decor",
+      "units": 95.0,
+      "revenue": 6020.43
+    },
+    {
+      "week": "2017-10-30",
+      "category": "Furniture Decor",
+      "units": 70.0,
+      "revenue": 5707.89
+    },
+    {
+      "week": "2017-11-06",
+      "category": "Furniture Decor",
+      "units": 114.0,
+      "revenue": 8377.64
+    },
+    {
+      "week": "2017-11-13",
+      "category": "Furniture Decor",
+      "units": 139.0,
+      "revenue": 10855.88
+    },
+    {
+      "week": "2017-11-20",
+      "category": "Furniture Decor",
+      "units": 351.0,
+      "revenue": 27052.78
+    },
+    {
+      "week": "2017-11-27",
+      "category": "Furniture Decor",
+      "units": 176.0,
+      "revenue": 16684.65
+    },
+    {
+      "week": "2017-12-04",
+      "category": "Furniture Decor",
+      "units": 106.0,
+      "revenue": 8748.24
+    },
+    {
+      "week": "2017-12-11",
+      "category": "Furniture Decor",
+      "units": 86.0,
+      "revenue": 6679.63
+    },
+    {
+      "week": "2017-12-18",
+      "category": "Furniture Decor",
+      "units": 66.0,
+      "revenue": 6956.25
+    },
+    {
+      "week": "2017-12-25",
+      "category": "Furniture Decor",
+      "units": 66.0,
+      "revenue": 4488.18
+    },
+    {
+      "week": "2018-01-01",
+      "category": "Furniture Decor",
+      "units": 142.0,
+      "revenue": 12875.62
+    },
+    {
+      "week": "2018-01-08",
+      "category": "Furniture Decor",
+      "units": 148.0,
+      "revenue": 12465.21
+    },
+    {
+      "week": "2018-01-15",
+      "category": "Furniture Decor",
+      "units": 169.0,
+      "revenue": 15351.87
+    },
+    {
+      "week": "2018-01-22",
+      "category": "Furniture Decor",
+      "units": 102.0,
+      "revenue": 10141.26
+    },
+    {
+      "week": "2018-01-29",
+      "category": "Furniture Decor",
+      "units": 79.0,
+      "revenue": 7333.32
+    },
+    {
+      "week": "2018-02-05",
+      "category": "Furniture Decor",
+      "units": 70.0,
+      "revenue": 6629.64
+    },
+    {
+      "week": "2018-02-12",
+      "category": "Furniture Decor",
+      "units": 119.0,
+      "revenue": 10435.44
+    },
+    {
+      "week": "2018-02-19",
+      "category": "Furniture Decor",
+      "units": 124.0,
+      "revenue": 11983.01
+    },
+    {
+      "week": "2018-02-26",
+      "category": "Furniture Decor",
+      "units": 149.0,
+      "revenue": 12863.16
+    },
+    {
+      "week": "2018-03-05",
+      "category": "Furniture Decor",
+      "units": 154.0,
+      "revenue": 14574.93
+    },
+    {
+      "week": "2018-03-12",
+      "category": "Furniture Decor",
+      "units": 111.0,
+      "revenue": 9683.69
+    },
+    {
+      "week": "2018-03-19",
+      "category": "Furniture Decor",
+      "units": 129.0,
+      "revenue": 11028.03
+    },
+    {
+      "week": "2018-03-26",
+      "category": "Furniture Decor",
+      "units": 120.0,
+      "revenue": 8955.24
+    },
+    {
+      "week": "2018-04-02",
+      "category": "Furniture Decor",
+      "units": 138.0,
+      "revenue": 13187.0
+    },
+    {
+      "week": "2018-04-09",
+      "category": "Furniture Decor",
+      "units": 118.0,
+      "revenue": 12523.99
+    },
+    {
+      "week": "2018-04-16",
+      "category": "Furniture Decor",
+      "units": 168.0,
+      "revenue": 14251.9
+    },
+    {
+      "week": "2018-04-23",
+      "category": "Furniture Decor",
+      "units": 129.0,
+      "revenue": 13317.16
+    },
+    {
+      "week": "2018-04-30",
+      "category": "Furniture Decor",
+      "units": 139.0,
+      "revenue": 12420.14
+    },
+    {
+      "week": "2018-05-07",
+      "category": "Furniture Decor",
+      "units": 173.0,
+      "revenue": 15599.11
+    },
+    {
+      "week": "2018-05-14",
+      "category": "Furniture Decor",
+      "units": 176.0,
+      "revenue": 15579.77
+    },
+    {
+      "week": "2018-05-21",
+      "category": "Furniture Decor",
+      "units": 81.0,
+      "revenue": 8165.47
+    },
+    {
+      "week": "2018-05-28",
+      "category": "Furniture Decor",
+      "units": 88.0,
+      "revenue": 6972.08
+    },
+    {
+      "week": "2018-06-04",
+      "category": "Furniture Decor",
+      "units": 68.0,
+      "revenue": 7371.99
+    },
+    {
+      "week": "2018-06-11",
+      "category": "Furniture Decor",
+      "units": 99.0,
+      "revenue": 11683.8
+    },
+    {
+      "week": "2018-06-18",
+      "category": "Furniture Decor",
+      "units": 87.0,
+      "revenue": 8542.44
+    },
+    {
+      "week": "2018-06-25",
+      "category": "Furniture Decor",
+      "units": 118.0,
+      "revenue": 12976.59
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Furniture Decor",
+      "units": 89.0,
+      "revenue": 8546.9
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Furniture Decor",
+      "units": 43.0,
+      "revenue": 5075.78
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Furniture Decor",
+      "units": 116.0,
+      "revenue": 11465.55
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Furniture Decor",
+      "units": 130.0,
+      "revenue": 14250.73
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Furniture Decor",
+      "units": 146.0,
+      "revenue": 14046.44
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Furniture Decor",
+      "units": 143.0,
+      "revenue": 13485.13
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Furniture Decor",
+      "units": 124.0,
+      "revenue": 12942.18
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Furniture Decor",
+      "units": 60.0,
+      "revenue": 4736.1
+    },
+    {
+      "week": "2017-01-02",
+      "category": "Garden Tools",
+      "units": 2.0,
+      "revenue": 304.9
+    },
+    {
+      "week": "2017-01-09",
+      "category": "Garden Tools",
+      "units": 9.0,
+      "revenue": 3420.0
+    },
+    {
+      "week": "2017-01-16",
+      "category": "Garden Tools",
+      "units": 7.0,
+      "revenue": 636.67
+    },
+    {
+      "week": "2017-01-23",
+      "category": "Garden Tools",
+      "units": 19.0,
+      "revenue": 2260.58
+    },
+    {
+      "week": "2017-01-30",
+      "category": "Garden Tools",
+      "units": 28.0,
+      "revenue": 1769.2
+    },
+    {
+      "week": "2017-02-06",
+      "category": "Garden Tools",
+      "units": 12.0,
+      "revenue": 2466.97
+    },
+    {
+      "week": "2017-02-13",
+      "category": "Garden Tools",
+      "units": 25.0,
+      "revenue": 4531.94
+    },
+    {
+      "week": "2017-02-20",
+      "category": "Garden Tools",
+      "units": 17.0,
+      "revenue": 3411.71
+    },
+    {
+      "week": "2017-02-27",
+      "category": "Garden Tools",
+      "units": 17.0,
+      "revenue": 3905.52
+    },
+    {
+      "week": "2017-03-06",
+      "category": "Garden Tools",
+      "units": 29.0,
+      "revenue": 3127.06
+    },
+    {
+      "week": "2017-03-13",
+      "category": "Garden Tools",
+      "units": 50.0,
+      "revenue": 7687.28
+    },
+    {
+      "week": "2017-03-20",
+      "category": "Garden Tools",
+      "units": 37.0,
+      "revenue": 4429.21
+    },
+    {
+      "week": "2017-03-27",
+      "category": "Garden Tools",
+      "units": 21.0,
+      "revenue": 5043.98
+    },
+    {
+      "week": "2017-04-03",
+      "category": "Garden Tools",
+      "units": 28.0,
+      "revenue": 7722.75
+    },
+    {
+      "week": "2017-04-10",
+      "category": "Garden Tools",
+      "units": 30.0,
+      "revenue": 3286.5
+    },
+    {
+      "week": "2017-04-17",
+      "category": "Garden Tools",
+      "units": 22.0,
+      "revenue": 3187.51
+    },
+    {
+      "week": "2017-04-24",
+      "category": "Garden Tools",
+      "units": 24.0,
+      "revenue": 3167.48
+    },
+    {
+      "week": "2017-05-01",
+      "category": "Garden Tools",
+      "units": 40.0,
+      "revenue": 8190.04
+    },
+    {
+      "week": "2017-05-08",
+      "category": "Garden Tools",
+      "units": 32.0,
+      "revenue": 4480.38
+    },
+    {
+      "week": "2017-05-15",
+      "category": "Garden Tools",
+      "units": 30.0,
+      "revenue": 3358.87
+    },
+    {
+      "week": "2017-05-22",
+      "category": "Garden Tools",
+      "units": 26.0,
+      "revenue": 3649.18
+    },
+    {
+      "week": "2017-05-29",
+      "category": "Garden Tools",
+      "units": 25.0,
+      "revenue": 3063.22
+    },
+    {
+      "week": "2017-06-05",
+      "category": "Garden Tools",
+      "units": 32.0,
+      "revenue": 5379.34
+    },
+    {
+      "week": "2017-06-12",
+      "category": "Garden Tools",
+      "units": 32.0,
+      "revenue": 3308.92
+    },
+    {
+      "week": "2017-06-19",
+      "category": "Garden Tools",
+      "units": 15.0,
+      "revenue": 1857.58
+    },
+    {
+      "week": "2017-06-26",
+      "category": "Garden Tools",
+      "units": 20.0,
+      "revenue": 2713.03
+    },
+    {
+      "week": "2017-07-03",
+      "category": "Garden Tools",
+      "units": 28.0,
+      "revenue": 3393.54
+    },
+    {
+      "week": "2017-07-10",
+      "category": "Garden Tools",
+      "units": 28.0,
+      "revenue": 3612.14
+    },
+    {
+      "week": "2017-07-17",
+      "category": "Garden Tools",
+      "units": 89.0,
+      "revenue": 8819.24
+    },
+    {
+      "week": "2017-07-24",
+      "category": "Garden Tools",
+      "units": 27.0,
+      "revenue": 2451.28
+    },
+    {
+      "week": "2017-07-31",
+      "category": "Garden Tools",
+      "units": 43.0,
+      "revenue": 2902.24
+    },
+    {
+      "week": "2017-08-07",
+      "category": "Garden Tools",
+      "units": 50.0,
+      "revenue": 5586.26
+    },
+    {
+      "week": "2017-08-14",
+      "category": "Garden Tools",
+      "units": 71.0,
+      "revenue": 7723.29
+    },
+    {
+      "week": "2017-08-21",
+      "category": "Garden Tools",
+      "units": 34.0,
+      "revenue": 3866.9
+    },
+    {
+      "week": "2017-08-28",
+      "category": "Garden Tools",
+      "units": 65.0,
+      "revenue": 5210.87
+    },
+    {
+      "week": "2017-09-04",
+      "category": "Garden Tools",
+      "units": 49.0,
+      "revenue": 4568.06
+    },
+    {
+      "week": "2017-09-11",
+      "category": "Garden Tools",
+      "units": 60.0,
+      "revenue": 7699.72
+    },
+    {
+      "week": "2017-09-18",
+      "category": "Garden Tools",
+      "units": 45.0,
+      "revenue": 4508.75
+    },
+    {
+      "week": "2017-09-25",
+      "category": "Garden Tools",
+      "units": 58.0,
+      "revenue": 6106.46
+    },
+    {
+      "week": "2017-10-02",
+      "category": "Garden Tools",
+      "units": 80.0,
+      "revenue": 8286.96
+    },
+    {
+      "week": "2017-10-09",
+      "category": "Garden Tools",
+      "units": 45.0,
+      "revenue": 3396.32
+    },
+    {
+      "week": "2017-10-16",
+      "category": "Garden Tools",
+      "units": 57.0,
+      "revenue": 4309.4
+    },
+    {
+      "week": "2017-10-23",
+      "category": "Garden Tools",
+      "units": 62.0,
+      "revenue": 5332.46
+    },
+    {
+      "week": "2017-10-30",
+      "category": "Garden Tools",
+      "units": 71.0,
+      "revenue": 6704.24
+    },
+    {
+      "week": "2017-11-06",
+      "category": "Garden Tools",
+      "units": 72.0,
+      "revenue": 7470.06
+    },
+    {
+      "week": "2017-11-13",
+      "category": "Garden Tools",
+      "units": 84.0,
+      "revenue": 8479.05
+    },
+    {
+      "week": "2017-11-20",
+      "category": "Garden Tools",
+      "units": 268.0,
+      "revenue": 16656.64
+    },
+    {
+      "week": "2017-11-27",
+      "category": "Garden Tools",
+      "units": 97.0,
+      "revenue": 8017.71
+    },
+    {
+      "week": "2017-12-04",
+      "category": "Garden Tools",
+      "units": 106.0,
+      "revenue": 9134.37
+    },
+    {
+      "week": "2017-12-11",
+      "category": "Garden Tools",
+      "units": 77.0,
+      "revenue": 7049.4
+    },
+    {
+      "week": "2017-12-18",
+      "category": "Garden Tools",
+      "units": 47.0,
+      "revenue": 4521.15
+    },
+    {
+      "week": "2017-12-25",
+      "category": "Garden Tools",
+      "units": 72.0,
+      "revenue": 4782.87
+    },
+    {
+      "week": "2018-01-01",
+      "category": "Garden Tools",
+      "units": 36.0,
+      "revenue": 3433.89
+    },
+    {
+      "week": "2018-01-08",
+      "category": "Garden Tools",
+      "units": 58.0,
+      "revenue": 4900.35
+    },
+    {
+      "week": "2018-01-15",
+      "category": "Garden Tools",
+      "units": 52.0,
+      "revenue": 5340.53
+    },
+    {
+      "week": "2018-01-22",
+      "category": "Garden Tools",
+      "units": 66.0,
+      "revenue": 10999.09
+    },
+    {
+      "week": "2018-01-29",
+      "category": "Garden Tools",
+      "units": 59.0,
+      "revenue": 4940.0
+    },
+    {
+      "week": "2018-02-05",
+      "category": "Garden Tools",
+      "units": 82.0,
+      "revenue": 6119.18
+    },
+    {
+      "week": "2018-02-12",
+      "category": "Garden Tools",
+      "units": 90.0,
+      "revenue": 8639.61
+    },
+    {
+      "week": "2018-02-19",
+      "category": "Garden Tools",
+      "units": 42.0,
+      "revenue": 4057.92
+    },
+    {
+      "week": "2018-02-26",
+      "category": "Garden Tools",
+      "units": 74.0,
+      "revenue": 9329.5
+    },
+    {
+      "week": "2018-03-05",
+      "category": "Garden Tools",
+      "units": 55.0,
+      "revenue": 5508.5
+    },
+    {
+      "week": "2018-03-12",
+      "category": "Garden Tools",
+      "units": 56.0,
+      "revenue": 4161.16
+    },
+    {
+      "week": "2018-03-19",
+      "category": "Garden Tools",
+      "units": 60.0,
+      "revenue": 6724.61
+    },
+    {
+      "week": "2018-03-26",
+      "category": "Garden Tools",
+      "units": 64.0,
+      "revenue": 6732.23
+    },
+    {
+      "week": "2018-04-02",
+      "category": "Garden Tools",
+      "units": 41.0,
+      "revenue": 5056.53
+    },
+    {
+      "week": "2018-04-09",
+      "category": "Garden Tools",
+      "units": 50.0,
+      "revenue": 5370.78
+    },
+    {
+      "week": "2018-04-16",
+      "category": "Garden Tools",
+      "units": 86.0,
+      "revenue": 8417.48
+    },
+    {
+      "week": "2018-04-23",
+      "category": "Garden Tools",
+      "units": 73.0,
+      "revenue": 12880.08
+    },
+    {
+      "week": "2018-04-30",
+      "category": "Garden Tools",
+      "units": 96.0,
+      "revenue": 7562.67
+    },
+    {
+      "week": "2018-05-07",
+      "category": "Garden Tools",
+      "units": 61.0,
+      "revenue": 12225.81
+    },
+    {
+      "week": "2018-05-14",
+      "category": "Garden Tools",
+      "units": 85.0,
+      "revenue": 12933.31
+    },
+    {
+      "week": "2018-05-21",
+      "category": "Garden Tools",
+      "units": 45.0,
+      "revenue": 4469.28
+    },
+    {
+      "week": "2018-05-28",
+      "category": "Garden Tools",
+      "units": 28.0,
+      "revenue": 3236.87
+    },
+    {
+      "week": "2018-06-04",
+      "category": "Garden Tools",
+      "units": 47.0,
+      "revenue": 4634.7
+    },
+    {
+      "week": "2018-06-11",
+      "category": "Garden Tools",
+      "units": 41.0,
+      "revenue": 3930.14
+    },
+    {
+      "week": "2018-06-18",
+      "category": "Garden Tools",
+      "units": 30.0,
+      "revenue": 2717.86
+    },
+    {
+      "week": "2018-06-25",
+      "category": "Garden Tools",
+      "units": 71.0,
+      "revenue": 6830.72
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Garden Tools",
+      "units": 36.0,
+      "revenue": 6152.96
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Garden Tools",
+      "units": 22.0,
+      "revenue": 3205.62
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Garden Tools",
+      "units": 40.0,
+      "revenue": 6501.2
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Garden Tools",
+      "units": 58.0,
+      "revenue": 7752.77
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Garden Tools",
+      "units": 32.0,
+      "revenue": 3040.77
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Garden Tools",
+      "units": 52.0,
+      "revenue": 8595.23
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Garden Tools",
+      "units": 41.0,
+      "revenue": 4083.11
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Garden Tools",
+      "units": 18.0,
+      "revenue": 1617.74
+    },
+    {
+      "week": "2017-01-02",
+      "category": "Health Beauty",
+      "units": 2.0,
+      "revenue": 1006.0
+    },
+    {
+      "week": "2017-01-09",
+      "category": "Health Beauty",
+      "units": 3.0,
+      "revenue": 649.79
+    },
+    {
+      "week": "2017-01-16",
+      "category": "Health Beauty",
+      "units": 18.0,
+      "revenue": 3487.95
+    },
+    {
+      "week": "2017-01-23",
+      "category": "Health Beauty",
+      "units": 44.0,
+      "revenue": 4783.87
+    },
+    {
+      "week": "2017-01-30",
+      "category": "Health Beauty",
+      "units": 62.0,
+      "revenue": 11181.47
+    },
+    {
+      "week": "2017-02-06",
+      "category": "Health Beauty",
+      "units": 45.0,
+      "revenue": 4568.93
+    },
+    {
+      "week": "2017-02-13",
+      "category": "Health Beauty",
+      "units": 24.0,
+      "revenue": 4309.48
+    },
+    {
+      "week": "2017-02-20",
+      "category": "Health Beauty",
+      "units": 36.0,
+      "revenue": 4398.89
+    },
+    {
+      "week": "2017-02-27",
+      "category": "Health Beauty",
+      "units": 30.0,
+      "revenue": 3201.1
+    },
+    {
+      "week": "2017-03-06",
+      "category": "Health Beauty",
+      "units": 42.0,
+      "revenue": 5637.3
+    },
+    {
+      "week": "2017-03-13",
+      "category": "Health Beauty",
+      "units": 50.0,
+      "revenue": 7469.0
+    },
+    {
+      "week": "2017-03-20",
+      "category": "Health Beauty",
+      "units": 56.0,
+      "revenue": 6373.29
+    },
+    {
+      "week": "2017-03-27",
+      "category": "Health Beauty",
+      "units": 44.0,
+      "revenue": 4543.89
+    },
+    {
+      "week": "2017-04-03",
+      "category": "Health Beauty",
+      "units": 37.0,
+      "revenue": 3515.16
+    },
+    {
+      "week": "2017-04-10",
+      "category": "Health Beauty",
+      "units": 35.0,
+      "revenue": 4925.23
+    },
+    {
+      "week": "2017-04-17",
+      "category": "Health Beauty",
+      "units": 44.0,
+      "revenue": 6159.35
+    },
+    {
+      "week": "2017-04-24",
+      "category": "Health Beauty",
+      "units": 52.0,
+      "revenue": 6024.45
+    },
+    {
+      "week": "2017-05-01",
+      "category": "Health Beauty",
+      "units": 70.0,
+      "revenue": 9640.06
+    },
+    {
+      "week": "2017-05-08",
+      "category": "Health Beauty",
+      "units": 62.0,
+      "revenue": 10242.58
+    },
+    {
+      "week": "2017-05-15",
+      "category": "Health Beauty",
+      "units": 59.0,
+      "revenue": 9239.99
+    },
+    {
+      "week": "2017-05-22",
+      "category": "Health Beauty",
+      "units": 57.0,
+      "revenue": 9612.85
+    },
+    {
+      "week": "2017-05-29",
+      "category": "Health Beauty",
+      "units": 79.0,
+      "revenue": 12086.83
+    },
+    {
+      "week": "2017-06-05",
+      "category": "Health Beauty",
+      "units": 54.0,
+      "revenue": 9621.13
+    },
+    {
+      "week": "2017-06-12",
+      "category": "Health Beauty",
+      "units": 52.0,
+      "revenue": 4505.91
+    },
+    {
+      "week": "2017-06-19",
+      "category": "Health Beauty",
+      "units": 59.0,
+      "revenue": 7704.3
+    },
+    {
+      "week": "2017-06-26",
+      "category": "Health Beauty",
+      "units": 61.0,
+      "revenue": 7736.72
+    },
+    {
+      "week": "2017-07-03",
+      "category": "Health Beauty",
+      "units": 61.0,
+      "revenue": 7486.71
+    },
+    {
+      "week": "2017-07-10",
+      "category": "Health Beauty",
+      "units": 90.0,
+      "revenue": 5565.57
+    },
+    {
+      "week": "2017-07-17",
+      "category": "Health Beauty",
+      "units": 69.0,
+      "revenue": 7273.34
+    },
+    {
+      "week": "2017-07-24",
+      "category": "Health Beauty",
+      "units": 65.0,
+      "revenue": 10704.98
+    },
+    {
+      "week": "2017-07-31",
+      "category": "Health Beauty",
+      "units": 77.0,
+      "revenue": 10516.81
+    },
+    {
+      "week": "2017-08-07",
+      "category": "Health Beauty",
+      "units": 67.0,
+      "revenue": 10766.47
+    },
+    {
+      "week": "2017-08-14",
+      "category": "Health Beauty",
+      "units": 84.0,
+      "revenue": 13765.98
+    },
+    {
+      "week": "2017-08-21",
+      "category": "Health Beauty",
+      "units": 74.0,
+      "revenue": 8843.63
+    },
+    {
+      "week": "2017-08-28",
+      "category": "Health Beauty",
+      "units": 89.0,
+      "revenue": 9129.32
+    },
+    {
+      "week": "2017-09-04",
+      "category": "Health Beauty",
+      "units": 85.0,
+      "revenue": 12620.82
+    },
+    {
+      "week": "2017-09-11",
+      "category": "Health Beauty",
+      "units": 106.0,
+      "revenue": 15286.97
+    },
+    {
+      "week": "2017-09-18",
+      "category": "Health Beauty",
+      "units": 83.0,
+      "revenue": 9501.64
+    },
+    {
+      "week": "2017-09-25",
+      "category": "Health Beauty",
+      "units": 78.0,
+      "revenue": 10820.07
+    },
+    {
+      "week": "2017-10-02",
+      "category": "Health Beauty",
+      "units": 74.0,
+      "revenue": 9100.12
+    },
+    {
+      "week": "2017-10-09",
+      "category": "Health Beauty",
+      "units": 68.0,
+      "revenue": 8127.91
+    },
+    {
+      "week": "2017-10-16",
+      "category": "Health Beauty",
+      "units": 102.0,
+      "revenue": 14068.68
+    },
+    {
+      "week": "2017-10-23",
+      "category": "Health Beauty",
+      "units": 83.0,
+      "revenue": 7750.69
+    },
+    {
+      "week": "2017-10-30",
+      "category": "Health Beauty",
+      "units": 64.0,
+      "revenue": 7192.59
+    },
+    {
+      "week": "2017-11-06",
+      "category": "Health Beauty",
+      "units": 85.0,
+      "revenue": 9864.53
+    },
+    {
+      "week": "2017-11-13",
+      "category": "Health Beauty",
+      "units": 85.0,
+      "revenue": 12950.04
+    },
+    {
+      "week": "2017-11-20",
+      "category": "Health Beauty",
+      "units": 238.0,
+      "revenue": 36161.79
+    },
+    {
+      "week": "2017-11-27",
+      "category": "Health Beauty",
+      "units": 183.0,
+      "revenue": 22038.93
+    },
+    {
+      "week": "2017-12-04",
+      "category": "Health Beauty",
+      "units": 137.0,
+      "revenue": 18282.33
+    },
+    {
+      "week": "2017-12-11",
+      "category": "Health Beauty",
+      "units": 118.0,
+      "revenue": 19111.85
+    },
+    {
+      "week": "2017-12-18",
+      "category": "Health Beauty",
+      "units": 81.0,
+      "revenue": 8354.01
+    },
+    {
+      "week": "2017-12-25",
+      "category": "Health Beauty",
+      "units": 58.0,
+      "revenue": 5921.7
+    },
+    {
+      "week": "2018-01-01",
+      "category": "Health Beauty",
+      "units": 108.0,
+      "revenue": 11055.81
+    },
+    {
+      "week": "2018-01-08",
+      "category": "Health Beauty",
+      "units": 153.0,
+      "revenue": 16807.81
+    },
+    {
+      "week": "2018-01-15",
+      "category": "Health Beauty",
+      "units": 158.0,
+      "revenue": 16508.09
+    },
+    {
+      "week": "2018-01-22",
+      "category": "Health Beauty",
+      "units": 148.0,
+      "revenue": 20193.31
+    },
+    {
+      "week": "2018-01-29",
+      "category": "Health Beauty",
+      "units": 130.0,
+      "revenue": 17848.84
+    },
+    {
+      "week": "2018-02-05",
+      "category": "Health Beauty",
+      "units": 146.0,
+      "revenue": 18444.83
+    },
+    {
+      "week": "2018-02-12",
+      "category": "Health Beauty",
+      "units": 171.0,
+      "revenue": 21549.61
+    },
+    {
+      "week": "2018-02-19",
+      "category": "Health Beauty",
+      "units": 166.0,
+      "revenue": 17242.12
+    },
+    {
+      "week": "2018-02-26",
+      "category": "Health Beauty",
+      "units": 190.0,
+      "revenue": 31934.98
+    },
+    {
+      "week": "2018-03-05",
+      "category": "Health Beauty",
+      "units": 170.0,
+      "revenue": 26296.57
+    },
+    {
+      "week": "2018-03-12",
+      "category": "Health Beauty",
+      "units": 137.0,
+      "revenue": 18772.82
+    },
+    {
+      "week": "2018-03-19",
+      "category": "Health Beauty",
+      "units": 139.0,
+      "revenue": 14177.81
+    },
+    {
+      "week": "2018-03-26",
+      "category": "Health Beauty",
+      "units": 131.0,
+      "revenue": 13846.27
+    },
+    {
+      "week": "2018-04-02",
+      "category": "Health Beauty",
+      "units": 144.0,
+      "revenue": 19282.95
+    },
+    {
+      "week": "2018-04-09",
+      "category": "Health Beauty",
+      "units": 162.0,
+      "revenue": 20621.21
+    },
+    {
+      "week": "2018-04-16",
+      "category": "Health Beauty",
+      "units": 151.0,
+      "revenue": 21190.99
+    },
+    {
+      "week": "2018-04-23",
+      "category": "Health Beauty",
+      "units": 177.0,
+      "revenue": 21737.1
+    },
+    {
+      "week": "2018-04-30",
+      "category": "Health Beauty",
+      "units": 226.0,
+      "revenue": 25537.65
+    },
+    {
+      "week": "2018-05-07",
+      "category": "Health Beauty",
+      "units": 240.0,
+      "revenue": 26326.3
+    },
+    {
+      "week": "2018-05-14",
+      "category": "Health Beauty",
+      "units": 164.0,
+      "revenue": 21522.6
+    },
+    {
+      "week": "2018-05-21",
+      "category": "Health Beauty",
+      "units": 95.0,
+      "revenue": 10329.6
+    },
+    {
+      "week": "2018-05-28",
+      "category": "Health Beauty",
+      "units": 113.0,
+      "revenue": 24282.7
+    },
+    {
+      "week": "2018-06-04",
+      "category": "Health Beauty",
+      "units": 192.0,
+      "revenue": 30158.63
+    },
+    {
+      "week": "2018-06-11",
+      "category": "Health Beauty",
+      "units": 223.0,
+      "revenue": 27813.29
+    },
+    {
+      "week": "2018-06-18",
+      "category": "Health Beauty",
+      "units": 224.0,
+      "revenue": 23474.83
+    },
+    {
+      "week": "2018-06-25",
+      "category": "Health Beauty",
+      "units": 188.0,
+      "revenue": 16729.68
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Health Beauty",
+      "units": 181.0,
+      "revenue": 19009.83
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Health Beauty",
+      "units": 141.0,
+      "revenue": 23139.87
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Health Beauty",
+      "units": 215.0,
+      "revenue": 28026.49
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Health Beauty",
+      "units": 167.0,
+      "revenue": 24159.68
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Health Beauty",
+      "units": 237.0,
+      "revenue": 34369.01
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Health Beauty",
+      "units": 253.0,
+      "revenue": 39496.21
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Health Beauty",
+      "units": 235.0,
+      "revenue": 31551.34
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Health Beauty",
+      "units": 146.0,
+      "revenue": 20585.72
+    },
+    {
+      "week": "2017-01-02",
+      "category": "Housewares",
+      "units": 0.0,
+      "revenue": 0.0
+    },
+    {
+      "week": "2017-01-09",
+      "category": "Housewares",
+      "units": 2.0,
+      "revenue": 518.89
+    },
+    {
+      "week": "2017-01-16",
+      "category": "Housewares",
+      "units": 4.0,
+      "revenue": 698.15
+    },
+    {
+      "week": "2017-01-23",
+      "category": "Housewares",
+      "units": 19.0,
+      "revenue": 1399.64
+    },
+    {
+      "week": "2017-01-30",
+      "category": "Housewares",
+      "units": 5.0,
+      "revenue": 297.7
+    },
+    {
+      "week": "2017-02-06",
+      "category": "Housewares",
+      "units": 26.0,
+      "revenue": 8312.59
+    },
+    {
+      "week": "2017-02-13",
+      "category": "Housewares",
+      "units": 18.0,
+      "revenue": 1937.49
+    },
+    {
+      "week": "2017-02-20",
+      "category": "Housewares",
+      "units": 18.0,
+      "revenue": 768.96
+    },
+    {
+      "week": "2017-02-27",
+      "category": "Housewares",
+      "units": 29.0,
+      "revenue": 1831.74
+    },
+    {
+      "week": "2017-03-06",
+      "category": "Housewares",
+      "units": 43.0,
+      "revenue": 2287.4
+    },
+    {
+      "week": "2017-03-13",
+      "category": "Housewares",
+      "units": 47.0,
+      "revenue": 4008.03
+    },
+    {
+      "week": "2017-03-20",
+      "category": "Housewares",
+      "units": 56.0,
+      "revenue": 3692.84
+    },
+    {
+      "week": "2017-03-27",
+      "category": "Housewares",
+      "units": 29.0,
+      "revenue": 1410.55
+    },
+    {
+      "week": "2017-04-03",
+      "category": "Housewares",
+      "units": 40.0,
+      "revenue": 2595.43
+    },
+    {
+      "week": "2017-04-10",
+      "category": "Housewares",
+      "units": 23.0,
+      "revenue": 1834.76
+    },
+    {
+      "week": "2017-04-17",
+      "category": "Housewares",
+      "units": 27.0,
+      "revenue": 2144.05
+    },
+    {
+      "week": "2017-04-24",
+      "category": "Housewares",
+      "units": 76.0,
+      "revenue": 5763.84
+    },
+    {
+      "week": "2017-05-01",
+      "category": "Housewares",
+      "units": 63.0,
+      "revenue": 3896.85
+    },
+    {
+      "week": "2017-05-08",
+      "category": "Housewares",
+      "units": 45.0,
+      "revenue": 2508.44
+    },
+    {
+      "week": "2017-05-15",
+      "category": "Housewares",
+      "units": 94.0,
+      "revenue": 7357.5
+    },
+    {
+      "week": "2017-05-22",
+      "category": "Housewares",
+      "units": 57.0,
+      "revenue": 4928.67
+    },
+    {
+      "week": "2017-05-29",
+      "category": "Housewares",
+      "units": 78.0,
+      "revenue": 5305.17
+    },
+    {
+      "week": "2017-06-05",
+      "category": "Housewares",
+      "units": 66.0,
+      "revenue": 5048.61
+    },
+    {
+      "week": "2017-06-12",
+      "category": "Housewares",
+      "units": 64.0,
+      "revenue": 4407.06
+    },
+    {
+      "week": "2017-06-19",
+      "category": "Housewares",
+      "units": 83.0,
+      "revenue": 5850.81
+    },
+    {
+      "week": "2017-06-26",
+      "category": "Housewares",
+      "units": 87.0,
+      "revenue": 6396.18
+    },
+    {
+      "week": "2017-07-03",
+      "category": "Housewares",
+      "units": 53.0,
+      "revenue": 4595.01
+    },
+    {
+      "week": "2017-07-10",
+      "category": "Housewares",
+      "units": 50.0,
+      "revenue": 3833.14
+    },
+    {
+      "week": "2017-07-17",
+      "category": "Housewares",
+      "units": 57.0,
+      "revenue": 3930.3
+    },
+    {
+      "week": "2017-07-24",
+      "category": "Housewares",
+      "units": 78.0,
+      "revenue": 5218.08
+    },
+    {
+      "week": "2017-07-31",
+      "category": "Housewares",
+      "units": 78.0,
+      "revenue": 5456.48
+    },
+    {
+      "week": "2017-08-07",
+      "category": "Housewares",
+      "units": 62.0,
+      "revenue": 5843.36
+    },
+    {
+      "week": "2017-08-14",
+      "category": "Housewares",
+      "units": 60.0,
+      "revenue": 5373.71
+    },
+    {
+      "week": "2017-08-21",
+      "category": "Housewares",
+      "units": 50.0,
+      "revenue": 2911.04
+    },
+    {
+      "week": "2017-08-28",
+      "category": "Housewares",
+      "units": 77.0,
+      "revenue": 7294.83
+    },
+    {
+      "week": "2017-09-04",
+      "category": "Housewares",
+      "units": 47.0,
+      "revenue": 4920.76
+    },
+    {
+      "week": "2017-09-11",
+      "category": "Housewares",
+      "units": 80.0,
+      "revenue": 4835.49
+    },
+    {
+      "week": "2017-09-18",
+      "category": "Housewares",
+      "units": 48.0,
+      "revenue": 3649.52
+    },
+    {
+      "week": "2017-09-25",
+      "category": "Housewares",
+      "units": 49.0,
+      "revenue": 4751.41
+    },
+    {
+      "week": "2017-10-02",
+      "category": "Housewares",
+      "units": 48.0,
+      "revenue": 3330.86
+    },
+    {
+      "week": "2017-10-09",
+      "category": "Housewares",
+      "units": 59.0,
+      "revenue": 3225.97
+    },
+    {
+      "week": "2017-10-16",
+      "category": "Housewares",
+      "units": 60.0,
+      "revenue": 4627.44
+    },
+    {
+      "week": "2017-10-23",
+      "category": "Housewares",
+      "units": 46.0,
+      "revenue": 3424.26
+    },
+    {
+      "week": "2017-10-30",
+      "category": "Housewares",
+      "units": 52.0,
+      "revenue": 4447.35
+    },
+    {
+      "week": "2017-11-06",
+      "category": "Housewares",
+      "units": 62.0,
+      "revenue": 5065.32
+    },
+    {
+      "week": "2017-11-13",
+      "category": "Housewares",
+      "units": 68.0,
+      "revenue": 5757.84
+    },
+    {
+      "week": "2017-11-20",
+      "category": "Housewares",
+      "units": 167.0,
+      "revenue": 13951.02
+    },
+    {
+      "week": "2017-11-27",
+      "category": "Housewares",
+      "units": 113.0,
+      "revenue": 8407.21
+    },
+    {
+      "week": "2017-12-04",
+      "category": "Housewares",
+      "units": 87.0,
+      "revenue": 7132.97
+    },
+    {
+      "week": "2017-12-11",
+      "category": "Housewares",
+      "units": 67.0,
+      "revenue": 5379.2
+    },
+    {
+      "week": "2017-12-18",
+      "category": "Housewares",
+      "units": 64.0,
+      "revenue": 5813.09
+    },
+    {
+      "week": "2017-12-25",
+      "category": "Housewares",
+      "units": 33.0,
+      "revenue": 4141.15
+    },
+    {
+      "week": "2018-01-01",
+      "category": "Housewares",
+      "units": 57.0,
+      "revenue": 5720.86
+    },
+    {
+      "week": "2018-01-08",
+      "category": "Housewares",
+      "units": 81.0,
+      "revenue": 9810.9
+    },
+    {
+      "week": "2018-01-15",
+      "category": "Housewares",
+      "units": 82.0,
+      "revenue": 9790.72
+    },
+    {
+      "week": "2018-01-22",
+      "category": "Housewares",
+      "units": 89.0,
+      "revenue": 8109.59
+    },
+    {
+      "week": "2018-01-29",
+      "category": "Housewares",
+      "units": 79.0,
+      "revenue": 8314.76
+    },
+    {
+      "week": "2018-02-05",
+      "category": "Housewares",
+      "units": 77.0,
+      "revenue": 7635.49
+    },
+    {
+      "week": "2018-02-12",
+      "category": "Housewares",
+      "units": 103.0,
+      "revenue": 7935.85
+    },
+    {
+      "week": "2018-02-19",
+      "category": "Housewares",
+      "units": 117.0,
+      "revenue": 10266.03
+    },
+    {
+      "week": "2018-02-26",
+      "category": "Housewares",
+      "units": 100.0,
+      "revenue": 10129.83
+    },
+    {
+      "week": "2018-03-05",
+      "category": "Housewares",
+      "units": 96.0,
+      "revenue": 9722.82
+    },
+    {
+      "week": "2018-03-12",
+      "category": "Housewares",
+      "units": 80.0,
+      "revenue": 5965.97
+    },
+    {
+      "week": "2018-03-19",
+      "category": "Housewares",
+      "units": 111.0,
+      "revenue": 8470.57
+    },
+    {
+      "week": "2018-03-26",
+      "category": "Housewares",
+      "units": 75.0,
+      "revenue": 6269.46
+    },
+    {
+      "week": "2018-04-02",
+      "category": "Housewares",
+      "units": 79.0,
+      "revenue": 7386.79
+    },
+    {
+      "week": "2018-04-09",
+      "category": "Housewares",
+      "units": 110.0,
+      "revenue": 10709.04
+    },
+    {
+      "week": "2018-04-16",
+      "category": "Housewares",
+      "units": 118.0,
+      "revenue": 11222.01
+    },
+    {
+      "week": "2018-04-23",
+      "category": "Housewares",
+      "units": 126.0,
+      "revenue": 12832.37
+    },
+    {
+      "week": "2018-04-30",
+      "category": "Housewares",
+      "units": 137.0,
+      "revenue": 14196.94
+    },
+    {
+      "week": "2018-05-07",
+      "category": "Housewares",
+      "units": 172.0,
+      "revenue": 15770.64
+    },
+    {
+      "week": "2018-05-14",
+      "category": "Housewares",
+      "units": 177.0,
+      "revenue": 18598.15
+    },
+    {
+      "week": "2018-05-21",
+      "category": "Housewares",
+      "units": 82.0,
+      "revenue": 8224.53
+    },
+    {
+      "week": "2018-05-28",
+      "category": "Housewares",
+      "units": 124.0,
+      "revenue": 13856.68
+    },
+    {
+      "week": "2018-06-04",
+      "category": "Housewares",
+      "units": 165.0,
+      "revenue": 13021.64
+    },
+    {
+      "week": "2018-06-11",
+      "category": "Housewares",
+      "units": 128.0,
+      "revenue": 14062.18
+    },
+    {
+      "week": "2018-06-18",
+      "category": "Housewares",
+      "units": 112.0,
+      "revenue": 10945.83
+    },
+    {
+      "week": "2018-06-25",
+      "category": "Housewares",
+      "units": 135.0,
+      "revenue": 13696.7
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Housewares",
+      "units": 109.0,
+      "revenue": 10706.4
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Housewares",
+      "units": 68.0,
+      "revenue": 7938.66
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Housewares",
+      "units": 129.0,
+      "revenue": 12456.59
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Housewares",
+      "units": 165.0,
+      "revenue": 18206.48
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Housewares",
+      "units": 194.0,
+      "revenue": 22421.65
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Housewares",
+      "units": 171.0,
+      "revenue": 16924.16
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Housewares",
+      "units": 192.0,
+      "revenue": 20656.56
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Housewares",
+      "units": 108.0,
+      "revenue": 8459.03
+    },
+    {
+      "week": "2017-01-02",
+      "category": "Other",
+      "units": 31.0,
+      "revenue": 527.67
+    },
+    {
+      "week": "2017-01-09",
+      "category": "Other",
+      "units": 12.0,
+      "revenue": 988.26
+    },
+    {
+      "week": "2017-01-16",
+      "category": "Other",
+      "units": 68.0,
+      "revenue": 5949.77
+    },
+    {
+      "week": "2017-01-23",
+      "category": "Other",
+      "units": 122.0,
+      "revenue": 19674.65
+    },
+    {
+      "week": "2017-01-30",
+      "category": "Other",
+      "units": 161.0,
+      "revenue": 24388.18
+    },
+    {
+      "week": "2017-02-06",
+      "category": "Other",
+      "units": 181.0,
+      "revenue": 21785.74
+    },
+    {
+      "week": "2017-02-13",
+      "category": "Other",
+      "units": 120.0,
+      "revenue": 15184.59
+    },
+    {
+      "week": "2017-02-20",
+      "category": "Other",
+      "units": 92.0,
+      "revenue": 13620.7
+    },
+    {
+      "week": "2017-02-27",
+      "category": "Other",
+      "units": 141.0,
+      "revenue": 20813.99
+    },
+    {
+      "week": "2017-03-06",
+      "category": "Other",
+      "units": 187.0,
+      "revenue": 24629.21
+    },
+    {
+      "week": "2017-03-13",
+      "category": "Other",
+      "units": 215.0,
+      "revenue": 35056.78
+    },
+    {
+      "week": "2017-03-20",
+      "category": "Other",
+      "units": 197.0,
+      "revenue": 25185.34
+    },
+    {
+      "week": "2017-03-27",
+      "category": "Other",
+      "units": 192.0,
+      "revenue": 30845.62
+    },
+    {
+      "week": "2017-04-03",
+      "category": "Other",
+      "units": 184.0,
+      "revenue": 33016.33
+    },
+    {
+      "week": "2017-04-10",
+      "category": "Other",
+      "units": 130.0,
+      "revenue": 17378.23
+    },
+    {
+      "week": "2017-04-17",
+      "category": "Other",
+      "units": 197.0,
+      "revenue": 34548.3
+    },
+    {
+      "week": "2017-04-24",
+      "category": "Other",
+      "units": 212.0,
+      "revenue": 26849.16
+    },
+    {
+      "week": "2017-05-01",
+      "category": "Other",
+      "units": 252.0,
+      "revenue": 31502.82
+    },
+    {
+      "week": "2017-05-08",
+      "category": "Other",
+      "units": 239.0,
+      "revenue": 32949.22
+    },
+    {
+      "week": "2017-05-15",
+      "category": "Other",
+      "units": 296.0,
+      "revenue": 33699.77
+    },
+    {
+      "week": "2017-05-22",
+      "category": "Other",
+      "units": 235.0,
+      "revenue": 36011.93
+    },
+    {
+      "week": "2017-05-29",
+      "category": "Other",
+      "units": 265.0,
+      "revenue": 33574.86
+    },
+    {
+      "week": "2017-06-05",
+      "category": "Other",
+      "units": 247.0,
+      "revenue": 27549.57
+    },
+    {
+      "week": "2017-06-12",
+      "category": "Other",
+      "units": 219.0,
+      "revenue": 27955.71
+    },
+    {
+      "week": "2017-06-19",
+      "category": "Other",
+      "units": 180.0,
+      "revenue": 23384.03
+    },
+    {
+      "week": "2017-06-26",
+      "category": "Other",
+      "units": 195.0,
+      "revenue": 23552.52
+    },
+    {
+      "week": "2017-07-03",
+      "category": "Other",
+      "units": 239.0,
+      "revenue": 23501.97
+    },
+    {
+      "week": "2017-07-10",
+      "category": "Other",
+      "units": 314.0,
+      "revenue": 33778.99
+    },
+    {
+      "week": "2017-07-17",
+      "category": "Other",
+      "units": 303.0,
+      "revenue": 31895.1
+    },
+    {
+      "week": "2017-07-24",
+      "category": "Other",
+      "units": 278.0,
+      "revenue": 30505.15
+    },
+    {
+      "week": "2017-07-31",
+      "category": "Other",
+      "units": 256.0,
+      "revenue": 30068.67
+    },
+    {
+      "week": "2017-08-07",
+      "category": "Other",
+      "units": 286.0,
+      "revenue": 31832.23
+    },
+    {
+      "week": "2017-08-14",
+      "category": "Other",
+      "units": 288.0,
+      "revenue": 32818.74
+    },
+    {
+      "week": "2017-08-21",
+      "category": "Other",
+      "units": 301.0,
+      "revenue": 29526.81
+    },
+    {
+      "week": "2017-08-28",
+      "category": "Other",
+      "units": 345.0,
+      "revenue": 90909.55
+    },
+    {
+      "week": "2017-09-04",
+      "category": "Other",
+      "units": 265.0,
+      "revenue": 45939.3
+    },
+    {
+      "week": "2017-09-11",
+      "category": "Other",
+      "units": 345.0,
+      "revenue": 50989.14
+    },
+    {
+      "week": "2017-09-18",
+      "category": "Other",
+      "units": 284.0,
+      "revenue": 29144.53
+    },
+    {
+      "week": "2017-09-25",
+      "category": "Other",
+      "units": 294.0,
+      "revenue": 53360.29
+    },
+    {
+      "week": "2017-10-02",
+      "category": "Other",
+      "units": 304.0,
+      "revenue": 46239.54
+    },
+    {
+      "week": "2017-10-09",
+      "category": "Other",
+      "units": 329.0,
+      "revenue": 52307.67
+    },
+    {
+      "week": "2017-10-16",
+      "category": "Other",
+      "units": 348.0,
+      "revenue": 46384.02
+    },
+    {
+      "week": "2017-10-23",
+      "category": "Other",
+      "units": 294.0,
+      "revenue": 46892.7
+    },
+    {
+      "week": "2017-10-30",
+      "category": "Other",
+      "units": 316.0,
+      "revenue": 47896.48
+    },
+    {
+      "week": "2017-11-06",
+      "category": "Other",
+      "units": 327.0,
+      "revenue": 40243.51
+    },
+    {
+      "week": "2017-11-13",
+      "category": "Other",
+      "units": 440.0,
+      "revenue": 53185.78
+    },
+    {
+      "week": "2017-11-20",
+      "category": "Other",
+      "units": 834.0,
+      "revenue": 106765.32
+    },
+    {
+      "week": "2017-11-27",
+      "category": "Other",
+      "units": 649.0,
+      "revenue": 70740.28
+    },
+    {
+      "week": "2017-12-04",
+      "category": "Other",
+      "units": 528.0,
+      "revenue": 62976.83
+    },
+    {
+      "week": "2017-12-11",
+      "category": "Other",
+      "units": 471.0,
+      "revenue": 57794.84
+    },
+    {
+      "week": "2017-12-18",
+      "category": "Other",
+      "units": 321.0,
+      "revenue": 38702.73
+    },
+    {
+      "week": "2017-12-25",
+      "category": "Other",
+      "units": 327.0,
+      "revenue": 35793.51
+    },
+    {
+      "week": "2018-01-01",
+      "category": "Other",
+      "units": 561.0,
+      "revenue": 70871.52
+    },
+    {
+      "week": "2018-01-08",
+      "category": "Other",
+      "units": 675.0,
+      "revenue": 78662.21
+    },
+    {
+      "week": "2018-01-15",
+      "category": "Other",
+      "units": 626.0,
+      "revenue": 74414.5
+    },
+    {
+      "week": "2018-01-22",
+      "category": "Other",
+      "units": 537.0,
+      "revenue": 60280.23
+    },
+    {
+      "week": "2018-01-29",
+      "category": "Other",
+      "units": 530.0,
+      "revenue": 57215.09
+    },
+    {
+      "week": "2018-02-05",
+      "category": "Other",
+      "units": 504.0,
+      "revenue": 64088.11
+    },
+    {
+      "week": "2018-02-12",
+      "category": "Other",
+      "units": 491.0,
+      "revenue": 50494.06
+    },
+    {
+      "week": "2018-02-19",
+      "category": "Other",
+      "units": 544.0,
+      "revenue": 59237.19
+    },
+    {
+      "week": "2018-02-26",
+      "category": "Other",
+      "units": 630.0,
+      "revenue": 79493.94
+    },
+    {
+      "week": "2018-03-05",
+      "category": "Other",
+      "units": 494.0,
+      "revenue": 56644.18
+    },
+    {
+      "week": "2018-03-12",
+      "category": "Other",
+      "units": 508.0,
+      "revenue": 66591.91
+    },
+    {
+      "week": "2018-03-19",
+      "category": "Other",
+      "units": 578.0,
+      "revenue": 71898.36
+    },
+    {
+      "week": "2018-03-26",
+      "category": "Other",
+      "units": 472.0,
+      "revenue": 72782.97
+    },
+    {
+      "week": "2018-04-02",
+      "category": "Other",
+      "units": 554.0,
+      "revenue": 75617.37
+    },
+    {
+      "week": "2018-04-09",
+      "category": "Other",
+      "units": 592.0,
+      "revenue": 87849.71
+    },
+    {
+      "week": "2018-04-16",
+      "category": "Other",
+      "units": 574.0,
+      "revenue": 82918.75
+    },
+    {
+      "week": "2018-04-23",
+      "category": "Other",
+      "units": 578.0,
+      "revenue": 74904.51
+    },
+    {
+      "week": "2018-04-30",
+      "category": "Other",
+      "units": 523.0,
+      "revenue": 68201.31
+    },
+    {
+      "week": "2018-05-07",
+      "category": "Other",
+      "units": 667.0,
+      "revenue": 96480.74
+    },
+    {
+      "week": "2018-05-14",
+      "category": "Other",
+      "units": 654.0,
+      "revenue": 80883.77
+    },
+    {
+      "week": "2018-05-21",
+      "category": "Other",
+      "units": 342.0,
+      "revenue": 47743.19
+    },
+    {
+      "week": "2018-05-28",
+      "category": "Other",
+      "units": 377.0,
+      "revenue": 55137.67
+    },
+    {
+      "week": "2018-06-04",
+      "category": "Other",
+      "units": 524.0,
+      "revenue": 70441.2
+    },
+    {
+      "week": "2018-06-11",
+      "category": "Other",
+      "units": 529.0,
+      "revenue": 72893.67
+    },
+    {
+      "week": "2018-06-18",
+      "category": "Other",
+      "units": 472.0,
+      "revenue": 62862.54
+    },
+    {
+      "week": "2018-06-25",
+      "category": "Other",
+      "units": 445.0,
+      "revenue": 52705.02
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Other",
+      "units": 361.0,
+      "revenue": 49218.43
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Other",
+      "units": 344.0,
+      "revenue": 52254.85
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Other",
+      "units": 588.0,
+      "revenue": 65171.4
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Other",
+      "units": 611.0,
+      "revenue": 79350.01
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Other",
+      "units": 720.0,
+      "revenue": 92851.74
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Other",
+      "units": 693.0,
+      "revenue": 80876.78
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Other",
+      "units": 606.0,
+      "revenue": 68688.72
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Other",
+      "units": 409.0,
+      "revenue": 46889.9
+    },
+    {
+      "week": "2017-01-02",
+      "category": "Sports Leisure",
+      "units": 0.0,
+      "revenue": 0.0
+    },
+    {
+      "week": "2017-01-09",
+      "category": "Sports Leisure",
+      "units": 7.0,
+      "revenue": 823.6
+    },
+    {
+      "week": "2017-01-16",
+      "category": "Sports Leisure",
+      "units": 20.0,
+      "revenue": 1664.53
+    },
+    {
+      "week": "2017-01-23",
+      "category": "Sports Leisure",
+      "units": 39.0,
+      "revenue": 5759.25
+    },
+    {
+      "week": "2017-01-30",
+      "category": "Sports Leisure",
+      "units": 35.0,
+      "revenue": 4034.16
+    },
+    {
+      "week": "2017-02-06",
+      "category": "Sports Leisure",
+      "units": 58.0,
+      "revenue": 4496.47
+    },
+    {
+      "week": "2017-02-13",
+      "category": "Sports Leisure",
+      "units": 23.0,
+      "revenue": 3736.84
+    },
+    {
+      "week": "2017-02-20",
+      "category": "Sports Leisure",
+      "units": 29.0,
+      "revenue": 3453.71
+    },
+    {
+      "week": "2017-02-27",
+      "category": "Sports Leisure",
+      "units": 44.0,
+      "revenue": 8703.28
+    },
+    {
+      "week": "2017-03-06",
+      "category": "Sports Leisure",
+      "units": 36.0,
+      "revenue": 3436.95
+    },
+    {
+      "week": "2017-03-13",
+      "category": "Sports Leisure",
+      "units": 37.0,
+      "revenue": 5253.7
+    },
+    {
+      "week": "2017-03-20",
+      "category": "Sports Leisure",
+      "units": 53.0,
+      "revenue": 5617.53
+    },
+    {
+      "week": "2017-03-27",
+      "category": "Sports Leisure",
+      "units": 39.0,
+      "revenue": 3940.08
+    },
+    {
+      "week": "2017-04-03",
+      "category": "Sports Leisure",
+      "units": 49.0,
+      "revenue": 6092.44
+    },
+    {
+      "week": "2017-04-10",
+      "category": "Sports Leisure",
+      "units": 39.0,
+      "revenue": 3442.38
+    },
+    {
+      "week": "2017-04-17",
+      "category": "Sports Leisure",
+      "units": 45.0,
+      "revenue": 5753.85
+    },
+    {
+      "week": "2017-04-24",
+      "category": "Sports Leisure",
+      "units": 63.0,
+      "revenue": 7103.3
+    },
+    {
+      "week": "2017-05-01",
+      "category": "Sports Leisure",
+      "units": 78.0,
+      "revenue": 9252.36
+    },
+    {
+      "week": "2017-05-08",
+      "category": "Sports Leisure",
+      "units": 56.0,
+      "revenue": 5166.75
+    },
+    {
+      "week": "2017-05-15",
+      "category": "Sports Leisure",
+      "units": 85.0,
+      "revenue": 10904.56
+    },
+    {
+      "week": "2017-05-22",
+      "category": "Sports Leisure",
+      "units": 75.0,
+      "revenue": 7763.67
+    },
+    {
+      "week": "2017-05-29",
+      "category": "Sports Leisure",
+      "units": 45.0,
+      "revenue": 5985.85
+    },
+    {
+      "week": "2017-06-05",
+      "category": "Sports Leisure",
+      "units": 68.0,
+      "revenue": 8411.93
+    },
+    {
+      "week": "2017-06-12",
+      "category": "Sports Leisure",
+      "units": 70.0,
+      "revenue": 6832.39
+    },
+    {
+      "week": "2017-06-19",
+      "category": "Sports Leisure",
+      "units": 47.0,
+      "revenue": 6198.29
+    },
+    {
+      "week": "2017-06-26",
+      "category": "Sports Leisure",
+      "units": 68.0,
+      "revenue": 7574.24
+    },
+    {
+      "week": "2017-07-03",
+      "category": "Sports Leisure",
+      "units": 74.0,
+      "revenue": 7484.76
+    },
+    {
+      "week": "2017-07-10",
+      "category": "Sports Leisure",
+      "units": 93.0,
+      "revenue": 9099.56
+    },
+    {
+      "week": "2017-07-17",
+      "category": "Sports Leisure",
+      "units": 75.0,
+      "revenue": 6532.18
+    },
+    {
+      "week": "2017-07-24",
+      "category": "Sports Leisure",
+      "units": 101.0,
+      "revenue": 9717.91
+    },
+    {
+      "week": "2017-07-31",
+      "category": "Sports Leisure",
+      "units": 88.0,
+      "revenue": 9215.03
+    },
+    {
+      "week": "2017-08-07",
+      "category": "Sports Leisure",
+      "units": 98.0,
+      "revenue": 11270.44
+    },
+    {
+      "week": "2017-08-14",
+      "category": "Sports Leisure",
+      "units": 103.0,
+      "revenue": 9249.31
+    },
+    {
+      "week": "2017-08-21",
+      "category": "Sports Leisure",
+      "units": 92.0,
+      "revenue": 8384.74
+    },
+    {
+      "week": "2017-08-28",
+      "category": "Sports Leisure",
+      "units": 87.0,
+      "revenue": 8301.23
+    },
+    {
+      "week": "2017-09-04",
+      "category": "Sports Leisure",
+      "units": 88.0,
+      "revenue": 10445.98
+    },
+    {
+      "week": "2017-09-11",
+      "category": "Sports Leisure",
+      "units": 123.0,
+      "revenue": 11251.19
+    },
+    {
+      "week": "2017-09-18",
+      "category": "Sports Leisure",
+      "units": 118.0,
+      "revenue": 14911.99
+    },
+    {
+      "week": "2017-09-25",
+      "category": "Sports Leisure",
+      "units": 101.0,
+      "revenue": 9516.09
+    },
+    {
+      "week": "2017-10-02",
+      "category": "Sports Leisure",
+      "units": 116.0,
+      "revenue": 13336.06
+    },
+    {
+      "week": "2017-10-09",
+      "category": "Sports Leisure",
+      "units": 105.0,
+      "revenue": 10366.19
+    },
+    {
+      "week": "2017-10-16",
+      "category": "Sports Leisure",
+      "units": 110.0,
+      "revenue": 12102.07
+    },
+    {
+      "week": "2017-10-23",
+      "category": "Sports Leisure",
+      "units": 87.0,
+      "revenue": 8373.63
+    },
+    {
+      "week": "2017-10-30",
+      "category": "Sports Leisure",
+      "units": 94.0,
+      "revenue": 11131.3
+    },
+    {
+      "week": "2017-11-06",
+      "category": "Sports Leisure",
+      "units": 101.0,
+      "revenue": 11459.0
+    },
+    {
+      "week": "2017-11-13",
+      "category": "Sports Leisure",
+      "units": 94.0,
+      "revenue": 10339.7
+    },
+    {
+      "week": "2017-11-20",
+      "category": "Sports Leisure",
+      "units": 222.0,
+      "revenue": 21831.52
+    },
+    {
+      "week": "2017-11-27",
+      "category": "Sports Leisure",
+      "units": 179.0,
+      "revenue": 18970.26
+    },
+    {
+      "week": "2017-12-04",
+      "category": "Sports Leisure",
+      "units": 159.0,
+      "revenue": 18228.4
+    },
+    {
+      "week": "2017-12-11",
+      "category": "Sports Leisure",
+      "units": 128.0,
+      "revenue": 16287.86
+    },
+    {
+      "week": "2017-12-18",
+      "category": "Sports Leisure",
+      "units": 83.0,
+      "revenue": 10000.22
+    },
+    {
+      "week": "2017-12-25",
+      "category": "Sports Leisure",
+      "units": 51.0,
+      "revenue": 6465.41
+    },
+    {
+      "week": "2018-01-01",
+      "category": "Sports Leisure",
+      "units": 98.0,
+      "revenue": 11179.72
+    },
+    {
+      "week": "2018-01-08",
+      "category": "Sports Leisure",
+      "units": 162.0,
+      "revenue": 24354.62
+    },
+    {
+      "week": "2018-01-15",
+      "category": "Sports Leisure",
+      "units": 147.0,
+      "revenue": 18732.56
+    },
+    {
+      "week": "2018-01-22",
+      "category": "Sports Leisure",
+      "units": 133.0,
+      "revenue": 21203.73
+    },
+    {
+      "week": "2018-01-29",
+      "category": "Sports Leisure",
+      "units": 174.0,
+      "revenue": 18973.47
+    },
+    {
+      "week": "2018-02-05",
+      "category": "Sports Leisure",
+      "units": 161.0,
+      "revenue": 21866.4
+    },
+    {
+      "week": "2018-02-12",
+      "category": "Sports Leisure",
+      "units": 145.0,
+      "revenue": 17234.08
+    },
+    {
+      "week": "2018-02-19",
+      "category": "Sports Leisure",
+      "units": 166.0,
+      "revenue": 15285.65
+    },
+    {
+      "week": "2018-02-26",
+      "category": "Sports Leisure",
+      "units": 184.0,
+      "revenue": 20977.93
+    },
+    {
+      "week": "2018-03-05",
+      "category": "Sports Leisure",
+      "units": 182.0,
+      "revenue": 24871.3
+    },
+    {
+      "week": "2018-03-12",
+      "category": "Sports Leisure",
+      "units": 173.0,
+      "revenue": 18439.68
+    },
+    {
+      "week": "2018-03-19",
+      "category": "Sports Leisure",
+      "units": 157.0,
+      "revenue": 15470.8
+    },
+    {
+      "week": "2018-03-26",
+      "category": "Sports Leisure",
+      "units": 149.0,
+      "revenue": 15476.13
+    },
+    {
+      "week": "2018-04-02",
+      "category": "Sports Leisure",
+      "units": 158.0,
+      "revenue": 17424.84
+    },
+    {
+      "week": "2018-04-09",
+      "category": "Sports Leisure",
+      "units": 143.0,
+      "revenue": 17034.22
+    },
+    {
+      "week": "2018-04-16",
+      "category": "Sports Leisure",
+      "units": 114.0,
+      "revenue": 12218.83
+    },
+    {
+      "week": "2018-04-23",
+      "category": "Sports Leisure",
+      "units": 129.0,
+      "revenue": 15517.96
+    },
+    {
+      "week": "2018-04-30",
+      "category": "Sports Leisure",
+      "units": 130.0,
+      "revenue": 16961.52
+    },
+    {
+      "week": "2018-05-07",
+      "category": "Sports Leisure",
+      "units": 146.0,
+      "revenue": 16879.56
+    },
+    {
+      "week": "2018-05-14",
+      "category": "Sports Leisure",
+      "units": 132.0,
+      "revenue": 14660.52
+    },
+    {
+      "week": "2018-05-21",
+      "category": "Sports Leisure",
+      "units": 56.0,
+      "revenue": 6386.95
+    },
+    {
+      "week": "2018-05-28",
+      "category": "Sports Leisure",
+      "units": 83.0,
+      "revenue": 10182.85
+    },
+    {
+      "week": "2018-06-04",
+      "category": "Sports Leisure",
+      "units": 77.0,
+      "revenue": 7032.65
+    },
+    {
+      "week": "2018-06-11",
+      "category": "Sports Leisure",
+      "units": 109.0,
+      "revenue": 12013.35
+    },
+    {
+      "week": "2018-06-18",
+      "category": "Sports Leisure",
+      "units": 107.0,
+      "revenue": 11440.19
+    },
+    {
+      "week": "2018-06-25",
+      "category": "Sports Leisure",
+      "units": 99.0,
+      "revenue": 12408.37
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Sports Leisure",
+      "units": 113.0,
+      "revenue": 12074.29
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Sports Leisure",
+      "units": 59.0,
+      "revenue": 7194.41
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Sports Leisure",
+      "units": 104.0,
+      "revenue": 11181.2
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Sports Leisure",
+      "units": 130.0,
+      "revenue": 17518.66
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Sports Leisure",
+      "units": 146.0,
+      "revenue": 13816.97
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Sports Leisure",
+      "units": 126.0,
+      "revenue": 13377.03
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Sports Leisure",
+      "units": 149.0,
+      "revenue": 19559.99
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Sports Leisure",
+      "units": 79.0,
+      "revenue": 7200.34
+    },
+    {
+      "week": "2017-01-02",
+      "category": "Telephony",
+      "units": 0.0,
+      "revenue": 0.0
+    },
+    {
+      "week": "2017-01-09",
+      "category": "Telephony",
+      "units": 3.0,
+      "revenue": 31.47
+    },
+    {
+      "week": "2017-01-16",
+      "category": "Telephony",
+      "units": 2.0,
+      "revenue": 21.87
+    },
+    {
+      "week": "2017-01-23",
+      "category": "Telephony",
+      "units": 9.0,
+      "revenue": 291.86
+    },
+    {
+      "week": "2017-01-30",
+      "category": "Telephony",
+      "units": 26.0,
+      "revenue": 2305.23
+    },
+    {
+      "week": "2017-02-06",
+      "category": "Telephony",
+      "units": 32.0,
+      "revenue": 2515.12
+    },
+    {
+      "week": "2017-02-13",
+      "category": "Telephony",
+      "units": 27.0,
+      "revenue": 1127.77
+    },
+    {
+      "week": "2017-02-20",
+      "category": "Telephony",
+      "units": 26.0,
+      "revenue": 979.0
+    },
+    {
+      "week": "2017-02-27",
+      "category": "Telephony",
+      "units": 21.0,
+      "revenue": 674.63
+    },
+    {
+      "week": "2017-03-06",
+      "category": "Telephony",
+      "units": 30.0,
+      "revenue": 1175.27
+    },
+    {
+      "week": "2017-03-13",
+      "category": "Telephony",
+      "units": 22.0,
+      "revenue": 979.17
+    },
+    {
+      "week": "2017-03-20",
+      "category": "Telephony",
+      "units": 56.0,
+      "revenue": 2919.83
+    },
+    {
+      "week": "2017-03-27",
+      "category": "Telephony",
+      "units": 46.0,
+      "revenue": 2732.01
+    },
+    {
+      "week": "2017-04-03",
+      "category": "Telephony",
+      "units": 36.0,
+      "revenue": 2055.81
+    },
+    {
+      "week": "2017-04-10",
+      "category": "Telephony",
+      "units": 22.0,
+      "revenue": 678.42
+    },
+    {
+      "week": "2017-04-17",
+      "category": "Telephony",
+      "units": 32.0,
+      "revenue": 1723.28
+    },
+    {
+      "week": "2017-04-24",
+      "category": "Telephony",
+      "units": 45.0,
+      "revenue": 2249.6
+    },
+    {
+      "week": "2017-05-01",
+      "category": "Telephony",
+      "units": 51.0,
+      "revenue": 1961.13
+    },
+    {
+      "week": "2017-05-08",
+      "category": "Telephony",
+      "units": 44.0,
+      "revenue": 1751.28
+    },
+    {
+      "week": "2017-05-15",
+      "category": "Telephony",
+      "units": 51.0,
+      "revenue": 1814.07
+    },
+    {
+      "week": "2017-05-22",
+      "category": "Telephony",
+      "units": 45.0,
+      "revenue": 1739.27
+    },
+    {
+      "week": "2017-05-29",
+      "category": "Telephony",
+      "units": 43.0,
+      "revenue": 2889.89
+    },
+    {
+      "week": "2017-06-05",
+      "category": "Telephony",
+      "units": 53.0,
+      "revenue": 1936.65
+    },
+    {
+      "week": "2017-06-12",
+      "category": "Telephony",
+      "units": 43.0,
+      "revenue": 2317.83
+    },
+    {
+      "week": "2017-06-19",
+      "category": "Telephony",
+      "units": 23.0,
+      "revenue": 638.48
+    },
+    {
+      "week": "2017-06-26",
+      "category": "Telephony",
+      "units": 24.0,
+      "revenue": 597.9
+    },
+    {
+      "week": "2017-07-03",
+      "category": "Telephony",
+      "units": 29.0,
+      "revenue": 1132.65
+    },
+    {
+      "week": "2017-07-10",
+      "category": "Telephony",
+      "units": 25.0,
+      "revenue": 1296.2
+    },
+    {
+      "week": "2017-07-17",
+      "category": "Telephony",
+      "units": 35.0,
+      "revenue": 3297.41
+    },
+    {
+      "week": "2017-07-24",
+      "category": "Telephony",
+      "units": 41.0,
+      "revenue": 2883.37
+    },
+    {
+      "week": "2017-07-31",
+      "category": "Telephony",
+      "units": 38.0,
+      "revenue": 2783.96
+    },
+    {
+      "week": "2017-08-07",
+      "category": "Telephony",
+      "units": 27.0,
+      "revenue": 2066.99
+    },
+    {
+      "week": "2017-08-14",
+      "category": "Telephony",
+      "units": 31.0,
+      "revenue": 2317.73
+    },
+    {
+      "week": "2017-08-21",
+      "category": "Telephony",
+      "units": 28.0,
+      "revenue": 2032.13
+    },
+    {
+      "week": "2017-08-28",
+      "category": "Telephony",
+      "units": 35.0,
+      "revenue": 3260.96
+    },
+    {
+      "week": "2017-09-04",
+      "category": "Telephony",
+      "units": 52.0,
+      "revenue": 6427.05
+    },
+    {
+      "week": "2017-09-11",
+      "category": "Telephony",
+      "units": 46.0,
+      "revenue": 5434.67
+    },
+    {
+      "week": "2017-09-18",
+      "category": "Telephony",
+      "units": 25.0,
+      "revenue": 2447.12
+    },
+    {
+      "week": "2017-09-25",
+      "category": "Telephony",
+      "units": 35.0,
+      "revenue": 2471.61
+    },
+    {
+      "week": "2017-10-02",
+      "category": "Telephony",
+      "units": 48.0,
+      "revenue": 4330.02
+    },
+    {
+      "week": "2017-10-09",
+      "category": "Telephony",
+      "units": 57.0,
+      "revenue": 3576.1
+    },
+    {
+      "week": "2017-10-16",
+      "category": "Telephony",
+      "units": 71.0,
+      "revenue": 6721.62
+    },
+    {
+      "week": "2017-10-23",
+      "category": "Telephony",
+      "units": 49.0,
+      "revenue": 4159.13
+    },
+    {
+      "week": "2017-10-30",
+      "category": "Telephony",
+      "units": 42.0,
+      "revenue": 3897.38
+    },
+    {
+      "week": "2017-11-06",
+      "category": "Telephony",
+      "units": 65.0,
+      "revenue": 4418.47
+    },
+    {
+      "week": "2017-11-13",
+      "category": "Telephony",
+      "units": 52.0,
+      "revenue": 3229.54
+    },
+    {
+      "week": "2017-11-20",
+      "category": "Telephony",
+      "units": 159.0,
+      "revenue": 10891.61
+    },
+    {
+      "week": "2017-11-27",
+      "category": "Telephony",
+      "units": 96.0,
+      "revenue": 7986.27
+    },
+    {
+      "week": "2017-12-04",
+      "category": "Telephony",
+      "units": 72.0,
+      "revenue": 4453.03
+    },
+    {
+      "week": "2017-12-11",
+      "category": "Telephony",
+      "units": 50.0,
+      "revenue": 1982.84
+    },
+    {
+      "week": "2017-12-18",
+      "category": "Telephony",
+      "units": 52.0,
+      "revenue": 1783.78
+    },
+    {
+      "week": "2017-12-25",
+      "category": "Telephony",
+      "units": 57.0,
+      "revenue": 2119.78
+    },
+    {
+      "week": "2018-01-01",
+      "category": "Telephony",
+      "units": 65.0,
+      "revenue": 2317.38
+    },
+    {
+      "week": "2018-01-08",
+      "category": "Telephony",
+      "units": 82.0,
+      "revenue": 2936.91
+    },
+    {
+      "week": "2018-01-15",
+      "category": "Telephony",
+      "units": 90.0,
+      "revenue": 3644.95
+    },
+    {
+      "week": "2018-01-22",
+      "category": "Telephony",
+      "units": 83.0,
+      "revenue": 4136.35
+    },
+    {
+      "week": "2018-01-29",
+      "category": "Telephony",
+      "units": 92.0,
+      "revenue": 2979.78
+    },
+    {
+      "week": "2018-02-05",
+      "category": "Telephony",
+      "units": 96.0,
+      "revenue": 4648.77
+    },
+    {
+      "week": "2018-02-12",
+      "category": "Telephony",
+      "units": 91.0,
+      "revenue": 3229.14
+    },
+    {
+      "week": "2018-02-19",
+      "category": "Telephony",
+      "units": 98.0,
+      "revenue": 3805.29
+    },
+    {
+      "week": "2018-02-26",
+      "category": "Telephony",
+      "units": 64.0,
+      "revenue": 2758.53
+    },
+    {
+      "week": "2018-03-05",
+      "category": "Telephony",
+      "units": 69.0,
+      "revenue": 4317.44
+    },
+    {
+      "week": "2018-03-12",
+      "category": "Telephony",
+      "units": 75.0,
+      "revenue": 5301.9
+    },
+    {
+      "week": "2018-03-19",
+      "category": "Telephony",
+      "units": 86.0,
+      "revenue": 9410.47
+    },
+    {
+      "week": "2018-03-26",
+      "category": "Telephony",
+      "units": 77.0,
+      "revenue": 4124.77
+    },
+    {
+      "week": "2018-04-02",
+      "category": "Telephony",
+      "units": 50.0,
+      "revenue": 2350.07
+    },
+    {
+      "week": "2018-04-09",
+      "category": "Telephony",
+      "units": 71.0,
+      "revenue": 4128.6
+    },
+    {
+      "week": "2018-04-16",
+      "category": "Telephony",
+      "units": 78.0,
+      "revenue": 3951.27
+    },
+    {
+      "week": "2018-04-23",
+      "category": "Telephony",
+      "units": 60.0,
+      "revenue": 5046.6
+    },
+    {
+      "week": "2018-04-30",
+      "category": "Telephony",
+      "units": 54.0,
+      "revenue": 3863.57
+    },
+    {
+      "week": "2018-05-07",
+      "category": "Telephony",
+      "units": 79.0,
+      "revenue": 5984.77
+    },
+    {
+      "week": "2018-05-14",
+      "category": "Telephony",
+      "units": 61.0,
+      "revenue": 3572.91
+    },
+    {
+      "week": "2018-05-21",
+      "category": "Telephony",
+      "units": 39.0,
+      "revenue": 2179.27
+    },
+    {
+      "week": "2018-05-28",
+      "category": "Telephony",
+      "units": 41.0,
+      "revenue": 5427.92
+    },
+    {
+      "week": "2018-06-04",
+      "category": "Telephony",
+      "units": 45.0,
+      "revenue": 7656.8
+    },
+    {
+      "week": "2018-06-11",
+      "category": "Telephony",
+      "units": 61.0,
+      "revenue": 5987.22
+    },
+    {
+      "week": "2018-06-18",
+      "category": "Telephony",
+      "units": 58.0,
+      "revenue": 4406.63
+    },
+    {
+      "week": "2018-06-25",
+      "category": "Telephony",
+      "units": 37.0,
+      "revenue": 3745.78
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Telephony",
+      "units": 35.0,
+      "revenue": 2251.79
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Telephony",
+      "units": 31.0,
+      "revenue": 2741.37
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Telephony",
+      "units": 61.0,
+      "revenue": 10284.95
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Telephony",
+      "units": 61.0,
+      "revenue": 6366.33
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Telephony",
+      "units": 98.0,
+      "revenue": 13423.39
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Telephony",
+      "units": 105.0,
+      "revenue": 14704.69
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Telephony",
+      "units": 62.0,
+      "revenue": 8998.33
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Telephony",
+      "units": 35.0,
+      "revenue": 3376.26
+    },
+    {
+      "week": "2017-01-02",
+      "category": "Toys",
+      "units": 3.0,
+      "revenue": 203.79
+    },
+    {
+      "week": "2017-01-09",
+      "category": "Toys",
+      "units": 2.0,
+      "revenue": 289.89
+    },
+    {
+      "week": "2017-01-16",
+      "category": "Toys",
+      "units": 11.0,
+      "revenue": 858.45
+    },
+    {
+      "week": "2017-01-23",
+      "category": "Toys",
+      "units": 22.0,
+      "revenue": 2764.09
+    },
+    {
+      "week": "2017-01-30",
+      "category": "Toys",
+      "units": 15.0,
+      "revenue": 2692.51
+    },
+    {
+      "week": "2017-02-06",
+      "category": "Toys",
+      "units": 21.0,
+      "revenue": 3420.23
+    },
+    {
+      "week": "2017-02-13",
+      "category": "Toys",
+      "units": 17.0,
+      "revenue": 1987.36
+    },
+    {
+      "week": "2017-02-20",
+      "category": "Toys",
+      "units": 12.0,
+      "revenue": 782.62
+    },
+    {
+      "week": "2017-02-27",
+      "category": "Toys",
+      "units": 23.0,
+      "revenue": 2524.36
+    },
+    {
+      "week": "2017-03-06",
+      "category": "Toys",
+      "units": 23.0,
+      "revenue": 3183.45
+    },
+    {
+      "week": "2017-03-13",
+      "category": "Toys",
+      "units": 23.0,
+      "revenue": 2320.8
+    },
+    {
+      "week": "2017-03-20",
+      "category": "Toys",
+      "units": 20.0,
+      "revenue": 2963.64
+    },
+    {
+      "week": "2017-03-27",
+      "category": "Toys",
+      "units": 24.0,
+      "revenue": 2964.4
+    },
+    {
+      "week": "2017-04-03",
+      "category": "Toys",
+      "units": 33.0,
+      "revenue": 3078.61
+    },
+    {
+      "week": "2017-04-10",
+      "category": "Toys",
+      "units": 24.0,
+      "revenue": 2551.91
+    },
+    {
+      "week": "2017-04-17",
+      "category": "Toys",
+      "units": 22.0,
+      "revenue": 2916.64
+    },
+    {
+      "week": "2017-04-24",
+      "category": "Toys",
+      "units": 27.0,
+      "revenue": 3797.88
+    },
+    {
+      "week": "2017-05-01",
+      "category": "Toys",
+      "units": 36.0,
+      "revenue": 4442.93
+    },
+    {
+      "week": "2017-05-08",
+      "category": "Toys",
+      "units": 45.0,
+      "revenue": 4375.48
+    },
+    {
+      "week": "2017-05-15",
+      "category": "Toys",
+      "units": 46.0,
+      "revenue": 4066.04
+    },
+    {
+      "week": "2017-05-22",
+      "category": "Toys",
+      "units": 48.0,
+      "revenue": 5962.87
+    },
+    {
+      "week": "2017-05-29",
+      "category": "Toys",
+      "units": 46.0,
+      "revenue": 5868.97
+    },
+    {
+      "week": "2017-06-05",
+      "category": "Toys",
+      "units": 52.0,
+      "revenue": 5206.99
+    },
+    {
+      "week": "2017-06-12",
+      "category": "Toys",
+      "units": 33.0,
+      "revenue": 3493.96
+    },
+    {
+      "week": "2017-06-19",
+      "category": "Toys",
+      "units": 27.0,
+      "revenue": 2618.79
+    },
+    {
+      "week": "2017-06-26",
+      "category": "Toys",
+      "units": 32.0,
+      "revenue": 2592.83
+    },
+    {
+      "week": "2017-07-03",
+      "category": "Toys",
+      "units": 45.0,
+      "revenue": 6277.38
+    },
+    {
+      "week": "2017-07-10",
+      "category": "Toys",
+      "units": 50.0,
+      "revenue": 5016.62
+    },
+    {
+      "week": "2017-07-17",
+      "category": "Toys",
+      "units": 40.0,
+      "revenue": 4332.17
+    },
+    {
+      "week": "2017-07-24",
+      "category": "Toys",
+      "units": 45.0,
+      "revenue": 5645.33
+    },
+    {
+      "week": "2017-07-31",
+      "category": "Toys",
+      "units": 54.0,
+      "revenue": 5251.69
+    },
+    {
+      "week": "2017-08-07",
+      "category": "Toys",
+      "units": 40.0,
+      "revenue": 4123.67
+    },
+    {
+      "week": "2017-08-14",
+      "category": "Toys",
+      "units": 43.0,
+      "revenue": 4074.3
+    },
+    {
+      "week": "2017-08-21",
+      "category": "Toys",
+      "units": 30.0,
+      "revenue": 3025.25
+    },
+    {
+      "week": "2017-08-28",
+      "category": "Toys",
+      "units": 40.0,
+      "revenue": 5295.61
+    },
+    {
+      "week": "2017-09-04",
+      "category": "Toys",
+      "units": 55.0,
+      "revenue": 3991.43
+    },
+    {
+      "week": "2017-09-11",
+      "category": "Toys",
+      "units": 73.0,
+      "revenue": 6873.14
+    },
+    {
+      "week": "2017-09-18",
+      "category": "Toys",
+      "units": 74.0,
+      "revenue": 8583.6
+    },
+    {
+      "week": "2017-09-25",
+      "category": "Toys",
+      "units": 85.0,
+      "revenue": 9239.71
+    },
+    {
+      "week": "2017-10-02",
+      "category": "Toys",
+      "units": 86.0,
+      "revenue": 9378.12
+    },
+    {
+      "week": "2017-10-09",
+      "category": "Toys",
+      "units": 71.0,
+      "revenue": 9109.04
+    },
+    {
+      "week": "2017-10-16",
+      "category": "Toys",
+      "units": 52.0,
+      "revenue": 6735.05
+    },
+    {
+      "week": "2017-10-23",
+      "category": "Toys",
+      "units": 51.0,
+      "revenue": 5770.02
+    },
+    {
+      "week": "2017-10-30",
+      "category": "Toys",
+      "units": 35.0,
+      "revenue": 5467.48
+    },
+    {
+      "week": "2017-11-06",
+      "category": "Toys",
+      "units": 56.0,
+      "revenue": 6407.08
+    },
+    {
+      "week": "2017-11-13",
+      "category": "Toys",
+      "units": 74.0,
+      "revenue": 11570.2
+    },
+    {
+      "week": "2017-11-20",
+      "category": "Toys",
+      "units": 204.0,
+      "revenue": 24683.71
+    },
+    {
+      "week": "2017-11-27",
+      "category": "Toys",
+      "units": 209.0,
+      "revenue": 25178.07
+    },
+    {
+      "week": "2017-12-04",
+      "category": "Toys",
+      "units": 172.0,
+      "revenue": 21016.59
+    },
+    {
+      "week": "2017-12-11",
+      "category": "Toys",
+      "units": 105.0,
+      "revenue": 12511.92
+    },
+    {
+      "week": "2017-12-18",
+      "category": "Toys",
+      "units": 41.0,
+      "revenue": 5805.0
+    },
+    {
+      "week": "2017-12-25",
+      "category": "Toys",
+      "units": 35.0,
+      "revenue": 5765.04
+    },
+    {
+      "week": "2018-01-01",
+      "category": "Toys",
+      "units": 44.0,
+      "revenue": 6542.17
+    },
+    {
+      "week": "2018-01-08",
+      "category": "Toys",
+      "units": 40.0,
+      "revenue": 6660.34
+    },
+    {
+      "week": "2018-01-15",
+      "category": "Toys",
+      "units": 32.0,
+      "revenue": 4447.63
+    },
+    {
+      "week": "2018-01-22",
+      "category": "Toys",
+      "units": 33.0,
+      "revenue": 2851.04
+    },
+    {
+      "week": "2018-01-29",
+      "category": "Toys",
+      "units": 29.0,
+      "revenue": 2628.71
+    },
+    {
+      "week": "2018-02-05",
+      "category": "Toys",
+      "units": 32.0,
+      "revenue": 3107.9
+    },
+    {
+      "week": "2018-02-12",
+      "category": "Toys",
+      "units": 35.0,
+      "revenue": 3394.73
+    },
+    {
+      "week": "2018-02-19",
+      "category": "Toys",
+      "units": 32.0,
+      "revenue": 2438.61
+    },
+    {
+      "week": "2018-02-26",
+      "category": "Toys",
+      "units": 50.0,
+      "revenue": 6198.12
+    },
+    {
+      "week": "2018-03-05",
+      "category": "Toys",
+      "units": 44.0,
+      "revenue": 4582.05
+    },
+    {
+      "week": "2018-03-12",
+      "category": "Toys",
+      "units": 65.0,
+      "revenue": 6024.9
+    },
+    {
+      "week": "2018-03-19",
+      "category": "Toys",
+      "units": 50.0,
+      "revenue": 5807.6
+    },
+    {
+      "week": "2018-03-26",
+      "category": "Toys",
+      "units": 44.0,
+      "revenue": 4847.65
+    },
+    {
+      "week": "2018-04-02",
+      "category": "Toys",
+      "units": 49.0,
+      "revenue": 5798.87
+    },
+    {
+      "week": "2018-04-09",
+      "category": "Toys",
+      "units": 27.0,
+      "revenue": 2486.31
+    },
+    {
+      "week": "2018-04-16",
+      "category": "Toys",
+      "units": 55.0,
+      "revenue": 5572.06
+    },
+    {
+      "week": "2018-04-23",
+      "category": "Toys",
+      "units": 53.0,
+      "revenue": 6707.22
+    },
+    {
+      "week": "2018-04-30",
+      "category": "Toys",
+      "units": 55.0,
+      "revenue": 6044.82
+    },
+    {
+      "week": "2018-05-07",
+      "category": "Toys",
+      "units": 64.0,
+      "revenue": 10754.42
+    },
+    {
+      "week": "2018-05-14",
+      "category": "Toys",
+      "units": 56.0,
+      "revenue": 9500.53
+    },
+    {
+      "week": "2018-05-21",
+      "category": "Toys",
+      "units": 35.0,
+      "revenue": 4089.88
+    },
+    {
+      "week": "2018-05-28",
+      "category": "Toys",
+      "units": 41.0,
+      "revenue": 6703.71
+    },
+    {
+      "week": "2018-06-04",
+      "category": "Toys",
+      "units": 46.0,
+      "revenue": 3589.86
+    },
+    {
+      "week": "2018-06-11",
+      "category": "Toys",
+      "units": 50.0,
+      "revenue": 6962.67
+    },
+    {
+      "week": "2018-06-18",
+      "category": "Toys",
+      "units": 35.0,
+      "revenue": 3123.64
+    },
+    {
+      "week": "2018-06-25",
+      "category": "Toys",
+      "units": 44.0,
+      "revenue": 3925.87
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Toys",
+      "units": 34.0,
+      "revenue": 3043.04
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Toys",
+      "units": 22.0,
+      "revenue": 2434.83
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Toys",
+      "units": 42.0,
+      "revenue": 3721.13
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Toys",
+      "units": 40.0,
+      "revenue": 5885.79
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Toys",
+      "units": 42.0,
+      "revenue": 4078.31
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Toys",
+      "units": 52.0,
+      "revenue": 5833.75
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Toys",
+      "units": 45.0,
+      "revenue": 4921.04
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Toys",
+      "units": 32.0,
+      "revenue": 3092.38
+    },
+    {
+      "week": "2017-01-02",
+      "category": "Watches Gifts",
+      "units": 1.0,
+      "revenue": 149.0
+    },
+    {
+      "week": "2017-01-09",
+      "category": "Watches Gifts",
+      "units": 3.0,
+      "revenue": 1107.17
+    },
+    {
+      "week": "2017-01-16",
+      "category": "Watches Gifts",
+      "units": 2.0,
+      "revenue": 568.0
+    },
+    {
+      "week": "2017-01-23",
+      "category": "Watches Gifts",
+      "units": 3.0,
+      "revenue": 2820.4
+    },
+    {
+      "week": "2017-01-30",
+      "category": "Watches Gifts",
+      "units": 10.0,
+      "revenue": 4827.72
+    },
+    {
+      "week": "2017-02-06",
+      "category": "Watches Gifts",
+      "units": 7.0,
+      "revenue": 4878.97
+    },
+    {
+      "week": "2017-02-13",
+      "category": "Watches Gifts",
+      "units": 3.0,
+      "revenue": 756.33
+    },
+    {
+      "week": "2017-02-20",
+      "category": "Watches Gifts",
+      "units": 8.0,
+      "revenue": 1082.05
+    },
+    {
+      "week": "2017-02-27",
+      "category": "Watches Gifts",
+      "units": 16.0,
+      "revenue": 5179.07
+    },
+    {
+      "week": "2017-03-06",
+      "category": "Watches Gifts",
+      "units": 16.0,
+      "revenue": 2946.38
+    },
+    {
+      "week": "2017-03-13",
+      "category": "Watches Gifts",
+      "units": 29.0,
+      "revenue": 11092.83
+    },
+    {
+      "week": "2017-03-20",
+      "category": "Watches Gifts",
+      "units": 15.0,
+      "revenue": 4325.52
+    },
+    {
+      "week": "2017-03-27",
+      "category": "Watches Gifts",
+      "units": 17.0,
+      "revenue": 6448.98
+    },
+    {
+      "week": "2017-04-03",
+      "category": "Watches Gifts",
+      "units": 27.0,
+      "revenue": 7735.03
+    },
+    {
+      "week": "2017-04-10",
+      "category": "Watches Gifts",
+      "units": 12.0,
+      "revenue": 3861.94
+    },
+    {
+      "week": "2017-04-17",
+      "category": "Watches Gifts",
+      "units": 23.0,
+      "revenue": 3219.82
+    },
+    {
+      "week": "2017-04-24",
+      "category": "Watches Gifts",
+      "units": 26.0,
+      "revenue": 6308.17
+    },
+    {
+      "week": "2017-05-01",
+      "category": "Watches Gifts",
+      "units": 16.0,
+      "revenue": 4083.22
+    },
+    {
+      "week": "2017-05-08",
+      "category": "Watches Gifts",
+      "units": 32.0,
+      "revenue": 7673.26
+    },
+    {
+      "week": "2017-05-15",
+      "category": "Watches Gifts",
+      "units": 33.0,
+      "revenue": 12965.33
+    },
+    {
+      "week": "2017-05-22",
+      "category": "Watches Gifts",
+      "units": 34.0,
+      "revenue": 8899.48
+    },
+    {
+      "week": "2017-05-29",
+      "category": "Watches Gifts",
+      "units": 30.0,
+      "revenue": 9954.73
+    },
+    {
+      "week": "2017-06-05",
+      "category": "Watches Gifts",
+      "units": 35.0,
+      "revenue": 6642.36
+    },
+    {
+      "week": "2017-06-12",
+      "category": "Watches Gifts",
+      "units": 25.0,
+      "revenue": 6383.66
+    },
+    {
+      "week": "2017-06-19",
+      "category": "Watches Gifts",
+      "units": 30.0,
+      "revenue": 5384.88
+    },
+    {
+      "week": "2017-06-26",
+      "category": "Watches Gifts",
+      "units": 23.0,
+      "revenue": 4091.88
+    },
+    {
+      "week": "2017-07-03",
+      "category": "Watches Gifts",
+      "units": 21.0,
+      "revenue": 7773.18
+    },
+    {
+      "week": "2017-07-10",
+      "category": "Watches Gifts",
+      "units": 44.0,
+      "revenue": 8836.06
+    },
+    {
+      "week": "2017-07-17",
+      "category": "Watches Gifts",
+      "units": 43.0,
+      "revenue": 6257.23
+    },
+    {
+      "week": "2017-07-24",
+      "category": "Watches Gifts",
+      "units": 39.0,
+      "revenue": 7395.56
+    },
+    {
+      "week": "2017-07-31",
+      "category": "Watches Gifts",
+      "units": 54.0,
+      "revenue": 11577.87
+    },
+    {
+      "week": "2017-08-07",
+      "category": "Watches Gifts",
+      "units": 37.0,
+      "revenue": 6352.65
+    },
+    {
+      "week": "2017-08-14",
+      "category": "Watches Gifts",
+      "units": 43.0,
+      "revenue": 5202.44
+    },
+    {
+      "week": "2017-08-21",
+      "category": "Watches Gifts",
+      "units": 49.0,
+      "revenue": 7782.32
+    },
+    {
+      "week": "2017-08-28",
+      "category": "Watches Gifts",
+      "units": 65.0,
+      "revenue": 14566.49
+    },
+    {
+      "week": "2017-09-04",
+      "category": "Watches Gifts",
+      "units": 54.0,
+      "revenue": 8824.21
+    },
+    {
+      "week": "2017-09-11",
+      "category": "Watches Gifts",
+      "units": 64.0,
+      "revenue": 11664.96
+    },
+    {
+      "week": "2017-09-18",
+      "category": "Watches Gifts",
+      "units": 67.0,
+      "revenue": 9825.45
+    },
+    {
+      "week": "2017-09-25",
+      "category": "Watches Gifts",
+      "units": 55.0,
+      "revenue": 8527.2
+    },
+    {
+      "week": "2017-10-02",
+      "category": "Watches Gifts",
+      "units": 54.0,
+      "revenue": 11247.2
+    },
+    {
+      "week": "2017-10-09",
+      "category": "Watches Gifts",
+      "units": 64.0,
+      "revenue": 15070.4
+    },
+    {
+      "week": "2017-10-16",
+      "category": "Watches Gifts",
+      "units": 99.0,
+      "revenue": 21420.44
+    },
+    {
+      "week": "2017-10-23",
+      "category": "Watches Gifts",
+      "units": 70.0,
+      "revenue": 12883.4
+    },
+    {
+      "week": "2017-10-30",
+      "category": "Watches Gifts",
+      "units": 60.0,
+      "revenue": 13246.58
+    },
+    {
+      "week": "2017-11-06",
+      "category": "Watches Gifts",
+      "units": 98.0,
+      "revenue": 21114.63
+    },
+    {
+      "week": "2017-11-13",
+      "category": "Watches Gifts",
+      "units": 94.0,
+      "revenue": 14533.54
+    },
+    {
+      "week": "2017-11-20",
+      "category": "Watches Gifts",
+      "units": 163.0,
+      "revenue": 37833.0
+    },
+    {
+      "week": "2017-11-27",
+      "category": "Watches Gifts",
+      "units": 113.0,
+      "revenue": 25165.05
+    },
+    {
+      "week": "2017-12-04",
+      "category": "Watches Gifts",
+      "units": 79.0,
+      "revenue": 17927.2
+    },
+    {
+      "week": "2017-12-11",
+      "category": "Watches Gifts",
+      "units": 108.0,
+      "revenue": 17967.91
+    },
+    {
+      "week": "2017-12-18",
+      "category": "Watches Gifts",
+      "units": 65.0,
+      "revenue": 10285.74
+    },
+    {
+      "week": "2017-12-25",
+      "category": "Watches Gifts",
+      "units": 49.0,
+      "revenue": 8943.82
+    },
+    {
+      "week": "2018-01-01",
+      "category": "Watches Gifts",
+      "units": 60.0,
+      "revenue": 11089.39
+    },
+    {
+      "week": "2018-01-08",
+      "category": "Watches Gifts",
+      "units": 77.0,
+      "revenue": 18680.79
+    },
+    {
+      "week": "2018-01-15",
+      "category": "Watches Gifts",
+      "units": 78.0,
+      "revenue": 14005.31
+    },
+    {
+      "week": "2018-01-22",
+      "category": "Watches Gifts",
+      "units": 88.0,
+      "revenue": 20939.36
+    },
+    {
+      "week": "2018-01-29",
+      "category": "Watches Gifts",
+      "units": 97.0,
+      "revenue": 18396.17
+    },
+    {
+      "week": "2018-02-05",
+      "category": "Watches Gifts",
+      "units": 70.0,
+      "revenue": 13629.0
+    },
+    {
+      "week": "2018-02-12",
+      "category": "Watches Gifts",
+      "units": 65.0,
+      "revenue": 10170.87
+    },
+    {
+      "week": "2018-02-19",
+      "category": "Watches Gifts",
+      "units": 97.0,
+      "revenue": 17104.32
+    },
+    {
+      "week": "2018-02-26",
+      "category": "Watches Gifts",
+      "units": 97.0,
+      "revenue": 22566.88
+    },
+    {
+      "week": "2018-03-05",
+      "category": "Watches Gifts",
+      "units": 103.0,
+      "revenue": 22450.19
+    },
+    {
+      "week": "2018-03-12",
+      "category": "Watches Gifts",
+      "units": 112.0,
+      "revenue": 23213.46
+    },
+    {
+      "week": "2018-03-19",
+      "category": "Watches Gifts",
+      "units": 93.0,
+      "revenue": 23273.76
+    },
+    {
+      "week": "2018-03-26",
+      "category": "Watches Gifts",
+      "units": 77.0,
+      "revenue": 17595.48
+    },
+    {
+      "week": "2018-04-02",
+      "category": "Watches Gifts",
+      "units": 91.0,
+      "revenue": 18514.67
+    },
+    {
+      "week": "2018-04-09",
+      "category": "Watches Gifts",
+      "units": 74.0,
+      "revenue": 17498.65
+    },
+    {
+      "week": "2018-04-16",
+      "category": "Watches Gifts",
+      "units": 110.0,
+      "revenue": 18289.52
+    },
+    {
+      "week": "2018-04-23",
+      "category": "Watches Gifts",
+      "units": 182.0,
+      "revenue": 27515.37
+    },
+    {
+      "week": "2018-04-30",
+      "category": "Watches Gifts",
+      "units": 206.0,
+      "revenue": 34765.96
+    },
+    {
+      "week": "2018-05-07",
+      "category": "Watches Gifts",
+      "units": 222.0,
+      "revenue": 40153.79
+    },
+    {
+      "week": "2018-05-14",
+      "category": "Watches Gifts",
+      "units": 115.0,
+      "revenue": 22651.41
+    },
+    {
+      "week": "2018-05-21",
+      "category": "Watches Gifts",
+      "units": 61.0,
+      "revenue": 11258.5
+    },
+    {
+      "week": "2018-05-28",
+      "category": "Watches Gifts",
+      "units": 90.0,
+      "revenue": 23553.3
+    },
+    {
+      "week": "2018-06-04",
+      "category": "Watches Gifts",
+      "units": 90.0,
+      "revenue": 16876.08
+    },
+    {
+      "week": "2018-06-11",
+      "category": "Watches Gifts",
+      "units": 135.0,
+      "revenue": 25475.57
+    },
+    {
+      "week": "2018-06-18",
+      "category": "Watches Gifts",
+      "units": 117.0,
+      "revenue": 18592.77
+    },
+    {
+      "week": "2018-06-25",
+      "category": "Watches Gifts",
+      "units": 105.0,
+      "revenue": 19934.88
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Watches Gifts",
+      "units": 85.0,
+      "revenue": 14300.21
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Watches Gifts",
+      "units": 120.0,
+      "revenue": 24119.44
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Watches Gifts",
+      "units": 143.0,
+      "revenue": 24943.06
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Watches Gifts",
+      "units": 113.0,
+      "revenue": 20565.12
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Watches Gifts",
+      "units": 157.0,
+      "revenue": 23341.54
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Watches Gifts",
+      "units": 121.0,
+      "revenue": 23999.47
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Watches Gifts",
+      "units": 112.0,
+      "revenue": 19639.37
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Watches Gifts",
+      "units": 60.0,
+      "revenue": 8326.74
+    }
+  ],
+  "holdout": [
+    {
+      "week": "2018-07-02",
+      "category": "Auto",
+      "units": 59.0,
+      "revenue": 6195.19,
+      "forecast": 73.267539978,
+      "horizon": 1,
+      "seasonal_naive": 19.0,
+      "moving_average_4": 69.0,
+      "moving_average_8": 67.5,
+      "holt": 69.8510873881,
+      "selected_forecast": 69.8510873881
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Auto",
+      "units": 55.0,
+      "revenue": 7212.3,
+      "forecast": 71.7289276123,
+      "horizon": 2,
+      "seasonal_naive": 34.0,
+      "moving_average_4": 69.0,
+      "moving_average_8": 67.5,
+      "holt": 70.6646342329,
+      "selected_forecast": 70.6646342329
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Auto",
+      "units": 93.0,
+      "revenue": 14012.92,
+      "forecast": 64.4972610474,
+      "horizon": 3,
+      "seasonal_naive": 27.0,
+      "moving_average_4": 69.0,
+      "moving_average_8": 67.5,
+      "holt": 71.4781810778,
+      "selected_forecast": 71.4781810778
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Auto",
+      "units": 97.0,
+      "revenue": 10896.69,
+      "forecast": 56.6966934204,
+      "horizon": 4,
+      "seasonal_naive": 28.0,
+      "moving_average_4": 69.0,
+      "moving_average_8": 67.5,
+      "holt": 72.2917279226,
+      "selected_forecast": 72.2917279226
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Auto",
+      "units": 99.0,
+      "revenue": 10280.77,
+      "forecast": 59.2855072021,
+      "horizon": 5,
+      "seasonal_naive": 42.0,
+      "moving_average_4": 69.0,
+      "moving_average_8": 67.5,
+      "holt": 73.1052747675,
+      "selected_forecast": 73.1052747675
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Auto",
+      "units": 135.0,
+      "revenue": 15954.96,
+      "forecast": 56.6031150818,
+      "horizon": 6,
+      "seasonal_naive": 22.0,
+      "moving_average_4": 69.0,
+      "moving_average_8": 67.5,
+      "holt": 73.9188216123,
+      "selected_forecast": 73.9188216123
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Auto",
+      "units": 103.0,
+      "revenue": 18142.93,
+      "forecast": 56.3633422852,
+      "horizon": 7,
+      "seasonal_naive": 38.0,
+      "moving_average_4": 69.0,
+      "moving_average_8": 67.5,
+      "holt": 74.7323684571,
+      "selected_forecast": 74.7323684571
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Auto",
+      "units": 59.0,
+      "revenue": 5070.94,
+      "forecast": 52.6214179993,
+      "horizon": 8,
+      "seasonal_naive": 44.0,
+      "moving_average_4": 69.0,
+      "moving_average_8": 67.5,
+      "holt": 75.545915302,
+      "selected_forecast": 75.545915302
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Bed Bath Table",
+      "units": 125.0,
+      "revenue": 11462.02,
+      "forecast": 160.701385498,
+      "horizon": 1,
+      "seasonal_naive": 127.0,
+      "moving_average_4": 181.75,
+      "moving_average_8": 170.75,
+      "holt": 180.8388923252,
+      "selected_forecast": 180.8388923252
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Bed Bath Table",
+      "units": 79.0,
+      "revenue": 7618.3,
+      "forecast": 169.9944915771,
+      "horizon": 2,
+      "seasonal_naive": 137.0,
+      "moving_average_4": 181.75,
+      "moving_average_8": 170.75,
+      "holt": 180.6589975876,
+      "selected_forecast": 180.6589975876
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Bed Bath Table",
+      "units": 182.0,
+      "revenue": 16059.98,
+      "forecast": 169.9574127197,
+      "horizon": 3,
+      "seasonal_naive": 151.0,
+      "moving_average_4": 181.75,
+      "moving_average_8": 170.75,
+      "holt": 180.4791028501,
+      "selected_forecast": 180.4791028501
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Bed Bath Table",
+      "units": 150.0,
+      "revenue": 12528.54,
+      "forecast": 174.3824920654,
+      "horizon": 4,
+      "seasonal_naive": 117.0,
+      "moving_average_4": 181.75,
+      "moving_average_8": 170.75,
+      "holt": 180.2992081125,
+      "selected_forecast": 180.2992081125
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Bed Bath Table",
+      "units": 197.0,
+      "revenue": 19906.85,
+      "forecast": 167.4934692383,
+      "horizon": 5,
+      "seasonal_naive": 93.0,
+      "moving_average_4": 181.75,
+      "moving_average_8": 170.75,
+      "holt": 180.119313375,
+      "selected_forecast": 180.119313375
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Bed Bath Table",
+      "units": 193.0,
+      "revenue": 16958.82,
+      "forecast": 181.5291595459,
+      "horizon": 6,
+      "seasonal_naive": 135.0,
+      "moving_average_4": 181.75,
+      "moving_average_8": 170.75,
+      "holt": 179.9394186374,
+      "selected_forecast": 179.9394186374
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Bed Bath Table",
+      "units": 211.0,
+      "revenue": 18661.07,
+      "forecast": 172.3950805664,
+      "horizon": 7,
+      "seasonal_naive": 140.0,
+      "moving_average_4": 181.75,
+      "moving_average_8": 170.75,
+      "holt": 179.7595238999,
+      "selected_forecast": 179.7595238999
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Bed Bath Table",
+      "units": 104.0,
+      "revenue": 9782.71,
+      "forecast": 169.4780731201,
+      "horizon": 8,
+      "seasonal_naive": 97.0,
+      "moving_average_4": 181.75,
+      "moving_average_8": 170.75,
+      "holt": 179.5796291623,
+      "selected_forecast": 179.5796291623
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Computers Accessories",
+      "units": 78.0,
+      "revenue": 8807.57,
+      "forecast": 101.6330947876,
+      "horizon": 1,
+      "seasonal_naive": 61.0,
+      "moving_average_4": 99.25,
+      "moving_average_8": 96.875,
+      "holt": 104.15122403,
+      "selected_forecast": 104.15122403
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Computers Accessories",
+      "units": 65.0,
+      "revenue": 6407.58,
+      "forecast": 98.8418884277,
+      "horizon": 2,
+      "seasonal_naive": 73.0,
+      "moving_average_4": 99.25,
+      "moving_average_8": 96.875,
+      "holt": 105.4801190269,
+      "selected_forecast": 105.4801190269
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Computers Accessories",
+      "units": 103.0,
+      "revenue": 9742.83,
+      "forecast": 76.9609451294,
+      "horizon": 3,
+      "seasonal_naive": 82.0,
+      "moving_average_4": 99.25,
+      "moving_average_8": 96.875,
+      "holt": 106.8090140238,
+      "selected_forecast": 106.8090140238
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Computers Accessories",
+      "units": 113.0,
+      "revenue": 10829.81,
+      "forecast": 82.0145721436,
+      "horizon": 4,
+      "seasonal_naive": 81.0,
+      "moving_average_4": 99.25,
+      "moving_average_8": 96.875,
+      "holt": 108.1379090207,
+      "selected_forecast": 108.1379090207
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Computers Accessories",
+      "units": 147.0,
+      "revenue": 14214.14,
+      "forecast": 105.7620773315,
+      "horizon": 5,
+      "seasonal_naive": 84.0,
+      "moving_average_4": 99.25,
+      "moving_average_8": 96.875,
+      "holt": 109.4668040176,
+      "selected_forecast": 109.4668040176
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Computers Accessories",
+      "units": 128.0,
+      "revenue": 14815.27,
+      "forecast": 102.6436157227,
+      "horizon": 6,
+      "seasonal_naive": 75.0,
+      "moving_average_4": 99.25,
+      "moving_average_8": 96.875,
+      "holt": 110.7956990146,
+      "selected_forecast": 110.7956990146
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Computers Accessories",
+      "units": 123.0,
+      "revenue": 11329.34,
+      "forecast": 103.1969680786,
+      "horizon": 7,
+      "seasonal_naive": 85.0,
+      "moving_average_4": 99.25,
+      "moving_average_8": 96.875,
+      "holt": 112.1245940115,
+      "selected_forecast": 112.1245940115
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Computers Accessories",
+      "units": 58.0,
+      "revenue": 3871.09,
+      "forecast": 110.5928497314,
+      "horizon": 8,
+      "seasonal_naive": 73.0,
+      "moving_average_4": 99.25,
+      "moving_average_8": 96.875,
+      "holt": 113.4534890084,
+      "selected_forecast": 113.4534890084
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Cool Stuff",
+      "units": 20.0,
+      "revenue": 2467.39,
+      "forecast": 28.6052532196,
+      "horizon": 1,
+      "seasonal_naive": 55.0,
+      "moving_average_4": 24.75,
+      "moving_average_8": 28.75,
+      "holt": 31.2894915985,
+      "selected_forecast": 31.2894915985
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Cool Stuff",
+      "units": 26.0,
+      "revenue": 4122.36,
+      "forecast": 34.9295463562,
+      "horizon": 2,
+      "seasonal_naive": 63.0,
+      "moving_average_4": 24.75,
+      "moving_average_8": 28.75,
+      "holt": 31.6553525943,
+      "selected_forecast": 31.6553525943
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Cool Stuff",
+      "units": 27.0,
+      "revenue": 3889.9,
+      "forecast": 31.1299953461,
+      "horizon": 3,
+      "seasonal_naive": 50.0,
+      "moving_average_4": 24.75,
+      "moving_average_8": 28.75,
+      "holt": 32.0212135902,
+      "selected_forecast": 32.0212135902
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Cool Stuff",
+      "units": 26.0,
+      "revenue": 8187.81,
+      "forecast": 32.5862770081,
+      "horizon": 4,
+      "seasonal_naive": 34.0,
+      "moving_average_4": 24.75,
+      "moving_average_8": 28.75,
+      "holt": 32.387074586,
+      "selected_forecast": 32.387074586
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Cool Stuff",
+      "units": 40.0,
+      "revenue": 5522.86,
+      "forecast": 35.5501861572,
+      "horizon": 5,
+      "seasonal_naive": 65.0,
+      "moving_average_4": 24.75,
+      "moving_average_8": 28.75,
+      "holt": 32.7529355818,
+      "selected_forecast": 32.7529355818
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Cool Stuff",
+      "units": 39.0,
+      "revenue": 5215.3,
+      "forecast": 32.7514305115,
+      "horizon": 6,
+      "seasonal_naive": 67.0,
+      "moving_average_4": 24.75,
+      "moving_average_8": 28.75,
+      "holt": 33.1187965777,
+      "selected_forecast": 33.1187965777
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Cool Stuff",
+      "units": 29.0,
+      "revenue": 4284.04,
+      "forecast": 34.5354804993,
+      "horizon": 7,
+      "seasonal_naive": 52.0,
+      "moving_average_4": 24.75,
+      "moving_average_8": 28.75,
+      "holt": 33.4846575735,
+      "selected_forecast": 33.4846575735
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Cool Stuff",
+      "units": 19.0,
+      "revenue": 2403.55,
+      "forecast": 29.7527637482,
+      "horizon": 8,
+      "seasonal_naive": 50.0,
+      "moving_average_4": 24.75,
+      "moving_average_8": 28.75,
+      "holt": 33.8505185693,
+      "selected_forecast": 33.8505185693
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Furniture Decor",
+      "units": 89.0,
+      "revenue": 8546.9,
+      "forecast": 106.2369918823,
+      "horizon": 1,
+      "seasonal_naive": 75.0,
+      "moving_average_4": 93.0,
+      "moving_average_8": 111.25,
+      "holt": 108.1386825648,
+      "selected_forecast": 108.1386825648
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Furniture Decor",
+      "units": 43.0,
+      "revenue": 5075.78,
+      "forecast": 102.1398773193,
+      "horizon": 2,
+      "seasonal_naive": 66.0,
+      "moving_average_4": 93.0,
+      "moving_average_8": 111.25,
+      "holt": 109.2951790973,
+      "selected_forecast": 109.2951790973
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Furniture Decor",
+      "units": 116.0,
+      "revenue": 11465.55,
+      "forecast": 98.879119873,
+      "horizon": 3,
+      "seasonal_naive": 58.0,
+      "moving_average_4": 93.0,
+      "moving_average_8": 111.25,
+      "holt": 110.4516756299,
+      "selected_forecast": 110.4516756299
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Furniture Decor",
+      "units": 130.0,
+      "revenue": 14250.73,
+      "forecast": 90.1576309204,
+      "horizon": 4,
+      "seasonal_naive": 81.0,
+      "moving_average_4": 93.0,
+      "moving_average_8": 111.25,
+      "holt": 111.6081721624,
+      "selected_forecast": 111.6081721624
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Furniture Decor",
+      "units": 146.0,
+      "revenue": 14046.44,
+      "forecast": 87.9569244385,
+      "horizon": 5,
+      "seasonal_naive": 101.0,
+      "moving_average_4": 93.0,
+      "moving_average_8": 111.25,
+      "holt": 112.764668695,
+      "selected_forecast": 112.764668695
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Furniture Decor",
+      "units": 143.0,
+      "revenue": 13485.13,
+      "forecast": 100.2336196899,
+      "horizon": 6,
+      "seasonal_naive": 77.0,
+      "moving_average_4": 93.0,
+      "moving_average_8": 111.25,
+      "holt": 113.9211652276,
+      "selected_forecast": 113.9211652276
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Furniture Decor",
+      "units": 124.0,
+      "revenue": 12942.18,
+      "forecast": 93.6076049805,
+      "horizon": 7,
+      "seasonal_naive": 98.0,
+      "moving_average_4": 93.0,
+      "moving_average_8": 111.25,
+      "holt": 115.0776617601,
+      "selected_forecast": 115.0776617601
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Furniture Decor",
+      "units": 60.0,
+      "revenue": 4736.1,
+      "forecast": 96.7409057617,
+      "horizon": 8,
+      "seasonal_naive": 105.0,
+      "moving_average_4": 93.0,
+      "moving_average_8": 111.25,
+      "holt": 116.2341582927,
+      "selected_forecast": 116.2341582927
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Garden Tools",
+      "units": 36.0,
+      "revenue": 6152.96,
+      "forecast": 49.7715797424,
+      "horizon": 1,
+      "seasonal_naive": 28.0,
+      "moving_average_4": 47.25,
+      "moving_average_8": 51.0,
+      "holt": 54.4745360942,
+      "selected_forecast": 54.4745360942
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Garden Tools",
+      "units": 22.0,
+      "revenue": 3205.62,
+      "forecast": 53.0769271851,
+      "horizon": 2,
+      "seasonal_naive": 28.0,
+      "moving_average_4": 47.25,
+      "moving_average_8": 51.0,
+      "holt": 55.0296818477,
+      "selected_forecast": 55.0296818477
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Garden Tools",
+      "units": 40.0,
+      "revenue": 6501.2,
+      "forecast": 46.922870636,
+      "horizon": 3,
+      "seasonal_naive": 89.0,
+      "moving_average_4": 47.25,
+      "moving_average_8": 51.0,
+      "holt": 55.5848276012,
+      "selected_forecast": 55.5848276012
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Garden Tools",
+      "units": 58.0,
+      "revenue": 7752.77,
+      "forecast": 45.5278625488,
+      "horizon": 4,
+      "seasonal_naive": 27.0,
+      "moving_average_4": 47.25,
+      "moving_average_8": 51.0,
+      "holt": 56.1399733547,
+      "selected_forecast": 56.1399733547
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Garden Tools",
+      "units": 32.0,
+      "revenue": 3040.77,
+      "forecast": 39.2711677551,
+      "horizon": 5,
+      "seasonal_naive": 43.0,
+      "moving_average_4": 47.25,
+      "moving_average_8": 51.0,
+      "holt": 56.6951191082,
+      "selected_forecast": 56.6951191082
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Garden Tools",
+      "units": 52.0,
+      "revenue": 8595.23,
+      "forecast": 37.6485176086,
+      "horizon": 6,
+      "seasonal_naive": 50.0,
+      "moving_average_4": 47.25,
+      "moving_average_8": 51.0,
+      "holt": 57.2502648617,
+      "selected_forecast": 57.2502648617
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Garden Tools",
+      "units": 41.0,
+      "revenue": 4083.11,
+      "forecast": 45.4053535461,
+      "horizon": 7,
+      "seasonal_naive": 71.0,
+      "moving_average_4": 47.25,
+      "moving_average_8": 51.0,
+      "holt": 57.8054106152,
+      "selected_forecast": 57.8054106152
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Garden Tools",
+      "units": 18.0,
+      "revenue": 1617.74,
+      "forecast": 43.7307281494,
+      "horizon": 8,
+      "seasonal_naive": 34.0,
+      "moving_average_4": 47.25,
+      "moving_average_8": 51.0,
+      "holt": 58.3605563687,
+      "selected_forecast": 58.3605563687
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Health Beauty",
+      "units": 181.0,
+      "revenue": 19009.83,
+      "forecast": 165.2545166016,
+      "horizon": 1,
+      "seasonal_naive": 61.0,
+      "moving_average_4": 206.75,
+      "moving_average_8": 179.875,
+      "holt": 190.4155936172,
+      "selected_forecast": 190.4155936172
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Health Beauty",
+      "units": 141.0,
+      "revenue": 23139.87,
+      "forecast": 162.0986633301,
+      "horizon": 2,
+      "seasonal_naive": 90.0,
+      "moving_average_4": 206.75,
+      "moving_average_8": 179.875,
+      "holt": 192.831186662,
+      "selected_forecast": 192.831186662
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Health Beauty",
+      "units": 215.0,
+      "revenue": 28026.49,
+      "forecast": 154.1680908203,
+      "horizon": 3,
+      "seasonal_naive": 69.0,
+      "moving_average_4": 206.75,
+      "moving_average_8": 179.875,
+      "holt": 195.2467797068,
+      "selected_forecast": 195.2467797068
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Health Beauty",
+      "units": 167.0,
+      "revenue": 24159.68,
+      "forecast": 160.7008972168,
+      "horizon": 4,
+      "seasonal_naive": 65.0,
+      "moving_average_4": 206.75,
+      "moving_average_8": 179.875,
+      "holt": 197.6623727516,
+      "selected_forecast": 197.6623727516
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Health Beauty",
+      "units": 237.0,
+      "revenue": 34369.01,
+      "forecast": 172.1753692627,
+      "horizon": 5,
+      "seasonal_naive": 77.0,
+      "moving_average_4": 206.75,
+      "moving_average_8": 179.875,
+      "holt": 200.0779657964,
+      "selected_forecast": 200.0779657964
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Health Beauty",
+      "units": 253.0,
+      "revenue": 39496.21,
+      "forecast": 170.3128204346,
+      "horizon": 6,
+      "seasonal_naive": 67.0,
+      "moving_average_4": 206.75,
+      "moving_average_8": 179.875,
+      "holt": 202.4935588412,
+      "selected_forecast": 202.4935588412
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Health Beauty",
+      "units": 235.0,
+      "revenue": 31551.34,
+      "forecast": 166.9460296631,
+      "horizon": 7,
+      "seasonal_naive": 84.0,
+      "moving_average_4": 206.75,
+      "moving_average_8": 179.875,
+      "holt": 204.9091518859,
+      "selected_forecast": 204.9091518859
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Health Beauty",
+      "units": 146.0,
+      "revenue": 20585.72,
+      "forecast": 166.8399353027,
+      "horizon": 8,
+      "seasonal_naive": 74.0,
+      "moving_average_4": 206.75,
+      "moving_average_8": 179.875,
+      "holt": 207.3247449307,
+      "selected_forecast": 207.3247449307
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Housewares",
+      "units": 109.0,
+      "revenue": 10706.4,
+      "forecast": 129.5754852295,
+      "horizon": 1,
+      "seasonal_naive": 53.0,
+      "moving_average_4": 135.0,
+      "moving_average_8": 136.875,
+      "holt": 136.5566686373,
+      "selected_forecast": 136.5566686373
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Housewares",
+      "units": 68.0,
+      "revenue": 7938.66,
+      "forecast": 120.0619888306,
+      "horizon": 2,
+      "seasonal_naive": 50.0,
+      "moving_average_4": 135.0,
+      "moving_average_8": 136.875,
+      "holt": 138.2388621355,
+      "selected_forecast": 138.2388621355
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Housewares",
+      "units": 129.0,
+      "revenue": 12456.59,
+      "forecast": 122.2870025635,
+      "horizon": 3,
+      "seasonal_naive": 57.0,
+      "moving_average_4": 135.0,
+      "moving_average_8": 136.875,
+      "holt": 139.9210556338,
+      "selected_forecast": 139.9210556338
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Housewares",
+      "units": 165.0,
+      "revenue": 18206.48,
+      "forecast": 121.9280700684,
+      "horizon": 4,
+      "seasonal_naive": 78.0,
+      "moving_average_4": 135.0,
+      "moving_average_8": 136.875,
+      "holt": 141.6032491321,
+      "selected_forecast": 141.6032491321
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Housewares",
+      "units": 194.0,
+      "revenue": 22421.65,
+      "forecast": 117.4922561646,
+      "horizon": 5,
+      "seasonal_naive": 78.0,
+      "moving_average_4": 135.0,
+      "moving_average_8": 136.875,
+      "holt": 143.2854426303,
+      "selected_forecast": 143.2854426303
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Housewares",
+      "units": 171.0,
+      "revenue": 16924.16,
+      "forecast": 120.4486465454,
+      "horizon": 6,
+      "seasonal_naive": 62.0,
+      "moving_average_4": 135.0,
+      "moving_average_8": 136.875,
+      "holt": 144.9676361286,
+      "selected_forecast": 144.9676361286
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Housewares",
+      "units": 192.0,
+      "revenue": 20656.56,
+      "forecast": 129.181350708,
+      "horizon": 7,
+      "seasonal_naive": 60.0,
+      "moving_average_4": 135.0,
+      "moving_average_8": 136.875,
+      "holt": 146.6498296268,
+      "selected_forecast": 146.6498296268
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Housewares",
+      "units": 108.0,
+      "revenue": 8459.03,
+      "forecast": 121.0464706421,
+      "horizon": 8,
+      "seasonal_naive": 50.0,
+      "moving_average_4": 135.0,
+      "moving_average_8": 136.875,
+      "holt": 148.3320231251,
+      "selected_forecast": 148.3320231251
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Other",
+      "units": 361.0,
+      "revenue": 49218.43,
+      "forecast": 513.0,
+      "horizon": 1,
+      "seasonal_naive": 239.0,
+      "moving_average_4": 492.5,
+      "moving_average_8": 501.25,
+      "holt": 452.4187856568,
+      "selected_forecast": 452.4187856568
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Other",
+      "units": 344.0,
+      "revenue": 52254.85,
+      "forecast": 530.4432373047,
+      "horizon": 2,
+      "seasonal_naive": 314.0,
+      "moving_average_4": 492.5,
+      "moving_average_8": 501.25,
+      "holt": 457.8371076663,
+      "selected_forecast": 457.8371076663
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Other",
+      "units": 588.0,
+      "revenue": 65171.4,
+      "forecast": 501.211151123,
+      "horizon": 3,
+      "seasonal_naive": 303.0,
+      "moving_average_4": 492.5,
+      "moving_average_8": 501.25,
+      "holt": 463.2554296758,
+      "selected_forecast": 463.2554296758
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Other",
+      "units": 611.0,
+      "revenue": 79350.01,
+      "forecast": 456.8512268066,
+      "horizon": 4,
+      "seasonal_naive": 278.0,
+      "moving_average_4": 492.5,
+      "moving_average_8": 501.25,
+      "holt": 468.6737516853,
+      "selected_forecast": 468.6737516853
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Other",
+      "units": 720.0,
+      "revenue": 92851.74,
+      "forecast": 504.4319458008,
+      "horizon": 5,
+      "seasonal_naive": 256.0,
+      "moving_average_4": 492.5,
+      "moving_average_8": 501.25,
+      "holt": 474.0920736949,
+      "selected_forecast": 474.0920736949
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Other",
+      "units": 693.0,
+      "revenue": 80876.78,
+      "forecast": 515.3637084961,
+      "horizon": 6,
+      "seasonal_naive": 286.0,
+      "moving_average_4": 492.5,
+      "moving_average_8": 501.25,
+      "holt": 479.5103957044,
+      "selected_forecast": 479.5103957044
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Other",
+      "units": 606.0,
+      "revenue": 68688.72,
+      "forecast": 498.6207885742,
+      "horizon": 7,
+      "seasonal_naive": 288.0,
+      "moving_average_4": 492.5,
+      "moving_average_8": 501.25,
+      "holt": 484.9287177139,
+      "selected_forecast": 484.9287177139
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Other",
+      "units": 409.0,
+      "revenue": 46889.9,
+      "forecast": 480.2540588379,
+      "horizon": 8,
+      "seasonal_naive": 301.0,
+      "moving_average_4": 492.5,
+      "moving_average_8": 501.25,
+      "holt": 490.3470397234,
+      "selected_forecast": 490.3470397234
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Sports Leisure",
+      "units": 113.0,
+      "revenue": 12074.29,
+      "forecast": 94.2293319702,
+      "horizon": 1,
+      "seasonal_naive": 74.0,
+      "moving_average_4": 98.0,
+      "moving_average_8": 101.125,
+      "holt": 102.4528634731,
+      "selected_forecast": 102.4528634731
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Sports Leisure",
+      "units": 59.0,
+      "revenue": 7194.41,
+      "forecast": 95.6736984253,
+      "horizon": 2,
+      "seasonal_naive": 93.0,
+      "moving_average_4": 98.0,
+      "moving_average_8": 101.125,
+      "holt": 103.7311549007,
+      "selected_forecast": 103.7311549007
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Sports Leisure",
+      "units": 104.0,
+      "revenue": 11181.2,
+      "forecast": 77.4630813599,
+      "horizon": 3,
+      "seasonal_naive": 75.0,
+      "moving_average_4": 98.0,
+      "moving_average_8": 101.125,
+      "holt": 105.0094463283,
+      "selected_forecast": 105.0094463283
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Sports Leisure",
+      "units": 130.0,
+      "revenue": 17518.66,
+      "forecast": 92.5780029297,
+      "horizon": 4,
+      "seasonal_naive": 101.0,
+      "moving_average_4": 98.0,
+      "moving_average_8": 101.125,
+      "holt": 106.287737756,
+      "selected_forecast": 106.287737756
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Sports Leisure",
+      "units": 146.0,
+      "revenue": 13816.97,
+      "forecast": 96.4625473022,
+      "horizon": 5,
+      "seasonal_naive": 88.0,
+      "moving_average_4": 98.0,
+      "moving_average_8": 101.125,
+      "holt": 107.5660291836,
+      "selected_forecast": 107.5660291836
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Sports Leisure",
+      "units": 126.0,
+      "revenue": 13377.03,
+      "forecast": 101.8238601685,
+      "horizon": 6,
+      "seasonal_naive": 98.0,
+      "moving_average_4": 98.0,
+      "moving_average_8": 101.125,
+      "holt": 108.8443206112,
+      "selected_forecast": 108.8443206112
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Sports Leisure",
+      "units": 149.0,
+      "revenue": 19559.99,
+      "forecast": 104.8993225098,
+      "horizon": 7,
+      "seasonal_naive": 103.0,
+      "moving_average_4": 98.0,
+      "moving_average_8": 101.125,
+      "holt": 110.1226120389,
+      "selected_forecast": 110.1226120389
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Sports Leisure",
+      "units": 79.0,
+      "revenue": 7200.34,
+      "forecast": 110.7704162598,
+      "horizon": 8,
+      "seasonal_naive": 92.0,
+      "moving_average_4": 98.0,
+      "moving_average_8": 101.125,
+      "holt": 111.4009034665,
+      "selected_forecast": 111.4009034665
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Telephony",
+      "units": 35.0,
+      "revenue": 2251.79,
+      "forecast": 45.069858551,
+      "horizon": 1,
+      "seasonal_naive": 29.0,
+      "moving_average_4": 50.25,
+      "moving_average_8": 52.625,
+      "holt": 49.1304332825,
+      "selected_forecast": 49.1304332825
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Telephony",
+      "units": 31.0,
+      "revenue": 2741.37,
+      "forecast": 47.9599647522,
+      "horizon": 2,
+      "seasonal_naive": 25.0,
+      "moving_average_4": 50.25,
+      "moving_average_8": 52.625,
+      "holt": 49.7035489358,
+      "selected_forecast": 49.7035489358
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Telephony",
+      "units": 61.0,
+      "revenue": 10284.95,
+      "forecast": 43.0944824219,
+      "horizon": 3,
+      "seasonal_naive": 35.0,
+      "moving_average_4": 50.25,
+      "moving_average_8": 52.625,
+      "holt": 50.2766645891,
+      "selected_forecast": 50.2766645891
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Telephony",
+      "units": 61.0,
+      "revenue": 6366.33,
+      "forecast": 39.9360351562,
+      "horizon": 4,
+      "seasonal_naive": 41.0,
+      "moving_average_4": 50.25,
+      "moving_average_8": 52.625,
+      "holt": 50.8497802424,
+      "selected_forecast": 50.8497802424
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Telephony",
+      "units": 98.0,
+      "revenue": 13423.39,
+      "forecast": 38.1189079285,
+      "horizon": 5,
+      "seasonal_naive": 38.0,
+      "moving_average_4": 50.25,
+      "moving_average_8": 52.625,
+      "holt": 51.4228958956,
+      "selected_forecast": 51.4228958956
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Telephony",
+      "units": 105.0,
+      "revenue": 14704.69,
+      "forecast": 41.9402770996,
+      "horizon": 6,
+      "seasonal_naive": 27.0,
+      "moving_average_4": 50.25,
+      "moving_average_8": 52.625,
+      "holt": 51.9960115489,
+      "selected_forecast": 51.9960115489
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Telephony",
+      "units": 62.0,
+      "revenue": 8998.33,
+      "forecast": 43.3149032593,
+      "horizon": 7,
+      "seasonal_naive": 31.0,
+      "moving_average_4": 50.25,
+      "moving_average_8": 52.625,
+      "holt": 52.5691272022,
+      "selected_forecast": 52.5691272022
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Telephony",
+      "units": 35.0,
+      "revenue": 3376.26,
+      "forecast": 42.6968727112,
+      "horizon": 8,
+      "seasonal_naive": 28.0,
+      "moving_average_4": 50.25,
+      "moving_average_8": 52.625,
+      "holt": 53.1422428555,
+      "selected_forecast": 53.1422428555
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Toys",
+      "units": 34.0,
+      "revenue": 3043.04,
+      "forecast": 43.2137870789,
+      "horizon": 1,
+      "seasonal_naive": 45.0,
+      "moving_average_4": 43.75,
+      "moving_average_8": 46.375,
+      "holt": 44.5324657207,
+      "selected_forecast": 44.5324657207
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Toys",
+      "units": 22.0,
+      "revenue": 2434.83,
+      "forecast": 41.291973114,
+      "horizon": 2,
+      "seasonal_naive": 50.0,
+      "moving_average_4": 43.75,
+      "moving_average_8": 46.375,
+      "holt": 45.0649315675,
+      "selected_forecast": 45.0649315675
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Toys",
+      "units": 42.0,
+      "revenue": 3721.13,
+      "forecast": 39.0438613892,
+      "horizon": 3,
+      "seasonal_naive": 40.0,
+      "moving_average_4": 43.75,
+      "moving_average_8": 46.375,
+      "holt": 45.5973974144,
+      "selected_forecast": 45.5973974144
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Toys",
+      "units": 40.0,
+      "revenue": 5885.79,
+      "forecast": 38.748878479,
+      "horizon": 4,
+      "seasonal_naive": 45.0,
+      "moving_average_4": 43.75,
+      "moving_average_8": 46.375,
+      "holt": 46.1298632612,
+      "selected_forecast": 46.1298632612
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Toys",
+      "units": 42.0,
+      "revenue": 4078.31,
+      "forecast": 39.0595016479,
+      "horizon": 5,
+      "seasonal_naive": 54.0,
+      "moving_average_4": 43.75,
+      "moving_average_8": 46.375,
+      "holt": 46.6623291081,
+      "selected_forecast": 46.6623291081
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Toys",
+      "units": 52.0,
+      "revenue": 5833.75,
+      "forecast": 37.5452423096,
+      "horizon": 6,
+      "seasonal_naive": 40.0,
+      "moving_average_4": 43.75,
+      "moving_average_8": 46.375,
+      "holt": 47.1947949549,
+      "selected_forecast": 47.1947949549
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Toys",
+      "units": 45.0,
+      "revenue": 4921.04,
+      "forecast": 37.503288269,
+      "horizon": 7,
+      "seasonal_naive": 43.0,
+      "moving_average_4": 43.75,
+      "moving_average_8": 46.375,
+      "holt": 47.7272608018,
+      "selected_forecast": 47.7272608018
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Toys",
+      "units": 32.0,
+      "revenue": 3092.38,
+      "forecast": 36.5639457703,
+      "horizon": 8,
+      "seasonal_naive": 30.0,
+      "moving_average_4": 43.75,
+      "moving_average_8": 46.375,
+      "holt": 48.2597266486,
+      "selected_forecast": 48.2597266486
+    },
+    {
+      "week": "2018-07-02",
+      "category": "Watches Gifts",
+      "units": 85.0,
+      "revenue": 14300.21,
+      "forecast": 101.6182250977,
+      "horizon": 1,
+      "seasonal_naive": 21.0,
+      "moving_average_4": 111.75,
+      "moving_average_8": 116.875,
+      "holt": 106.5827198999,
+      "selected_forecast": 106.5827198999
+    },
+    {
+      "week": "2018-07-09",
+      "category": "Watches Gifts",
+      "units": 120.0,
+      "revenue": 24119.44,
+      "forecast": 103.5901565552,
+      "horizon": 2,
+      "seasonal_naive": 44.0,
+      "moving_average_4": 111.75,
+      "moving_average_8": 116.875,
+      "holt": 107.9497862649,
+      "selected_forecast": 107.9497862649
+    },
+    {
+      "week": "2018-07-16",
+      "category": "Watches Gifts",
+      "units": 143.0,
+      "revenue": 24943.06,
+      "forecast": 101.2431335449,
+      "horizon": 3,
+      "seasonal_naive": 43.0,
+      "moving_average_4": 111.75,
+      "moving_average_8": 116.875,
+      "holt": 109.3168526299,
+      "selected_forecast": 109.3168526299
+    },
+    {
+      "week": "2018-07-23",
+      "category": "Watches Gifts",
+      "units": 113.0,
+      "revenue": 20565.12,
+      "forecast": 95.379447937,
+      "horizon": 4,
+      "seasonal_naive": 39.0,
+      "moving_average_4": 111.75,
+      "moving_average_8": 116.875,
+      "holt": 110.6839189949,
+      "selected_forecast": 110.6839189949
+    },
+    {
+      "week": "2018-07-30",
+      "category": "Watches Gifts",
+      "units": 157.0,
+      "revenue": 23341.54,
+      "forecast": 92.0270233154,
+      "horizon": 5,
+      "seasonal_naive": 54.0,
+      "moving_average_4": 111.75,
+      "moving_average_8": 116.875,
+      "holt": 112.0509853599,
+      "selected_forecast": 112.0509853599
+    },
+    {
+      "week": "2018-08-06",
+      "category": "Watches Gifts",
+      "units": 121.0,
+      "revenue": 23999.47,
+      "forecast": 93.7861404419,
+      "horizon": 6,
+      "seasonal_naive": 37.0,
+      "moving_average_4": 111.75,
+      "moving_average_8": 116.875,
+      "holt": 113.418051725,
+      "selected_forecast": 113.418051725
+    },
+    {
+      "week": "2018-08-13",
+      "category": "Watches Gifts",
+      "units": 112.0,
+      "revenue": 19639.37,
+      "forecast": 94.9117431641,
+      "horizon": 7,
+      "seasonal_naive": 43.0,
+      "moving_average_4": 111.75,
+      "moving_average_8": 116.875,
+      "holt": 114.78511809,
+      "selected_forecast": 114.78511809
+    },
+    {
+      "week": "2018-08-20",
+      "category": "Watches Gifts",
+      "units": 60.0,
+      "revenue": 8326.74,
+      "forecast": 99.3535919189,
+      "horizon": 8,
+      "seasonal_naive": 49.0,
+      "moving_average_4": 111.75,
+      "moving_average_8": 116.875,
+      "holt": 116.152184455,
+      "selected_forecast": 116.152184455
+    }
+  ],
+  "forward": [
+    {
+      "week": "2018-08-27",
+      "category": "Auto",
+      "forecast": 91.765090677,
+      "horizon": 1
+    },
+    {
+      "week": "2018-09-03",
+      "category": "Auto",
+      "forecast": 92.7584492404,
+      "horizon": 2
+    },
+    {
+      "week": "2018-09-10",
+      "category": "Auto",
+      "forecast": 93.7518078039,
+      "horizon": 3
+    },
+    {
+      "week": "2018-09-17",
+      "category": "Auto",
+      "forecast": 94.7451663674,
+      "horizon": 4
+    },
+    {
+      "week": "2018-09-24",
+      "category": "Auto",
+      "forecast": 95.7385249309,
+      "horizon": 5
+    },
+    {
+      "week": "2018-10-01",
+      "category": "Auto",
+      "forecast": 96.7318834944,
+      "horizon": 6
+    },
+    {
+      "week": "2018-10-08",
+      "category": "Auto",
+      "forecast": 97.7252420579,
+      "horizon": 7
+    },
+    {
+      "week": "2018-10-15",
+      "category": "Auto",
+      "forecast": 98.7186006213,
+      "horizon": 8
+    },
+    {
+      "week": "2018-08-27",
+      "category": "Bed Bath Table",
+      "forecast": 160.8343606263,
+      "horizon": 1
+    },
+    {
+      "week": "2018-09-03",
+      "category": "Bed Bath Table",
+      "forecast": 159.7188861836,
+      "horizon": 2
+    },
+    {
+      "week": "2018-09-10",
+      "category": "Bed Bath Table",
+      "forecast": 158.6034117409,
+      "horizon": 3
+    },
+    {
+      "week": "2018-09-17",
+      "category": "Bed Bath Table",
+      "forecast": 157.4879372982,
+      "horizon": 4
+    },
+    {
+      "week": "2018-09-24",
+      "category": "Bed Bath Table",
+      "forecast": 156.3724628555,
+      "horizon": 5
+    },
+    {
+      "week": "2018-10-01",
+      "category": "Bed Bath Table",
+      "forecast": 155.2569884128,
+      "horizon": 6
+    },
+    {
+      "week": "2018-10-08",
+      "category": "Bed Bath Table",
+      "forecast": 154.1415139701,
+      "horizon": 7
+    },
+    {
+      "week": "2018-10-15",
+      "category": "Bed Bath Table",
+      "forecast": 153.0260395274,
+      "horizon": 8
+    },
+    {
+      "week": "2018-08-27",
+      "category": "Computers Accessories",
+      "forecast": 68.9551852732,
+      "horizon": 1
+    },
+    {
+      "week": "2018-09-03",
+      "category": "Computers Accessories",
+      "forecast": 69.7508235201,
+      "horizon": 2
+    },
+    {
+      "week": "2018-09-10",
+      "category": "Computers Accessories",
+      "forecast": 70.5464617671,
+      "horizon": 3
+    },
+    {
+      "week": "2018-09-17",
+      "category": "Computers Accessories",
+      "forecast": 71.3421000141,
+      "horizon": 4
+    },
+    {
+      "week": "2018-09-24",
+      "category": "Computers Accessories",
+      "forecast": 72.137738261,
+      "horizon": 5
+    },
+    {
+      "week": "2018-10-01",
+      "category": "Computers Accessories",
+      "forecast": 72.933376508,
+      "horizon": 6
+    },
+    {
+      "week": "2018-10-08",
+      "category": "Computers Accessories",
+      "forecast": 73.729014755,
+      "horizon": 7
+    },
+    {
+      "week": "2018-10-15",
+      "category": "Computers Accessories",
+      "forecast": 74.5246530019,
+      "horizon": 8
+    },
+    {
+      "week": "2018-08-27",
+      "category": "Cool Stuff",
+      "forecast": 23.2853900411,
+      "horizon": 1
+    },
+    {
+      "week": "2018-09-03",
+      "category": "Cool Stuff",
+      "forecast": 23.5220221644,
+      "horizon": 2
+    },
+    {
+      "week": "2018-09-10",
+      "category": "Cool Stuff",
+      "forecast": 23.7586542878,
+      "horizon": 3
+    },
+    {
+      "week": "2018-09-17",
+      "category": "Cool Stuff",
+      "forecast": 23.9952864111,
+      "horizon": 4
+    },
+    {
+      "week": "2018-09-24",
+      "category": "Cool Stuff",
+      "forecast": 24.2319185344,
+      "horizon": 5
+    },
+    {
+      "week": "2018-10-01",
+      "category": "Cool Stuff",
+      "forecast": 24.4685506578,
+      "horizon": 6
+    },
+    {
+      "week": "2018-10-08",
+      "category": "Cool Stuff",
+      "forecast": 24.7051827811,
+      "horizon": 7
+    },
+    {
+      "week": "2018-10-15",
+      "category": "Cool Stuff",
+      "forecast": 24.9418149044,
+      "horizon": 8
+    },
+    {
+      "week": "2018-08-27",
+      "category": "Furniture Decor",
+      "forecast": 92.5208060065,
+      "horizon": 1
+    },
+    {
+      "week": "2018-09-03",
+      "category": "Furniture Decor",
+      "forecast": 93.3497359581,
+      "horizon": 2
+    },
+    {
+      "week": "2018-09-10",
+      "category": "Furniture Decor",
+      "forecast": 94.1786659097,
+      "horizon": 3
+    },
+    {
+      "week": "2018-09-17",
+      "category": "Furniture Decor",
+      "forecast": 95.0075958613,
+      "horizon": 4
+    },
+    {
+      "week": "2018-09-24",
+      "category": "Furniture Decor",
+      "forecast": 95.8365258129,
+      "horizon": 5
+    },
+    {
+      "week": "2018-10-01",
+      "category": "Furniture Decor",
+      "forecast": 96.6654557645,
+      "horizon": 6
+    },
+    {
+      "week": "2018-10-08",
+      "category": "Furniture Decor",
+      "forecast": 97.494385716,
+      "horizon": 7
+    },
+    {
+      "week": "2018-10-15",
+      "category": "Furniture Decor",
+      "forecast": 98.3233156676,
+      "horizon": 8
+    },
+    {
+      "week": "2018-08-27",
+      "category": "Garden Tools",
+      "forecast": 38.0115539606,
+      "horizon": 1
+    },
+    {
+      "week": "2018-09-03",
+      "category": "Garden Tools",
+      "forecast": 38.3214057555,
+      "horizon": 2
+    },
+    {
+      "week": "2018-09-10",
+      "category": "Garden Tools",
+      "forecast": 38.6312575504,
+      "horizon": 3
+    },
+    {
+      "week": "2018-09-17",
+      "category": "Garden Tools",
+      "forecast": 38.9411093453,
+      "horizon": 4
+    },
+    {
+      "week": "2018-09-24",
+      "category": "Garden Tools",
+      "forecast": 39.2509611402,
+      "horizon": 5
+    },
+    {
+      "week": "2018-10-01",
+      "category": "Garden Tools",
+      "forecast": 39.5608129351,
+      "horizon": 6
+    },
+    {
+      "week": "2018-10-08",
+      "category": "Garden Tools",
+      "forecast": 39.87066473,
+      "horizon": 7
+    },
+    {
+      "week": "2018-10-15",
+      "category": "Garden Tools",
+      "forecast": 40.1805165249,
+      "horizon": 8
+    },
+    {
+      "week": "2018-08-27",
+      "category": "Health Beauty",
+      "forecast": 206.9073518459,
+      "horizon": 1
+    },
+    {
+      "week": "2018-09-03",
+      "category": "Health Beauty",
+      "forecast": 209.1506117397,
+      "horizon": 2
+    },
+    {
+      "week": "2018-09-10",
+      "category": "Health Beauty",
+      "forecast": 211.3938716336,
+      "horizon": 3
+    },
+    {
+      "week": "2018-09-17",
+      "category": "Health Beauty",
+      "forecast": 213.6371315274,
+      "horizon": 4
+    },
+    {
+      "week": "2018-09-24",
+      "category": "Health Beauty",
+      "forecast": 215.8803914213,
+      "horizon": 5
+    },
+    {
+      "week": "2018-10-01",
+      "category": "Health Beauty",
+      "forecast": 218.1236513151,
+      "horizon": 6
+    },
+    {
+      "week": "2018-10-08",
+      "category": "Health Beauty",
+      "forecast": 220.3669112089,
+      "horizon": 7
+    },
+    {
+      "week": "2018-10-15",
+      "category": "Health Beauty",
+      "forecast": 222.6101711028,
+      "horizon": 8
+    },
+    {
+      "week": "2018-08-27",
+      "category": "Housewares",
+      "forecast": 153.8962531968,
+      "horizon": 1
+    },
+    {
+      "week": "2018-09-03",
+      "category": "Housewares",
+      "forecast": 155.5930120208,
+      "horizon": 2
+    },
+    {
+      "week": "2018-09-10",
+      "category": "Housewares",
+      "forecast": 157.2897708448,
+      "horizon": 3
+    },
+    {
+      "week": "2018-09-17",
+      "category": "Housewares",
+      "forecast": 158.9865296687,
+      "horizon": 4
+    },
+    {
+      "week": "2018-09-24",
+      "category": "Housewares",
+      "forecast": 160.6832884927,
+      "horizon": 5
+    },
+    {
+      "week": "2018-10-01",
+      "category": "Housewares",
+      "forecast": 162.3800473167,
+      "horizon": 6
+    },
+    {
+      "week": "2018-10-08",
+      "category": "Housewares",
+      "forecast": 164.0768061407,
+      "horizon": 7
+    },
+    {
+      "week": "2018-10-15",
+      "category": "Housewares",
+      "forecast": 165.7735649647,
+      "horizon": 8
+    },
+    {
+      "week": "2018-08-27",
+      "category": "Other",
+      "forecast": 413.4469224393,
+      "horizon": 1
+    },
+    {
+      "week": "2018-09-03",
+      "category": "Other",
+      "forecast": 417.8938418769,
+      "horizon": 2
+    },
+    {
+      "week": "2018-09-10",
+      "category": "Other",
+      "forecast": 422.3407613144,
+      "horizon": 3
+    },
+    {
+      "week": "2018-09-17",
+      "category": "Other",
+      "forecast": 426.7876807519,
+      "horizon": 4
+    },
+    {
+      "week": "2018-09-24",
+      "category": "Other",
+      "forecast": 431.2346001895,
+      "horizon": 5
+    },
+    {
+      "week": "2018-10-01",
+      "category": "Other",
+      "forecast": 435.681519627,
+      "horizon": 6
+    },
+    {
+      "week": "2018-10-08",
+      "category": "Other",
+      "forecast": 440.1284390645,
+      "horizon": 7
+    },
+    {
+      "week": "2018-10-15",
+      "category": "Other",
+      "forecast": 444.5753585021,
+      "horizon": 8
+    },
+    {
+      "week": "2018-08-27",
+      "category": "Sports Leisure",
+      "forecast": 103.2422685139,
+      "horizon": 1
+    },
+    {
+      "week": "2018-09-03",
+      "category": "Sports Leisure",
+      "forecast": 104.3919615649,
+      "horizon": 2
+    },
+    {
+      "week": "2018-09-10",
+      "category": "Sports Leisure",
+      "forecast": 105.541654616,
+      "horizon": 3
+    },
+    {
+      "week": "2018-09-17",
+      "category": "Sports Leisure",
+      "forecast": 106.691347667,
+      "horizon": 4
+    },
+    {
+      "week": "2018-09-24",
+      "category": "Sports Leisure",
+      "forecast": 107.8410407181,
+      "horizon": 5
+    },
+    {
+      "week": "2018-10-01",
+      "category": "Sports Leisure",
+      "forecast": 108.9907337692,
+      "horizon": 6
+    },
+    {
+      "week": "2018-10-08",
+      "category": "Sports Leisure",
+      "forecast": 110.1404268202,
+      "horizon": 7
+    },
+    {
+      "week": "2018-10-15",
+      "category": "Sports Leisure",
+      "forecast": 111.2901198713,
+      "horizon": 8
+    },
+    {
+      "week": "2018-08-27",
+      "category": "Telephony",
+      "forecast": 59.6180241081,
+      "horizon": 1
+    },
+    {
+      "week": "2018-09-03",
+      "category": "Telephony",
+      "forecast": 60.2685219852,
+      "horizon": 2
+    },
+    {
+      "week": "2018-09-10",
+      "category": "Telephony",
+      "forecast": 60.9190198622,
+      "horizon": 3
+    },
+    {
+      "week": "2018-09-17",
+      "category": "Telephony",
+      "forecast": 61.5695177393,
+      "horizon": 4
+    },
+    {
+      "week": "2018-09-24",
+      "category": "Telephony",
+      "forecast": 62.2200156164,
+      "horizon": 5
+    },
+    {
+      "week": "2018-10-01",
+      "category": "Telephony",
+      "forecast": 62.8705134934,
+      "horizon": 6
+    },
+    {
+      "week": "2018-10-08",
+      "category": "Telephony",
+      "forecast": 63.5210113705,
+      "horizon": 7
+    },
+    {
+      "week": "2018-10-15",
+      "category": "Telephony",
+      "forecast": 64.1715092476,
+      "horizon": 8
+    },
+    {
+      "week": "2018-08-27",
+      "category": "Toys",
+      "forecast": 32.3411708118,
+      "horizon": 1
+    },
+    {
+      "week": "2018-09-03",
+      "category": "Toys",
+      "forecast": 32.6823414248,
+      "horizon": 2
+    },
+    {
+      "week": "2018-09-10",
+      "category": "Toys",
+      "forecast": 33.0235120378,
+      "horizon": 3
+    },
+    {
+      "week": "2018-09-17",
+      "category": "Toys",
+      "forecast": 33.3646826508,
+      "horizon": 4
+    },
+    {
+      "week": "2018-09-24",
+      "category": "Toys",
+      "forecast": 33.7058532639,
+      "horizon": 5
+    },
+    {
+      "week": "2018-10-01",
+      "category": "Toys",
+      "forecast": 34.0470238769,
+      "horizon": 6
+    },
+    {
+      "week": "2018-10-08",
+      "category": "Toys",
+      "forecast": 34.3881944899,
+      "horizon": 7
+    },
+    {
+      "week": "2018-10-15",
+      "category": "Toys",
+      "forecast": 34.7293651029,
+      "horizon": 8
+    },
+    {
+      "week": "2018-08-27",
+      "category": "Watches Gifts",
+      "forecast": 64.7745299903,
+      "horizon": 1
+    },
+    {
+      "week": "2018-09-03",
+      "category": "Watches Gifts",
+      "forecast": 65.5150793131,
+      "horizon": 2
+    },
+    {
+      "week": "2018-09-10",
+      "category": "Watches Gifts",
+      "forecast": 66.2556286359,
+      "horizon": 3
+    },
+    {
+      "week": "2018-09-17",
+      "category": "Watches Gifts",
+      "forecast": 66.9961779587,
+      "horizon": 4
+    },
+    {
+      "week": "2018-09-24",
+      "category": "Watches Gifts",
+      "forecast": 67.7367272816,
+      "horizon": 5
+    },
+    {
+      "week": "2018-10-01",
+      "category": "Watches Gifts",
+      "forecast": 68.4772766044,
+      "horizon": 6
+    },
+    {
+      "week": "2018-10-08",
+      "category": "Watches Gifts",
+      "forecast": 69.2178259272,
+      "horizon": 7
+    },
+    {
+      "week": "2018-10-15",
+      "category": "Watches Gifts",
+      "forecast": 69.95837525,
+      "horizon": 8
+    }
+  ],
+  "marketplace_weekly_units": [
+    {
+      "week": "2017-01-02",
+      "units": 45.0
+    },
+    {
+      "week": "2017-01-09",
+      "units": 83.0
+    },
+    {
+      "week": "2017-01-16",
+      "units": 233.0
+    },
+    {
+      "week": "2017-01-23",
+      "units": 400.0
+    },
+    {
+      "week": "2017-01-30",
+      "units": 500.0
+    },
+    {
+      "week": "2017-02-06",
+      "units": 562.0
+    },
+    {
+      "week": "2017-02-13",
+      "units": 434.0
+    },
+    {
+      "week": "2017-02-20",
+      "units": 398.0
+    },
+    {
+      "week": "2017-02-27",
+      "units": 534.0
+    },
+    {
+      "week": "2017-03-06",
+      "units": 637.0
+    },
+    {
+      "week": "2017-03-13",
+      "units": 669.0
+    },
+    {
+      "week": "2017-03-20",
+      "units": 709.0
+    },
+    {
+      "week": "2017-03-27",
+      "units": 609.0
+    },
+    {
+      "week": "2017-04-03",
+      "units": 620.0
+    },
+    {
+      "week": "2017-04-10",
+      "units": 456.0
+    },
+    {
+      "week": "2017-04-17",
+      "units": 617.0
+    },
+    {
+      "week": "2017-04-24",
+      "units": 731.0
+    },
+    {
+      "week": "2017-05-01",
+      "units": 840.0
+    },
+    {
+      "week": "2017-05-08",
+      "units": 855.0
+    },
+    {
+      "week": "2017-05-15",
+      "units": 1032.0
+    },
+    {
+      "week": "2017-05-22",
+      "units": 858.0
+    },
+    {
+      "week": "2017-05-29",
+      "units": 890.0
+    },
+    {
+      "week": "2017-06-05",
+      "units": 912.0
+    },
+    {
+      "week": "2017-06-12",
+      "units": 824.0
+    },
+    {
+      "week": "2017-06-19",
+      "units": 708.0
+    },
+    {
+      "week": "2017-06-26",
+      "units": 780.0
+    },
+    {
+      "week": "2017-07-03",
+      "units": 887.0
+    },
+    {
+      "week": "2017-07-10",
+      "units": 1067.0
+    },
+    {
+      "week": "2017-07-17",
+      "units": 1079.0
+    },
+    {
+      "week": "2017-07-24",
+      "units": 1015.0
+    },
+    {
+      "week": "2017-07-31",
+      "units": 1073.0
+    },
+    {
+      "week": "2017-08-07",
+      "units": 1043.0
+    },
+    {
+      "week": "2017-08-14",
+      "units": 1136.0
+    },
+    {
+      "week": "2017-08-21",
+      "units": 1027.0
+    },
+    {
+      "week": "2017-08-28",
+      "units": 1114.0
+    },
+    {
+      "week": "2017-09-04",
+      "units": 991.0
+    },
+    {
+      "week": "2017-09-11",
+      "units": 1280.0
+    },
+    {
+      "week": "2017-09-18",
+      "units": 1110.0
+    },
+    {
+      "week": "2017-09-25",
+      "units": 1062.0
+    },
+    {
+      "week": "2017-10-02",
+      "units": 1119.0
+    },
+    {
+      "week": "2017-10-09",
+      "units": 1167.0
+    },
+    {
+      "week": "2017-10-16",
+      "units": 1309.0
+    },
+    {
+      "week": "2017-10-23",
+      "units": 1125.0
+    },
+    {
+      "week": "2017-10-30",
+      "units": 1077.0
+    },
+    {
+      "week": "2017-11-06",
+      "units": 1320.0
+    },
+    {
+      "week": "2017-11-13",
+      "units": 1458.0
+    },
+    {
+      "week": "2017-11-20",
+      "units": 3428.0
+    },
+    {
+      "week": "2017-11-27",
+      "units": 2341.0
+    },
+    {
+      "week": "2017-12-04",
+      "units": 1844.0
+    },
+    {
+      "week": "2017-12-11",
+      "units": 1537.0
+    },
+    {
+      "week": "2017-12-18",
+      "units": 1068.0
+    },
+    {
+      "week": "2017-12-25",
+      "units": 943.0
+    },
+    {
+      "week": "2018-01-01",
+      "units": 1528.0
+    },
+    {
+      "week": "2018-01-08",
+      "units": 1964.0
+    },
+    {
+      "week": "2018-01-15",
+      "units": 1923.0
+    },
+    {
+      "week": "2018-01-22",
+      "units": 1756.0
+    },
+    {
+      "week": "2018-01-29",
+      "units": 1801.0
+    },
+    {
+      "week": "2018-02-05",
+      "units": 1732.0
+    },
+    {
+      "week": "2018-02-12",
+      "units": 1842.0
+    },
+    {
+      "week": "2018-02-19",
+      "units": 1971.0
+    },
+    {
+      "week": "2018-02-26",
+      "units": 2112.0
+    },
+    {
+      "week": "2018-03-05",
+      "units": 1821.0
+    },
+    {
+      "week": "2018-03-12",
+      "units": 1749.0
+    },
+    {
+      "week": "2018-03-19",
+      "units": 1953.0
+    },
+    {
+      "week": "2018-03-26",
+      "units": 1646.0
+    },
+    {
+      "week": "2018-04-02",
+      "units": 1763.0
+    },
+    {
+      "week": "2018-04-09",
+      "units": 1771.0
+    },
+    {
+      "week": "2018-04-16",
+      "units": 1899.0
+    },
+    {
+      "week": "2018-04-23",
+      "units": 1888.0
+    },
+    {
+      "week": "2018-04-30",
+      "units": 1995.0
+    },
+    {
+      "week": "2018-05-07",
+      "units": 2257.0
+    },
+    {
+      "week": "2018-05-14",
+      "units": 2104.0
+    },
+    {
+      "week": "2018-05-21",
+      "units": 1095.0
+    },
+    {
+      "week": "2018-05-28",
+      "units": 1221.0
+    },
+    {
+      "week": "2018-06-04",
+      "units": 1663.0
+    },
+    {
+      "week": "2018-06-11",
+      "units": 1711.0
+    },
+    {
+      "week": "2018-06-18",
+      "units": 1636.0
+    },
+    {
+      "week": "2018-06-25",
+      "units": 1602.0
+    },
+    {
+      "week": "2018-07-02",
+      "units": 1325.0
+    },
+    {
+      "week": "2018-07-09",
+      "units": 1075.0
+    },
+    {
+      "week": "2018-07-16",
+      "units": 1843.0
+    },
+    {
+      "week": "2018-07-23",
+      "units": 1861.0
+    },
+    {
+      "week": "2018-07-30",
+      "units": 2255.0
+    },
+    {
+      "week": "2018-08-06",
+      "units": 2211.0
+    },
+    {
+      "week": "2018-08-13",
+      "units": 2032.0
+    },
+    {
+      "week": "2018-08-20",
+      "units": 1187.0
+    }
+  ]
+}
