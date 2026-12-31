@@ -1,0 +1,97 @@
+[
+  {
+    "id": "overview",
+    "title": "Marketplace snapshot",
+    "text": "June\u2013August closed 96.4% on time, then August promises shortened to a median 13 days and the late rate rose to 6.2%. Health and beauty is the first restock review: holdout demand ran well above its earlier weekly average, and the planning policy filled 92.5% of those units. Labeled delivered orders: 96470. Overall on-time rate: 93.2%. Overall late rate: 6.8%."
+  },
+  {
+    "id": "delivery-metrics",
+    "title": "Delivery model holdout results",
+    "text": "{\n  \"split\": \"test\",\n  \"rows\": 18603,\n  \"late_rate\": 0.03612320593452669,\n  \"selected\": \"xgboost_monotone\",\n  \"models\": {\n    \"majority\": {\n      \"threshold\": 1.1,\n      \"prevalence\": 0.03612320593452669,\n      \"roc_auc\": 0.5,\n      \"pr_auc\": 0.03612320593452669,\n      \"brier\": 0.03642425341445851,\n      \"precision\": 0.0,\n      \"recall\": 0.0,\n      \"f1\": 0.0,\n      \"alert_rate\": 0.0,\n      \"support\": 18603,\n      \"positives\": 672\n    },\n    \"promised_window\": {\n      \"threshold\": 0.5,\n      \"prevalence\": 0.03612320593452669,\n      \"roc_auc\": 0.7446100428627198,\n      \"pr_auc\": 0.1298238580617406,\n      \"brier\": 0.2947002724247715,\n      \"precision\": 0.06122957974809826,\n      \"recall\": 0.7306547619047619,\n      \"f1\": 0.11299044989069151,\n      \"alert_rate\": 0.4310595065312046,\n      \"support\": 18603,\n      \"positives\": 672\n    },\n    \"logistic\": {\n      \"threshold\": 0.5,\n      \"prevalence\": 0.03612320593452669,\n      \"roc_auc\": 0.6285699845439262,\n      \"pr_auc\": 0.05874287224949574,\n      \"brier\": 0.3733890227585741,\n      \"precision\": 0.04665666692981764,\n      \"recall\": 0.8794642857142857,\n      \"f1\": 0.08861233975560387,\n      \"alert_rate\": 0.6809116809116809,\n      \"support\": 18603,\n      \"positives\": 672\n    },\n    \"xgboost\": {\n      \"threshold\": 0.5,\n      \"prevalence\": 0.03612320593452669,\n      \"roc_auc\": 0.5661137203194255,\n      \"pr_auc\": 0.05350619188040173,\n      \"brier\": 0.16101036959968107,\n      \"precision\": 0.049172346640701074,\n      \"recall\": 0.3005952380952381,\n      \"f1\": 0.08451882845188284,\n      \"alert_rate\": 0.22082459818308875,\n      \"support\": 18603,\n      \"positives\": 672\n    },\n    \"xgboost_monotone\": {\n      \"threshold\": 0.08919267386198046,\n      \"prevalence\": 0.03612320593452669,\n      \"roc_auc\": 0.5862578209857363,\n      \"pr_auc\": 0.05634688780461367,\n      \"brier\": 0.037964451799090776,\n      \"precision\": 0.05579773321708806,\n      \"recall\": 0.2857142857142857,\n      \"f1\": 0.09336250911743253,\n      \"alert_rate\": 0.18497016610224157,\n      \"support\": 18603,\n      \"positives\": 672\n    }\n  },\n  \"selected_top_decile_late_rate\": 0.07311827956989247,\n  \"selected_top_decile_lift\": 2.0241359447004608\n}"
+  },
+  {
+    "id": "demand-metrics",
+    "title": "Demand forecast holdout results",
+    "text": "{\n  \"holdout_start\": \"2018-07-02\",\n  \"holdout_end\": \"2018-08-20\",\n  \"holdout_weeks\": 8,\n  \"series\": 13,\n  \"xgboost\": {\n    \"wape\": 0.28352904923201316,\n    \"mae\": 37.592135190963745,\n    \"rmse\": 54.20878319497068\n  },\n  \"holt\": {\n    \"wape\": 0.25676306476852173,\n    \"mae\": 34.043325962434096,\n    \"rmse\": 52.109226693928115\n  },\n  \"seasonal_naive\": {\n    \"wape\": 0.47965769816520415,\n    \"mae\": 63.59615384615385,\n    \"rmse\": 101.2237620324398\n  },\n  \"moving_average_4\": {\n    \"wape\": 0.2599898469794764,\n    \"mae\": 34.47115384615385,\n    \"rmse\": 51.687392451753055\n  },\n  \"moving_average_8\": {\n    \"wape\": 0.25727028791065343,\n    \"mae\": 34.11057692307692,\n    \"rmse\": 50.80722190867085\n  },\n  \"selected\": \"holt\",\n  \"selection_rule\": \"Lowest WAPE on the 8-week holdout. The holdout is not used for fitting.\"\n}"
+  },
+  {
+    "id": "restock",
+    "title": "Restock backtest",
+    "text": "Olist has no warehouse inventory. This backtest starts each category with a stated opening stock and replays observed holdout demand under a reorder policy. {\"fill_rate\": 0.9753448834253237, \"naive_fill_rate\": 1.0, \"unmet_units\": 339.96940244821303, \"naive_unmet_units\": 0.0, \"demand_units\": 13789.0, \"avg_on_hand\": 178.04298491930007, \"naive_avg_on_hand\": 251.39423076923077, \"categories\": 13}"
+  },
+  {
+    "id": "methods",
+    "title": "Methods and limits",
+    "text": "SCIO is an operations desk for the public Olist Brazilian e-commerce dataset. Demand is weekly units by category. The delay model uses only fields available at purchase, including the promised delivery window, lane distance, and each seller's earlier late rate. History for those rates is restricted to deliveries completed before the order was placed. Train purchases end 30 Apr 2018, validation is May 2018, and the test window is June through August 2018. Inventory figures are a planning simulation: Olist does not publish stock on hand. Anomaly alerts have no ground-truth labels. Delay ranking is selected on May 2018 only. June\u2013August is reported afterward, including the August shift when promised windows shortened."
+  },
+  {
+    "id": "demand-Watches Gifts-2018-08-20",
+    "title": "Watches Gifts demand drop",
+    "text": "Watches Gifts sold 60 units in the week of 2018-08-20, against a trailing median of 116."
+  },
+  {
+    "id": "iforest-2018-08-20",
+    "title": "Unusual operating week",
+    "text": "The week of 2018-08-20 sits apart from typical weeks on volume, late rate, freight, and distance (1054 orders, 2.2% late)."
+  },
+  {
+    "id": "demand-Auto-2018-08-06",
+    "title": "Auto demand spike",
+    "text": "Auto sold 135 units in the week of 2018-08-06, against a trailing median of 71."
+  },
+  {
+    "id": "demand-Bed Bath Table-2018-07-09",
+    "title": "Bed Bath Table demand drop",
+    "text": "Bed Bath Table sold 79 units in the week of 2018-07-09, against a trailing median of 168."
+  },
+  {
+    "id": "iforest-2018-07-09",
+    "title": "Unusual operating week",
+    "text": "The week of 2018-07-09 sits apart from typical weeks on volume, late rate, freight, and distance (972 orders, 5.3% late)."
+  },
+  {
+    "id": "demand-Auto-2018-05-28",
+    "title": "Auto demand drop",
+    "text": "Auto sold 41 units in the week of 2018-05-28, against a trailing median of 84."
+  },
+  {
+    "id": "restock-Other",
+    "title": "Restock: Other",
+    "text": "Other recent weekly demand is 501 units. Reorder point 1127, safety stock 413. Holdout fill rate 95.8% versus naive 100.0%."
+  },
+  {
+    "id": "restock-Health Beauty",
+    "title": "Restock: Health and beauty",
+    "text": "Health and beauty recent weekly demand is 180 units. Reorder point 337, safety stock 137. Holdout fill rate 92.5% versus naive 100.0%."
+  },
+  {
+    "id": "restock-Watches Gifts",
+    "title": "Restock: Watches Gifts",
+    "text": "Watches Gifts recent weekly demand is 117 units. Reorder point 234, safety stock 108. Holdout fill rate 96.7% versus naive 100.0%."
+  },
+  {
+    "id": "restock-Auto",
+    "title": "Restock: Auto",
+    "text": "Auto recent weekly demand is 68 units. Reorder point 152, safety stock 64. Holdout fill rate 99.2% versus naive 100.0%."
+  },
+  {
+    "id": "restock-Telephony",
+    "title": "Restock: Telephony",
+    "text": "Telephony recent weekly demand is 53 units. Reorder point 162, safety stock 61. Holdout fill rate 99.5% versus naive 100.0%."
+  },
+  {
+    "id": "restock-Furniture Decor",
+    "title": "Restock: Furniture Decor",
+    "text": "Furniture Decor recent weekly demand is 111 units. Reorder point 297, safety stock 111. Holdout fill rate 100.0% versus naive 100.0%."
+  },
+  {
+    "id": "restock-Cool Stuff",
+    "title": "Restock: Cool Stuff",
+    "text": "Cool Stuff recent weekly demand is 29 units. Reorder point 134, safety stock 45. Holdout fill rate 100.0% versus naive 100.0%."
+  },
+  {
+    "id": "restock-Computers Accessories",
+    "title": "Restock: Computers Accessories",
+    "text": "Computers Accessories recent weekly demand is 97 units. Reorder point 316, safety stock 141. Holdout fill rate 100.0% versus naive 100.0%."
+  }
+]

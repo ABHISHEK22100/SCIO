@@ -1,0 +1,300 @@
+{
+  "as_of": "2018-08-26",
+  "snapshot_label": "Olist extract, complete weeks through 26 Aug 2018",
+  "insight": "June\u2013August closed 96.4% on time, then August promises shortened to a median 13 days and the late rate rose to 6.2%. Health and beauty is the first restock review: holdout demand ran well above its earlier weekly average, and the planning policy filled 92.5% of those units.",
+  "kpis": {
+    "orders": 98666,
+    "delivered_orders": 96470,
+    "gmv_brl": 13591643.7,
+    "on_time_rate": 0.9322690992018244,
+    "late_rate": 0.06773090079817556,
+    "recent_on_time_rate": 0.9638767940654733,
+    "recent_late_rate": 0.03612320593452667,
+    "recent_orders": 18603
+  },
+  "monthly": [
+    {
+      "month": "2016-09",
+      "orders": 1,
+      "late_rate": 1.0,
+      "revenue": 134.97
+    },
+    {
+      "month": "2016-10",
+      "orders": 265,
+      "late_rate": 0.0075471698,
+      "revenue": 40325.11
+    },
+    {
+      "month": "2016-12",
+      "orders": 1,
+      "late_rate": 0.0,
+      "revenue": 10.9
+    },
+    {
+      "month": "2017-01",
+      "orders": 750,
+      "late_rate": 0.0293333333,
+      "revenue": 111798.36
+    },
+    {
+      "month": "2017-02",
+      "orders": 1653,
+      "late_rate": 0.0296430732,
+      "revenue": 234223.4
+    },
+    {
+      "month": "2017-03",
+      "orders": 2546,
+      "late_rate": 0.0455616654,
+      "revenue": 359198.85
+    },
+    {
+      "month": "2017-04",
+      "orders": 2303,
+      "late_rate": 0.0655666522,
+      "revenue": 340669.68
+    },
+    {
+      "month": "2017-05",
+      "orders": 3545,
+      "late_rate": 0.0299012694,
+      "revenue": 489159.2500000001
+    },
+    {
+      "month": "2017-06",
+      "orders": 3135,
+      "late_rate": 0.0303030303,
+      "revenue": 421923.37
+    },
+    {
+      "month": "2017-07",
+      "orders": 3872,
+      "late_rate": 0.027892562,
+      "revenue": 481604.52
+    },
+    {
+      "month": "2017-08",
+      "orders": 4193,
+      "late_rate": 0.0290961126,
+      "revenue": 554699.7
+    },
+    {
+      "month": "2017-09",
+      "orders": 4150,
+      "late_rate": 0.0438554217,
+      "revenue": 607399.67
+    },
+    {
+      "month": "2017-10",
+      "orders": 4478,
+      "late_rate": 0.0417597142,
+      "revenue": 648247.65
+    },
+    {
+      "month": "2017-11",
+      "orders": 7288,
+      "late_rate": 0.124039517,
+      "revenue": 987648.0700000001
+    },
+    {
+      "month": "2017-12",
+      "orders": 5513,
+      "late_rate": 0.0745510611,
+      "revenue": 726033.1900000001
+    },
+    {
+      "month": "2018-01",
+      "orders": 7069,
+      "late_rate": 0.057009478,
+      "revenue": 924645.0
+    },
+    {
+      "month": "2018-02",
+      "orders": 6555,
+      "late_rate": 0.141266209,
+      "revenue": 826437.13
+    },
+    {
+      "month": "2018-03",
+      "orders": 7003,
+      "late_rate": 0.1896330144,
+      "revenue": 953356.25
+    },
+    {
+      "month": "2018-04",
+      "orders": 6798,
+      "late_rate": 0.0450132392,
+      "revenue": 973534.0900000001
+    },
+    {
+      "month": "2018-05",
+      "orders": 6749,
+      "late_rate": 0.065639354,
+      "revenue": 977544.69
+    },
+    {
+      "month": "2018-06",
+      "orders": 6096,
+      "late_rate": 0.0116469816,
+      "revenue": 855591.9700000001
+    },
+    {
+      "month": "2018-07",
+      "orders": 6156,
+      "late_rate": 0.0337881741,
+      "revenue": 867486.4700000001
+    },
+    {
+      "month": "2018-08",
+      "orders": 6351,
+      "late_rate": 0.0618800189,
+      "revenue": 838576.6399999999
+    }
+  ],
+  "watch": [
+    {
+      "id": "demand-Watches Gifts-2018-08-20",
+      "kind": "demand",
+      "severity": "medium",
+      "week": "2018-08-20",
+      "entity": "Watches Gifts",
+      "title": "Watches Gifts demand drop",
+      "detail": "Watches Gifts sold 60 units in the week of 2018-08-20, against a trailing median of 116.",
+      "score": 3.65,
+      "metric": 60.0,
+      "baseline": 116.5
+    },
+    {
+      "id": "iforest-2018-08-20",
+      "kind": "pattern",
+      "severity": "medium",
+      "week": "2018-08-20",
+      "entity": "Marketplace",
+      "title": "Unusual operating week",
+      "detail": "The week of 2018-08-20 sits apart from typical weeks on volume, late rate, freight, and distance (1054 orders, 2.2% late).",
+      "score": 0.599,
+      "metric": 0.0218216319,
+      "baseline": 0.0401189719
+    },
+    {
+      "id": "demand-Auto-2018-08-06",
+      "kind": "demand",
+      "severity": "high",
+      "week": "2018-08-06",
+      "entity": "Auto",
+      "title": "Auto demand spike",
+      "detail": "Auto sold 135 units in the week of 2018-08-06, against a trailing median of 71.",
+      "score": 5.19,
+      "metric": 135.0,
+      "baseline": 71.0
+    },
+    {
+      "id": "demand-Bed Bath Table-2018-07-09",
+      "kind": "demand",
+      "severity": "medium",
+      "week": "2018-07-09",
+      "entity": "Bed Bath Table",
+      "title": "Bed Bath Table demand drop",
+      "detail": "Bed Bath Table sold 79 units in the week of 2018-07-09, against a trailing median of 168.",
+      "score": 3.52,
+      "metric": 79.0,
+      "baseline": 168.0
+    },
+    {
+      "id": "iforest-2018-07-09",
+      "kind": "pattern",
+      "severity": "medium",
+      "week": "2018-07-09",
+      "entity": "Marketplace",
+      "title": "Unusual operating week",
+      "detail": "The week of 2018-07-09 sits apart from typical weeks on volume, late rate, freight, and distance (972 orders, 5.3% late).",
+      "score": 0.576,
+      "metric": 0.0534979424,
+      "baseline": 0.0401189719
+    },
+    {
+      "id": "demand-Auto-2018-05-28",
+      "kind": "demand",
+      "severity": "medium",
+      "week": "2018-05-28",
+      "entity": "Auto",
+      "title": "Auto demand drop",
+      "detail": "Auto sold 41 units in the week of 2018-05-28, against a trailing median of 84.",
+      "score": 3.79,
+      "metric": 41.0,
+      "baseline": 83.5
+    }
+  ],
+  "restock_focus": [
+    {
+      "category": "Other",
+      "recent_weekly_demand": 501.25,
+      "reorder_point": 1126.894593364389,
+      "safety_stock": 413.12536259515844,
+      "order_up_to": 1840.66382413362,
+      "fill_rate": 0.9576786297630703,
+      "naive_fill_rate": 1.0,
+      "unmet_units": 183.33617586638002,
+      "naive_unmet_units": 0.0,
+      "stockout_weeks": 1,
+      "avg_on_hand": 568.2585494347229,
+      "naive_avg_on_hand": 990.25,
+      "holdout_units": 4332.0
+    },
+    {
+      "category": "Health Beauty",
+      "recent_weekly_demand": 179.875,
+      "reorder_point": 337.4674454890331,
+      "safety_stock": 136.7751377967254,
+      "order_up_to": 538.1597531813408,
+      "fill_rate": 0.924545875035772,
+      "naive_fill_rate": 1.0,
+      "unmet_units": 118.84024681865924,
+      "naive_unmet_units": 0.0,
+      "stockout_weeks": 1,
+      "avg_on_hand": 102.90606128915663,
+      "naive_avg_on_hand": 398.5,
+      "holdout_units": 1575.0
+    },
+    {
+      "category": "Watches Gifts",
+      "recent_weekly_demand": 116.875,
+      "reorder_point": 234.3333880250354,
+      "safety_stock": 107.69236238400975,
+      "order_up_to": 360.974413666061,
+      "fill_rate": 0.9670410687882119,
+      "naive_fill_rate": 1.0,
+      "unmet_units": 30.025586333938975,
+      "naive_unmet_units": 0.0,
+      "stockout_weeks": 2,
+      "avg_on_hand": 80.8109179452857,
+      "naive_avg_on_hand": 206.625,
+      "holdout_units": 911.0
+    },
+    {
+      "category": "Auto",
+      "recent_weekly_demand": 67.5,
+      "reorder_point": 151.84356346889905,
+      "safety_stock": 63.997409622745195,
+      "order_up_to": 239.68971731505286,
+      "fill_rate": 0.9924138818786469,
+      "naive_fill_rate": 1.0,
+      "unmet_units": 5.31028268494714,
+      "naive_unmet_units": 0.0,
+      "stockout_weeks": 1,
+      "avg_on_hand": 50.51793558060335,
+      "naive_avg_on_hand": 159.375,
+      "holdout_units": 700.0
+    }
+  ],
+  "model_notes": {
+    "delivery_selected": "xgboost_monotone",
+    "delivery_test_roc_auc": 0.5862578209857363,
+    "delivery_validation_roc_auc": 0.726093211596108,
+    "delivery_test_pr_auc": 0.05634688780461367,
+    "demand_selected": "holt",
+    "demand_wape": 0.25676306476852173,
+    "demand_baseline_wape": 0.47965769816520415
+  }
+}

@@ -1,297 +1,149 @@
-# 🚀 SCIO — Supply Chain Intelligence & Optimization Platform
+# SCIO
 
-**An AI-powered platform for Supply Chain Analytics, Machine Learning, Optimization and Generative AI.**
+**Olist marketplace operations desk: restock reviews, late-delivery risk, and weekly watchlist alerts from one public history.**
 
-> Don't just build a model. Engineer an intelligent system that solves a real business problem.
+SCIO (Supply Chain Intelligence & Optimization) is a local decision-support app for a Brazilian marketplace. It opens on the public Olist extract and answers three questions: what to restock, which orders were likely to arrive late, and where a week broke from its recent pattern.
 
----
+Built by **Abhishek Kumar**. Code is MIT licensed, copyright 2026 Abhishek Kumar.
 
-## 📌 Project Overview
+The pre-rebuild SCIO project lives on the [`legacy`](https://github.com/ABHISHEK22100/SCIO/tree/legacy) branch.
 
-SCIO (Supply Chain Intelligence & Optimization) is an end-to-end data science and machine learning project designed to analyze supply chain operations and develop intelligent, data-driven decision-support capabilities.
+## Screenshots
 
-The platform aims to combine Data Engineering, Business Analytics, Machine Learning, Optimization and Generative AI to address practical supply chain challenges.
+![Overview](docs/screenshots/overview.png)
 
-### Business Problems
+![Demand forecast](docs/screenshots/demand.png)
 
-SCIO is designed to investigate and address:
+![Delivery review](docs/screenshots/delivery_detail.png)
 
-- Demand forecasting and demand variability.
-- Delivery delays and logistics performance.
-- Inventory intelligence and stockout risks.
-- Supply chain anomalies.
-- Inventory replenishment and optimization.
-- Supply chain knowledge retrieval through a RAG-based AI assistant.
+![Watchlist](docs/screenshots/watchlist.png)
 
----
+![Restock](docs/screenshots/restock.png)
 
-## 🎯 Project Objectives
+![Copilot](docs/screenshots/copilot_answer.png)
 
-1. Build a reliable data engineering and database foundation.
-2. Perform comprehensive EDA and statistical analysis.
-3. Identify operational patterns and business KPIs.
-4. Develop predictive machine learning models.
-5. Explore inventory and supply chain optimization.
-6. Build a RAG-based Supply Chain AI Copilot.
-7. Integrate models through APIs and an interactive dashboard.
-8. Implement testing, experiment tracking, monitoring and deployment.
+![Methods](docs/screenshots/methods.png)
 
----
+![Overview on a phone](docs/screenshots/overview_mobile.png)
 
-## 🏗️ Project Architecture
+![Overview in dark mode](docs/screenshots/overview_dark.png)
 
-SCIO follows a modular, phase-wise development approach:
+## Key results
 
-```text
-Data Sources
-     |
-     v
-Data Engineering & Data Validation
-     |
-     v
-Database & SQL Layer
-     |
-     v
-EDA & Business Analytics
-     |
-     v
-Feature Engineering & Preprocessing
-     |
-     v
-Machine Learning Models
-     |
-     v
-Optimization & Decision Support
-     |
-     v
-Generative AI / RAG Copilot
-     |
-     v
-FastAPI Backend
-     |
-     v
-Streamlit Dashboard
-     |
-     v
-Testing, Monitoring & Deployment
-```
+The public extract ends in 2018. The desk is dated to the last complete week, 26 August 2018. Figures below are taken from `data/artifacts/metrics.json`.
 
-*Note: This represents the target platform architecture, not a claim that every component is already implemented.*
-
----
-
-## 📊 Datasets
-
-SCIO uses separate datasets for different analytical problems. They are not assumed to represent one unified transactional system.
-
-| Dataset | Purpose | Important limitation |
+| Result | Window | Figure |
 |---|---|---|
-| Brazilian E-Commerce (Olist) | Orders, sales and delivery analytics | No historical warehouse inventory snapshots |
-| Store Item Demand Forecasting | Store-item demand and time-series analysis | Test targets must remain isolated |
-| Synthetic Supply Chain Inventory | Inventory and replenishment analysis | Synthetic data; stockout target is constant |
-| Automotive Supply Chain | Network, BOM, capacity and flow analysis | Workbook-specific structure and semantics require validation |
+| On-time delivery, all labeled orders | 2016–2018 | **93.2%** |
+| On-time delivery | Jun–Aug 2018 | 96.4% |
+| Demand forecast, Holt trend | 8 weeks from 2 Jul 2018 | **25.7% WAPE** |
+| Demand baseline, seasonal naive | same holdout | 48.0% WAPE |
+| Demand challenger, XGBoost | same holdout | 28.4% WAPE |
+| Delay model, May validation | May 2018 | **ROC-AUC 0.73** |
+| Delay model, later holdout | Jun–Aug 2018 | **ROC-AUC 0.59** |
+| Restock policy fill rate | same 8 weeks | **97.5%** |
+| Naive last-week order fill rate | same 8 weeks | 100%, with higher average stock |
 
-### Dataset Governance
+The delay model was selected on May 2018 only. June ranking held up (ROC-AUC 0.77). August did not: the median promise shortened to 13 days, and a simple promise-window rule ranked that month better than the selected model. The Methods page reports that drift.
 
-- Preserve raw source data.
-- Keep unrelated datasets separate.
-- Validate observation granularity before analysis.
-- Prevent target leakage.
-- Clearly identify synthetic data.
-- Document dataset limitations before model development.
+Olist does not publish warehouse stock. Restock figures are a planning simulation on observed demand, with the lead time and service level stated in the app.
 
----
+## Tech stack
 
-## 🧰 Technology Stack
-
-| Area | Technologies |
+| Layer | Tools |
 |---|---|
-| Programming | Python |
-| Data Analysis | Pandas, NumPy |
-| Visualization | Matplotlib, Seaborn |
-| Statistics | SciPy, Statsmodels |
-| Database | PostgreSQL, SQL |
-| Machine Learning | Scikit-learn, XGBoost |
-| Explainability | SHAP |
-| Deep Learning | TensorFlow / Keras (when justified) |
-| Optimization | SciPy |
-| Generative AI | LLMs, RAG, LangChain, LangGraph, FAISS |
-| Backend | FastAPI |
-| Dashboard | Streamlit |
-| Experiment Tracking | MLflow |
-| Testing | Pytest |
-| Monitoring | Evidently |
-| Version Control | Git, GitHub |
-| Deployment | Docker |
+| Frontend | Next.js 15, React 19, TypeScript, Tailwind CSS |
+| Backend | FastAPI, Python |
+| Models | Holt trend, XGBoost, Isolation Forest, SHAP |
+| Data | pandas, NumPy, statsmodels, SciPy |
+| Tests | pytest, Vitest, ESLint, TypeScript |
 
-Technologies will be introduced when justified by the business requirement, rather than adding unnecessary complexity.
+## Quick start
 
----
+Python 3.11+ and Node 20+ are enough. No paid API key is required. Seeded artifacts in `data/artifacts/` let the desk start immediately.
 
-## 📁 Repository Structure
+```bash
+pip install -r requirements.txt
+cd frontend && npm install && cd ..
+make dev
+```
+
+Open [http://localhost:3000](http://localhost:3000). The API listens on port 8000.
+
+A virtual environment is recommended:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+cd frontend && npm install && cd ..
+make dev
+```
+
+## Data
+
+The desk reads precomputed artifacts. Raw Olist CSVs are **not** committed.
+
+To rebuild the artifacts from the public files:
+
+```bash
+python pipelines/download_data.py
+PYTHONPATH=backend python pipelines/build_artifacts.py
+```
+
+`pipelines/download_data.py` fetches the Brazilian E-Commerce Public Dataset by Olist from the public [olist/work-at-olist-data](https://github.com/olist/work-at-olist-data) mirror. No API key is required. The dataset is licensed CC BY-NC-SA 4.0; that license still applies to the Olist files and to derived tables.
+
+Optional language-model rewrite of the copilot notes:
+
+```bash
+export SCIO_LLM_API_KEY=...
+# optional: SCIO_LLM_BASE_URL, SCIO_LLM_MODEL
+```
+
+Without a key, the copilot stays extractive and answers from the measured snapshot.
+
+## Tests
+
+```bash
+PYTHONPATH=backend python -m pytest -q
+cd frontend && npm test && npm run typecheck && npm run lint && npm run build
+```
+
+## Project structure
 
 ```text
-SCIO/
-│
-├── configs/
-├── data/
-│   ├── raw/
-│   ├── interim/
-│   └── processed/
-│
-├── docs/
-│   ├── 01_PROJECT_FOUNDATION.md
-│   ├── 02_DATA_COLLECTION.md
-│   ├── 03_DATA_DICTIONARY.md
-│   ├── 04_DATA_QUALITY_ASSESSMENT.md
-│   ├── 05_DATA_CLEANING_STRATEGY.md
-│   ├── 05_DATA_TRANSFORMATION.md
-│   ├── 06_FEATURE_ENGINEERING.md
-│   ├── 07_DATA_INTEGRATION.md
-│   ├── 08_DATABASE_DESIGN.md
-│   ├── 09_POSTGRESQL_INTEGRATION.md
-│   ├── 10_DATA_PIPELINE_DEVELOPMENT.md
-│   ├── 11_DATA_VALIDATION.md
-│   └── 12_KPI_DICTIONARY.md
-│
-├── notebooks/
-│   ├── 01_olist_dataset_inspection.ipynb
-│   ├── 03_inventory_dataset_inspection.ipynb
-│   ├── 05_data_reconciliation.ipynb
-│   ├── 08_automotive_network_analytics.ipynb
-│   ├── 09_business_insights_report.ipynb
-│   └── 10_demand_analytics.ipynb
-│
-├── reports/
-│   └── eda/
-│
-├── models/
-├── sql/
-├── src/
-│   └── analytics/
-│       ├── __init__.py
-│       └── kpi_calculations.py
-│
-├── tests/
-│   └── unit/
-│       └── test_kpi_calculations.py
-│
-├── .gitignore
-└── README.md
+backend/scio/          API, features, models, copilot
+backend/tests/         KPI, leakage, inventory, and API tests
+frontend/              Next.js operations desk
+pipelines/             Download and artifact build
+data/artifacts/        Seeded metrics the desk reads on startup
+data/raw/              Downloaded Olist CSVs, not committed
+docs/METHODS.md        Model card notes
+docs/screenshots/      Desk screenshots
 ```
 
-*This is a documented snapshot of the relevant project structure. Additional files and modules may exist in the repository.*
+## Architecture
 
----
-
-## 📈 Development Progress
-
-| Phase | Description | Status |
-|---|---|---|
-| 1 | Project Foundation | Completed |
-| 2 | Data Engineering & Database Integration | Reported completed |
-| 3 | EDA & Business Analytics | Major analytical work completed; final audit pending |
-| 4 | Machine Learning Development | Pending |
-| 5 | Model Evaluation & Optimization | Pending |
-| 6 | Generative AI & RAG Copilot | Pending |
-| 7 | API & Dashboard Development | Pending |
-| 8 | Testing, Docker & Deployment | Pending |
-| 9 | Monitoring & Documentation | In Progress |
-
-### Phase 3 — Work Completed
-
-- Olist delivery and business analytics.
-- Store-item demand and time-series analysis.
-- Synthetic inventory analysis and data limitations.
-- Automotive network and BOM analysis.
-- Business insights documentation.
-- KPI dictionary.
-- Reusable delivery KPI calculation functions.
-- Unit tests for KPI calculations.
-- Dataset-specific analytical notebooks.
-
-**Validation:** The latest recorded full test run passed 31 tests.
-
----
-
-## ⚙️ Development Environment
-
-The project was developed using:
-
-- Windows
-- Python 3.11.18
-- Anaconda
-- Conda environment: `scio`
-- VS Code
-- JupyterLab
-- PostgreSQL
-- Git and GitHub
-
-### Environment Setup
-
-Create and activate a Conda environment:
-
-```bash
-conda create -n scio python=3.11
-conda activate scio
+```mermaid
+flowchart LR
+  raw[Olist CSVs] --> prep[Order facts and point-in-time rates]
+  prep --> demand[Weekly category demand]
+  prep --> delay[Delivery delay model]
+  prep --> watch[Watchlist]
+  demand --> restock[Restock backtest]
+  demand --> artifacts[Seeded artifacts]
+  delay --> artifacts
+  watch --> artifacts
+  restock --> artifacts
+  artifacts --> api[FastAPI]
+  api --> ui[Next.js desk]
+  api --> copilot[Extractive copilot]
 ```
 
-Install the project's required dependencies according to its dependency manifest.
+## Previous version
 
-Open the repository in VS Code and select the `scio` Python interpreter.
+The original SCIO notebooks, data-engineering pipeline, and reports remain available on the [`legacy`](https://github.com/ABHISHEK22100/SCIO/tree/legacy) branch. This branch is the rebuilt operations desk.
 
-### Run Tests
+## License
 
-From the project root:
-
-```bash
-python -m pytest -v tests/
-```
-
-The recorded validation run used the project's Python 3.11.18 environment.
-
----
-
-## 🧪 Engineering Principles
-
-- Modular and reusable code.
-- Reproducible analysis.
-- Data leakage prevention.
-- Business-driven feature selection.
-- Evidence-based conclusions.
-- No fabricated metrics or model results.
-- Clear distinction between real and synthetic datasets.
-- Unit testing and data validation.
-- CPU-conscious implementation.
-
----
-
-## 🚧 Future Development
-
-The following capabilities are planned for subsequent phases:
-
-- Demand Forecasting.
-- Delivery Delay Prediction.
-- Anomaly Detection.
-- Inventory Intelligence and Stockout Prediction.
-- Inventory Optimization.
-- RAG-based Supply Chain AI Copilot.
-- FastAPI services.
-- Streamlit dashboard.
-- MLflow experiment tracking.
-- Docker-based deployment.
-- Model monitoring.
-
----
-
-## 👨‍💻 Project Repository
-
-**GitHub:** https://github.com/ABHISHEK22100/SCIO
-
-**Branch:** `main`
-
----
-
-## 📜 Project Motto
-
-> Don't just build a model. Engineer an intelligent system that solves a real business problem.
+MIT © 2026 Abhishek Kumar. See [LICENSE](LICENSE).
